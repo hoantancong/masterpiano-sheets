@@ -1,0 +1,737 @@
+{
+  "theories": {
+    "day1_drill": {
+      "badge": { "vi": "CƠ BẢN 1 • CHẶNG 1", "en": "BASICS 1 • MILESTONE 1" },
+      "title": { "vi": "Làm quen Đô Trung (C4) & Rê (D4)", "en": "Meet Middle C (C4) & D4" },
+      "overview": {
+        "vi": "Mọi hành trình Piano đều bắt đầu từ Đô Trung (Middle C - C4). Trong bài này, bạn sẽ nhận diện vị trí C4 và D4 trên cả phím đàn lẫn khuông nhạc khóa Sol, đồng thời đặt đúng tư thế cong tròn tự nhiên cho ngón cái (1) và ngón trỏ (2) tay phải.",
+        "en": "Every piano journey starts at Middle C (C4). In this lesson, you will locate C4 and D4 on both the keyboard and the Treble Clef staff while shaping a relaxed, curved right-hand posture for your thumb (1) and index finger (2)."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Tìm Đô Trung (C4) trên đàn", "en": "Finding Middle C (C4) on the Piano" },
+          "body": {
+            "vi": "Hãy nhìn các cụm 2 phím đen liên tiếp nằm ở giữa đàn. Phím trắng nằm ngay bên trái cụm 2 phím đen chính là nốt Đô (C4). Phím trắng kẹp giữa 2 phím đen là nốt Rê (D4).",
+            "en": "Look for the group of two black keys near the center of the keyboard. The white key immediately to the left of those two black keys is Middle C (C4). The white key nestled between them is D4."
+          }
+        },
+        {
+          "heading": { "vi": "Đọc C4 & D4 trên Khuông nhạc Khóa Sol", "en": "Reading C4 & D4 on the Treble Staff" },
+          "body": {
+            "vi": "Khuông nhạc có 5 dòng kẻ và 4 khe. Nốt C4 nằm ở dưới khuông nhạc và có một đường kẻ phụ nhỏ cắt ngang đầu nốt (Ledger Line). Nốt D4 nằm ngay phía trên C4, chạm sát dưới dòng kẻ thứ nhất.",
+            "en": "A musical staff has 5 lines and 4 spaces. Middle C (C4) sits below the staff with its own short ledger line through the notehead. D4 sits just above C4, resting right underneath the bottom staff line."
+          }
+        },
+        {
+          "heading": { "vi": "Quy ước đánh số ngón tay (1–5)", "en": "Standard Piano Finger Numbers (1–5)" },
+          "body": {
+            "vi": "Trong Piano, ngón cái luôn là số 1, ngón trỏ là số 2, ngón giữa số 3, ngón áp út số 4 và ngón út số 5. Giữ cổ tay thả lỏng và đầu ngón hơi khum như đang cầm một quả bóng nhỏ.",
+            "en": "In piano notation, the thumb is always 1, index is 2, middle is 3, ring is 4, and pinky is 5. Keep your wrist level and your fingers gently curved as if holding a small ball."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "Ngón cái (1) đặt nhẹ lên phím C4 (bên trái cụm 2 phím đen)", "en": "Thumb (1) rests gently on C4 (left of the 2 black keys)" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "Ngón trỏ (2) cong tròn đặt lên phím D4 (giữa cụm 2 phím đen)", "en": "Curved index finger (2) rests on D4 (between the 2 black keys)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Nhịp 4/4 nghĩa là mỗi ô nhịp có 4 phách. Nốt đen tô kín = 1 phách, nốt trắng rỗng ruột = 2 phách (giữ ngân gấp đôi nốt đen).",
+        "en": "4/4 time means 4 beats per measure. Filled quarter notes = 1 beat; hollow half notes = 2 beats (hold twice as long)."
+      },
+      "practiceGoal": {
+        "vi": "Chuyển đổi mượt mà giữa ngón 1 (C4) và ngón 2 (D4) mà không cần nhìn xuống tay quá nhiều.",
+        "en": "Alternate smoothly between finger 1 (C4) and finger 2 (D4) while keeping your eyes on the staff."
+      }
+    },
+    "day1_song": {
+      "badge": { "vi": "BÀI HÁT • CHẶNG 1", "en": "SONG • MILESTONE 1" },
+      "title": { "vi": "Jingle Bells (Mở đầu C4–D4)", "en": "Jingle Bells (C4–D4 Opening)" },
+      "overview": {
+        "vi": "Áp dụng ngay 2 nốt C4 và D4 vừa học vào giai điệu Giáng sinh quen thuộc! Bạn sẽ làm quen với việc kết hợp nốt Đen (1 phách), nốt Trắng (2 phách) và nốt Tròn (4 phách) kết thúc bản nhạc.",
+        "en": "Put C4 and D4 straight into action with a cheerful holiday melody! You will combine quarter notes (1 beat), half notes (2 beats), and a whole note (4 beats) at the ending."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Phân biệt 3 trường độ cơ bản", "en": "Three Fundamental Note Values" },
+          "body": {
+            "vi": "Nốt Đen (1 phách) có thân đen + đuôi; Nốt Trắng (2 phách) có thân rỗng + đuôi; Nốt Tròn (4 phách) chỉ có hình bầu dục rỗng không có đuôi, ngân suốt cả ô nhịp 4/4.",
+            "en": "Quarter note (1 beat) has a filled head + stem; Half note (2 beats) has a hollow head + stem; Whole note (4 beats) is a hollow oval with no stem, ringing for a full 4/4 measure."
+          }
+        },
+        {
+          "heading": { "vi": "Đọc trước nốt kế tiếp", "en": "Look Ahead on the Staff" },
+          "body": {
+            "vi": "Hãy tận dụng đường nét đứt nối giữa các nốt nhạc để biết trước ngón tay cần giữ nguyên hay chuyển sang phím kế bên.",
+            "en": "Use the dashed guide path between notes to anticipate whether to repeat the same key or step to the adjacent finger."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "Ngón cái (1) cho các nốt C4", "en": "Thumb (1) for all C4 notes" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "Ngón trỏ (2) cho các nốt D4", "en": "Index finger (2) for all D4 notes" } }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm nhẩm đều '1 - 2 - 3 - 4' trong đầu. Ở nốt trắng cuối mỗi câu, nhớ giữ ngân đủ 2 phách nhé!",
+        "en": "Count '1 - 2 - 3 - 4' steadily. Hold each half note at the end of a phrase for a full 2 beats."
+      },
+      "practiceGoal": {
+        "vi": "Hoàn thành Bước 1 (Chế độ Chờ) rồi chuyển sang Bước 2 (60%) và Bước 3 (100% có nhạc đệm).",
+        "en": "Finish Step 1 (Wait Mode), then advance to Step 2 (60% Slow) and Step 3 (100% with Backing Track)."
+      }
+    },
+    "day2_drill": {
+      "badge": { "vi": "CƠ BẢN 1 • CHẶNG 2", "en": "BASICS 1 • MILESTONE 2" },
+      "title": { "vi": "Mở rộng sang nốt Mi (E4) — Vị trí 3 ngón", "en": "Adding E4 — The 3-Finger Position" },
+      "overview": {
+        "vi": "Chào mừng nốt nhạc mới: Mi (E4)! Nốt E4 nằm ngay trên dòng kẻ thứ nhất (dưới cùng) của khuông nhạc khóa Sol và được bấm bằng ngón giữa (ngón 3).",
+        "en": "Meet your third note: E4! E4 sits directly on the bottom line (Line 1) of the Treble Staff and is played with your middle finger (finger 3)."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Vị trí E4 trên phím đàn & khuông nhạc", "en": "Locating E4 on Keys & Staff" },
+          "body": {
+            "vi": "Trên phím đàn, E4 là phím trắng nằm ngay bên phải cụm 2 phím đen. Trên khuông nhạc, dòng kẻ thứ 1 chạy xuyên qua chính giữa đầu nốt E4.",
+            "en": "On the keyboard, E4 is the white key immediately to the right of the 2-black-key group. On the staff, Line 1 passes directly through the center of the E4 notehead."
+          }
+        },
+        {
+          "heading": { "vi": "Bước liền bậc (Step) và Bước nhảy (Skip)", "en": "Steps vs. Skips" },
+          "body": {
+            "vi": "Đi từ C → D → E là bước liền bậc (từng phím liền kề). Đi thẳng từ C → E (bỏ qua D) gọi là quãng 3 (Skip) — dùng ngón 1 rồi sang ngay ngón 3.",
+            "en": "Moving C → D → E is a step (adjacent keys). Jumping straight from C → E (skipping D) is a 3rd interval (skip) — play finger 1 then finger 3."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón cái (1)", "en": "C4 — Thumb (1)" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "D4 — Ngón trỏ (2)", "en": "D4 — Index finger (2)" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón giữa (3), nằm trên dòng kẻ 1", "en": "E4 — Middle finger (3), sits on Line 1" } }
+      ],
+      "rhythmTip": {
+        "vi": "Giữ lực bấm đều giữa cả 3 ngón. Tránh để ngón 3 bị yếu hoặc sụp đốt ngón khi nhấn phím E4.",
+        "en": "Aim for even volume across all 3 fingers. Keep finger 3 curved without collapsing the knuckle."
+      },
+      "practiceGoal": {
+        "vi": "Luyện độc lập 3 ngón 1–2–3 đi lên, đi xuống và nhảy quãng C4–E4 chính xác.",
+        "en": "Build smooth independence across fingers 1–2–3 ascending, descending, and skipping C4–E4."
+      }
+    },
+    "day2_song": {
+      "badge": { "vi": "BÀI HÁT • CHẶNG 2", "en": "SONG • MILESTONE 2" },
+      "title": { "vi": "Mary Had a Little Lamb", "en": "Mary Had a Little Lamb" },
+      "overview": {
+        "vi": "Bản nhạc kinh điển đầu tiên dành cho mọi người mới học Piano! Toàn bộ giai điệu chỉ sử dụng 3 nốt C4, D4, E4 giúp bạn tập trung 100% vào sự mượt mà (Legato) giữa các ngón tay.",
+        "en": "A timeless first piano song! Using only C4, D4, and E4, it lets you focus 100% on smooth legato phrasing and steady rhythm."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Kỹ thuật Legato (Liên tiếng mượt mà)", "en": "Smooth Legato Technique" },
+          "body": {
+            "vi": "Khi chuyển từ E4 → D4 → C4, chỉ nhấc ngón trước lên ngay khoảnh khắc ngón sau chạm phím, tạo ra dòng âm thanh liền mạch không bị đứt quãng.",
+            "en": "When walking down E4 → D4 → C4, release the previous key just as the next finger depresses its key, creating a seamless singing line."
+          }
+        },
+        {
+          "heading": { "vi": "Nhận diện câu nhạc lặp lại", "en": "Recognizing Musical Phrases" },
+          "body": {
+            "vi": "Bài hát gồm 2 nửa gần giống nhau, chỉ khác ở ô nhịp kết thúc về nốt C4 ngân dài. Nhận ra cấu trúc lặp giúp bạn đọc bản nhạc nhanh gấp đôi.",
+            "en": "The melody has two nearly identical halves, differing only in the final cadence landing on C4. Spotting patterns doubles your sight-reading speed."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "D4 — Ngón 2", "en": "D4 — Finger 2" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3 (nốt mở đầu bài)", "en": "E4 — Finger 3 (opening note)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Chú ý nhóm 3 nốt E–E–E (Đen – Đen – Trắng) và D–D–D (Đen – Đen – Trắng) đều kết thúc bằng nốt ngân 2 phách.",
+        "en": "Notice the repeating E–E–E and D–D–D motifs: quarter, quarter, then a 2-beat half note."
+      },
+      "practiceGoal": {
+        "vi": "Đạt 3 sao ở tốc độ 100% để mở khóa thử thách Vương miện (đọc không cần chữ cái).",
+        "en": "Earn 3 stars at 100% tempo to unlock the Blind Reading Crown challenge."
+      }
+    },
+    "day3_drill": {
+      "badge": { "vi": "CƠ BẢN 1 • CHẶNG 3", "en": "BASICS 1 • MILESTONE 3" },
+      "title": { "vi": "Vị trí 5 ngón chuẩn (C4–G4 Pentascale)", "en": "The 5-Finger C Position (C4–G4)" },
+      "overview": {
+        "vi": "Hôm nay bạn hoàn thiện đủ cả 5 ngón tay phải bằng cách thêm Fa (F4 - ngón 4) và Sol (G4 - ngón 5). Đây gọi là 'C Position' — nền tảng quan trọng nhất cho hàng trăm bài hát Piano.",
+        "en": "Today you complete all five right-hand fingers by adding F4 (finger 4) and G4 (finger 5). This is the classic 'C Position', the foundation for hundreds of piano pieces."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Đọc nốt Fa (F4) & Sol (G4)", "en": "Reading F4 & G4 on the Staff" },
+          "body": {
+            "vi": "Nốt F4 nằm gọn trong khe thứ nhất (giữa dòng 1 và dòng 2). Nốt G4 nằm ngay trên dòng kẻ thứ 2 — chính là dòng mà vòng xoáy của Khóa Sol (G-Clef) ôm lấy!",
+            "en": "F4 sits inside Space 1 (between Line 1 and Line 2). G4 sits directly on Line 2 — the exact line wrapped by the spiral of the Treble (G) Clef!"
+          }
+        },
+        {
+          "heading": { "vi": "Kiểm soát ngón 4 & ngón 5 (ngón yếu)", "en": "Strengthening Fingers 4 & 5" },
+          "body": {
+            "vi": "Ngón áp út (4) và ngón út (5) tự nhiên yếu hơn các ngón khác. Hãy giữ lòng bàn tay vòm cao, dùng trọng lượng cánh tay nhẹ nhàng hỗ trợ thay vì gồng cứng.",
+            "en": "The ring (4) and pinky (5) fingers are naturally weaker. Maintain a rounded hand arch and use gentle arm weight rather than stiff finger tension."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "D4 — Ngón 2", "en": "D4 — Finger 2" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3", "en": "E4 — Finger 3" } },
+        { "midi": 65, "finger": 4, "tip": { "vi": "F4 — Ngón 4 (khe 1)", "en": "F4 — Finger 4 (Space 1)" } },
+        { "midi": 67, "finger": 5, "tip": { "vi": "G4 — Ngón 5 (dòng 2 — Khóa Sol)", "en": "G4 — Finger 5 (Line 2 — G Clef)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Chạy đều từ C4 lên G4 rồi xuống C4, sau đó thử hợp âm rải C–E–G (ngón 1–3–5).",
+        "en": "Walk smoothly up C4 to G4 and back down, then play the C–E–G broken chord (fingers 1–3–5)."
+      },
+      "practiceGoal": {
+        "vi": "Đặt cố định 5 ngón lên 5 phím C–D–E–F–G mà không cần dịch chuyển bàn tay.",
+        "en": "Keep all 5 fingers anchored over C–D–E–F–G without shifting your hand."
+      }
+    },
+    "day3_song": {
+      "badge": { "vi": "BÀI HÁT • CHẶNG 3", "en": "SONG • MILESTONE 3" },
+      "title": { "vi": "Ode to Joy (Beethoven)", "en": "Ode to Joy (Beethoven)" },
+      "overview": {
+        "vi": "Giai điệu hào hùng từ Giao hưởng số 9 của Beethoven! Tuyệt tác này hoàn toàn vừa vặn trong vị trí 5 ngón C4–G4, giúp bạn luyện đọc liền bậc lên xuống cực kỳ tự nhiên.",
+        "en": "The triumphant theme from Beethoven's 9th Symphony! It fits completely inside the 5-finger C4–G4 position, making it ideal for fluent stepwise reading."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Di chuyển theo hướng đường nét giai điệu", "en": "Reading Melodic Contour" },
+          "body": {
+            "vi": "Thay vì đánh vần từng tên nốt rời rạc, hãy nhìn hướng đi lên/đi xuống của các nốt liên tiếp: E–E–F–G–G–F–E–D–C–C–D–E.",
+            "en": "Instead of spelling every note from scratch, read the contour: stepping up E–E–F–G then stepping smoothly down G–F–E–D–C."
+          }
+        },
+        {
+          "heading": { "vi": "Cái kết mở (Half Cadence) & Cái kết đóng (Full Cadence)", "en": "Open vs. Closed Endings" },
+          "body": {
+            "vi": "Câu 1 dừng ở nốt D4 (tạo cảm giác chờ đợi), câu 2 kết trọn vẹn về nốt chủ âm C4.",
+            "en": "Phrase 1 pauses on D4 (leaving gentle tension), while Phrase 2 resolves home to C4."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "D4 — Ngón 2", "en": "D4 — Finger 2" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3 (bắt đầu bài)", "en": "E4 — Finger 3 (starts the melody)" } },
+        { "midi": 65, "finger": 4, "tip": { "vi": "F4 — Ngón 4", "en": "F4 — Finger 4" } },
+        { "midi": 67, "finger": 5, "tip": { "vi": "G4 — Ngón 5", "en": "G4 — Finger 5" } }
+      ],
+      "rhythmTip": {
+        "vi": "Giữ nhịp 4/4 thật vững, chú ý 2 nốt Trắng ở cuối mỗi vế (E–D ở vế 1, D–C ở vế 2).",
+        "en": "Keep a steady 4/4 march pulse and hold the final two half notes of each phrase cleanly."
+      },
+      "practiceGoal": {
+        "vi": "Chơi trọn vẹn Ode to Joy ở tốc độ 96 BPM cùng hợp âm đệm hòa tấu.",
+        "en": "Perform Ode to Joy smoothly at 96 BPM with the full backing accompaniment."
+      }
+    },
+    "day4_drill": {
+      "badge": { "vi": "CƠ BẢN 2 • CHẶNG 4", "en": "BASICS 2 • MILESTONE 4" },
+      "title": { "vi": "Làm chủ Nhịp phách Đen & Trắng", "en": "Mastering Quarter & Half-Note Rhythm" },
+      "overview": {
+        "vi": "Chuyển sang Giai đoạn 2: bạn sẽ rèn luyện cảm nhận nhịp phách chính xác với Metronome — biết chính xác khi nào đi đều từng phách và khi nào phải giữ ngân đúng 2 phách mà không bị vội.",
+        "en": "Welcome to Basics 2! Here you train rhythmic precision with the Metronome — feeling when to move on every beat and when to hold a full 2-beat half note without rushing."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Phách mạnh & Phách nhẹ trong nhịp 4/4", "en": "Strong & Weak Beats in 4/4" },
+          "body": {
+            "vi": "Trong nhịp 4/4, tiếng gõ Metronome phách 1 luôn cao và rõ hơn (phách mạnh), các phách 2–3–4 nhẹ hơn. Hãy bám chặt vào phách 1 đầu mỗi ô nhịp.",
+            "en": "In 4/4 time, the Metronome accents Beat 1 with a higher pitch. Anchor your phrases to that Beat 1 click at every barline."
+          }
+        },
+        {
+          "heading": { "vi": "Không đánh vội ở nốt Trắng", "en": "Avoid Rushing Half Notes" },
+          "body": {
+            "vi": "Lỗi phổ biến nhất của người mới là nhấc tay quá sớm ở nốt trắng. Hãy nghe đủ 2 tiếng 'tích - tách' của Metronome trước khi chuyển sang nốt tiếp theo.",
+            "en": "A common beginner habit is rushing past half notes. Listen for two full metronome clicks before playing the next note."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "D4 — Ngón 2", "en": "D4 — Finger 2" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3", "en": "E4 — Finger 3" } },
+        { "midi": 65, "finger": 4, "tip": { "vi": "F4 — Ngón 4", "en": "F4 — Finger 4" } },
+        { "midi": 67, "finger": 5, "tip": { "vi": "G4 — Ngón 5", "en": "G4 — Finger 5" } }
+      ],
+      "rhythmTip": {
+        "vi": "Hãy tập Bước 2 (60% + Metronome) thật kỹ để đạt điểm Timing trên 90% trước khi tăng lên 100%.",
+        "en": "Practice Step 2 (60% + Metronome) until your Timing Accuracy exceeds 90%, then step up to 100%."
+      },
+      "practiceGoal": {
+        "vi": "Đạt độ chính xác Timing >= 85% với nhịp Đen – Trắng xen kẽ.",
+        "en": "Achieve 85%+ Timing Accuracy across alternating quarter and half notes."
+      }
+    },
+    "day4_song": {
+      "badge": { "vi": "BÀI HÁT • CHẶNG 4", "en": "SONG • MILESTONE 4" },
+      "title": { "vi": "Twinkle, Twinkle, Little Star", "en": "Twinkle, Twinkle, Little Star" },
+      "overview": {
+        "vi": "Bài hát mở rộng lên nốt mới: La (A4 — khe thứ 2 trên khuông nhạc)! Bạn sẽ học cách vươn nhẹ ngón út sang A4 khi nhảy quãng 5 từ C4 lên G4.",
+        "en": "This beloved melody introduces a new note: A4 (Space 2 on the staff)! You will practice stretching smoothly up to A4 after the opening 5th leap from C4 to G4."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Nốt La (A4) & Quãng nhảy 5 (C4 → G4)", "en": "New Note A4 & the 5th Leap (C4 → G4)" },
+          "body": {
+            "vi": "Nốt A4 nằm gọn trong khe thứ 2 (giữa dòng 2 và dòng 3). Để vươn tới A4 dễ dàng, hãy bấm G4 bằng ngón 4 để dành ngón út (5) cho A4!",
+            "en": "A4 sits inside Space 2 (between Line 2 and Line 3). Play G4 with finger 4 so your pinky (5) is ready right above A4!"
+          }
+        },
+        {
+          "heading": { "vi": "Cấu trúc nhịp Đen – Trắng đều đặn", "en": "Balanced Phrase Rhythm" },
+          "body": {
+            "vi": "Mỗi câu nhạc gồm 6 nốt đen nối tiếp rồi nghỉ ngân ở 1 nốt trắng 2 phách (1-2-3-4 | 1-2-3-4).",
+            "en": "Every phrase flows with 6 steady quarter notes leading into a relaxing 2-beat half note."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 64, "finger": 2, "tip": { "vi": "E4 — Ngón 2 (khi dịch tay nhẹ)", "en": "E4 — Finger 2 (slight shift)" } },
+        { "midi": 65, "finger": 3, "tip": { "vi": "F4 — Ngón 3", "en": "F4 — Finger 3" } },
+        { "midi": 67, "finger": 4, "tip": { "vi": "G4 — Ngón 4 (nhường ngón 5 cho A4)", "en": "G4 — Finger 4 (frees finger 5 for A4)" } },
+        { "midi": 69, "finger": 5, "tip": { "vi": "A4 — Ngón út (5), nằm ở khe 2", "en": "A4 — Pinky (5), sits in Space 2" } }
+      ],
+      "rhythmTip": {
+        "vi": "Chuẩn bị sẵn vị trí ngón 4 ở G4 ngay khi đang đánh 2 nốt C4 đầu tiên để bước nhảy không bị khựng.",
+        "en": "Prepare finger 4 over G4 while playing the first two C4 notes so the leap feels effortless."
+      },
+      "practiceGoal": {
+        "vi": "Chuyển tay mượt mà giữa C4–G4–A4 và giữ đều nhịp 94 BPM.",
+        "en": "Execute the C4–G4–A4 stretch smoothly at a steady 94 BPM."
+      }
+    },
+    "day5_drill": {
+      "badge": { "vi": "CƠ BẢN 2 • CHẶNG 5", "en": "BASICS 2 • MILESTONE 5" },
+      "title": { "vi": "Thử thách Tốc độ & Phản xạ 5 Ngón", "en": "5-Finger Speed & Agility Challenge" },
+      "overview": {
+        "vi": "Bài tập tăng tốc phản xạ 5 ngón ở nhịp 104 BPM! Các bước liền bậc xen kẽ bước nhảy quãng 3 và quãng 4 giúp ngón tay của bạn nhanh nhẹn, gọn gàng và sẵn sàng cho các bản nhạc tốc độ cao.",
+        "en": "An agility workout at 104 BPM! Mixing steps with 3rd and 4th leaps builds crisp finger reflexes and prepares your hand for faster repertoire."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Thả lỏng cổ tay khi tăng tốc độ", "en": "Staying Relaxed at Higher Tempos" },
+          "body": {
+            "vi": "Khi đánh nhanh, đừng nâng ngón tay quá cao khỏi mặt phím. Giữ đầu ngón sát mặt phím giúp rút ngắn quãng đường và đánh chính xác hơn.",
+            "en": "At faster tempos, avoid lifting fingers high off the keys. Keeping fingertips close to the key surface reduces travel time and improves accuracy."
+          }
+        },
+        {
+          "heading": { "vi": "Đọc theo cụm 4 nốt (Chunking)", "en": "Reading in 4-Note Chunks" },
+          "body": {
+            "vi": "Hãy nhìn cả ô nhịp 4 nốt như một hình khối duy nhất thay vì đọc từng nốt đơn lẻ.",
+            "en": "Group each 4-beat measure visually as a single shape instead of reading one isolated note at a time."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "D4 — Ngón 2", "en": "D4 — Finger 2" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3", "en": "E4 — Finger 3" } },
+        { "midi": 65, "finger": 4, "tip": { "vi": "F4 — Ngón 4", "en": "F4 — Finger 4" } },
+        { "midi": 67, "finger": 5, "tip": { "vi": "G4 — Ngón 5", "en": "G4 — Finger 5" } }
+      ],
+      "rhythmTip": {
+        "vi": "Bắt đầu ở Bước 2 (60% ≈ 62 BPM) cho quen tay trước khi bứt tốc lên 104 BPM!",
+        "en": "Warm up in Step 2 (60% ≈ 62 BPM) to lock in finger patterns before sprinting at 104 BPM!"
+      },
+      "practiceGoal": {
+        "vi": "Hoàn thành chuỗi chạy ngón 104 BPM với độ chính xác Nốt nhạc >= 90%.",
+        "en": "Complete the 104 BPM agility run with 90%+ Note Accuracy."
+      }
+    },
+    "day5_song": {
+      "badge": { "vi": "BÀI TỐT NGHIỆP • CHẶNG 5", "en": "GRADUATION SONG • MILESTONE 5" },
+      "title": { "vi": "Happy Birthday (Giai điệu chính)", "en": "Happy Birthday (Main Melody)" },
+      "overview": {
+        "vi": "Bài tốt nghiệp Giai đoạn Cơ bản! Bạn sẽ chơi giai điệu quen thuộc nhất thế giới ở nhịp 3/4 và thực hiện bước nhảy quãng 8 (Octave) ấn tượng từ Đô Trung (C4) lên Đô Cao (C5)!",
+        "en": "Your Basics Graduation piece! You will play the world's most recognizable melody in 3/4 time, featuring an expressive octave leap from Middle C (C4) up to High C (C5)!"
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Nhịp 3/4 (Nhịp điệu Waltz)", "en": "3/4 Time Signature (Waltz Feel)" },
+          "body": {
+            "vi": "Nhịp 3/4 có 3 phách trong mỗi ô nhịp, đếm '1 - 2 - 3, 1 - 2 - 3' tạo cảm giác lắc lư vui tươi như điệu van-xơ.",
+            "en": "3/4 time has 3 beats per measure — count '1 - 2 - 3, 1 - 2 - 3' for a buoyant waltz feel."
+          }
+        },
+        {
+          "heading": { "vi": "Quãng 8 (Octave): C4 lên C5", "en": "The Octave Leap: C4 to C5" },
+          "body": {
+            "vi": "Nốt C5 nằm ở khe thứ 3 (giữa dòng 3 và dòng 4). Khi thấy bước nhảy từ C4 lên C5, mở nhẹ bàn tay để ngón cái ở C4 và ngón út (5) chạm C5.",
+            "en": "High C (C5) sits in Space 3 (between Lines 3 and 4). Open your hand gracefully from thumb (1) on C4 to pinky (5) on C5."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1 (điểm tựa)", "en": "C4 — Finger 1 (anchor)" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3", "en": "E4 — Finger 3" } },
+        { "midi": 65, "finger": 4, "tip": { "vi": "F4 — Ngón 4", "en": "F4 — Finger 4" } },
+        { "midi": 67, "finger": 5, "tip": { "vi": "G4 — Ngón 5", "en": "G4 — Finger 5" } },
+        { "midi": 72, "finger": 5, "tip": { "vi": "C5 — Ngón út (5), khe 3 (bước nhảy cao trào)", "en": "C5 — Pinky (5), Space 3 (climactic octave leap)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Nhấn nhẹ câu cao trào 'Happy Birth-day dear...' khi nhảy lên nốt C5!",
+        "en": "Give a warm accent on the C5 octave leap for the celebratory climax!"
+      },
+      "practiceGoal": {
+        "vi": "Tự tin biểu diễn trọn vẹn Happy Birthday ở tốc độ 100% cùng nhạc đệm.",
+        "en": "Perform Happy Birthday confidently at 100% tempo with backing chords."
+      }
+    },
+    "lib_fur_elise": {
+      "badge": { "vi": "NÂNG CAO • CỔ ĐIỂN", "en": "ADVANCED • CLASSICAL" },
+      "title": { "vi": "Für Elise (Beethoven) — Nốt thăng & Dịch tay", "en": "Für Elise (Beethoven) — Sharps & Hand Shifts" },
+      "overview": {
+        "vi": "Khám phá kiệt tác bất hủ của Beethoven! Bài học giới thiệu nốt phím đen (D#5 và G#4) và kỹ thuật chuyển động mềm mại trên quãng cao E5–D#5.",
+        "en": "Explore Beethoven's iconic masterpiece! This lesson introduces black keys (D#5 and G#4) and delicate upper-register movement between E5 and D#5."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Làm quen Phím Đen (Dấu Thăng #)", "en": "Introducing Black Keys (Sharps #)" },
+          "body": {
+            "vi": "Dấu thăng (#) nâng cao độ nốt lên nửa cung — chính là phím đen ngay sát bên phải phím trắng. D#5 là phím đen bên phải D5; G#4 là phím đen bên phải G4.",
+            "en": "A sharp (#) raises a note by one half-step — the black key immediately to the right. D#5 is the black key right of D5; G#4 is right of G4."
+          }
+        },
+        {
+          "heading": { "vi": "Chuyển đổi mượt giữa ngón 5 và ngón 4", "en": "Smooth 5–4 Alternation" },
+          "body": {
+            "vi": "Mô-típ mở đầu nổi tiếng E5–D#5–E5–D#5–E5 được đánh luân phiên nhẹ nhàng bằng ngón 5 (E5) và ngón 4 (D#5), cổ tay xoay rất nhỏ để không mỏi.",
+            "en": "The famous E5–D#5–E5–D#5–E5 motif alternates lightly between finger 5 (E5) and finger 4 (D#5) with tiny, relaxed wrist rotations."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 76, "finger": 5, "tip": { "vi": "E5 — Ngón 5 (khe 4)", "en": "E5 — Finger 5 (Space 4)" } },
+        { "midi": 75, "finger": 4, "tip": { "vi": "D#5 — Ngón 4 trên phím đen bên phải D5", "en": "D#5 — Finger 4 on black key right of D5" } },
+        { "midi": 71, "finger": 2, "tip": { "vi": "B4 — Ngón 2 (dòng giữa)", "en": "B4 — Finger 2 (middle line)" } },
+        { "midi": 69, "finger": 1, "tip": { "vi": "A4 — Ngón 1 (điểm nghỉ câu)", "en": "A4 — Finger 1 (phrase landing)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Đừng đánh quá nhanh — Für Elise đẹp nhất khi các nốt đều đặn, ngân nga và mềm mại ở nhịp 3/4.",
+        "en": "Avoid rushing — Für Elise shines when every note is even, lyrical, and gentle in 3/4 time."
+      },
+      "practiceGoal": {
+        "vi": "Chinh phục chủ đề chính Für Elise không sai nốt phím đen D#5 và G#4.",
+        "en": "Master the main Für Elise theme with clean accuracy on D#5 and G#4."
+      }
+    },
+    "lib_canon_in_d": {
+      "badge": { "vi": "NÂNG CAO • BAROQUE", "en": "ADVANCED • BAROQUE" },
+      "title": { "vi": "Canon in D (Pachelbel) — Giai điệu đi xuống", "en": "Canon in D (Pachelbel) — Descending Melody" },
+      "overview": {
+        "vi": "Bản hòa tấu Baroque được yêu thích nhất mọi thời đại, chuyển soạn sang giọng Đô trưởng (toàn phím trắng) để bạn tập trung vào sự ngân vang đều đặn của chuỗi nốt Trắng đi xuống từ E5 về G4.",
+        "en": "The most beloved Baroque piece of all time, arranged in C major (all white keys) so you can focus on singing half-note phrases descending from E5 down to G4."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Chuỗi hòa âm Canon kinh điển", "en": "The Classic Canon Progression" },
+          "body": {
+            "vi": "Giai điệu mở đầu đi xuống từng bậc mượt mà: E5 → D5 → C5 → B4 → A4 → G4 → A4 → B4, mỗi nốt ngân trọn 2 phách tạo cảm giác trang nghiêm, sâu lắng.",
+            "en": "The opening line descends step by step: E5 → D5 → C5 → B4 → A4 → G4 → A4 → B4, each ringing for 2 full beats."
+          }
+        },
+        {
+          "heading": { "vi": "Đọc nốt trên nửa trên Khuông nhạc", "en": "Reading the Upper Treble Staff" },
+          "body": {
+            "vi": "Làm quen các nốt cao: B4 (dòng 3), C5 (khe 3), D5 (dòng 4) và E5 (khe 4).",
+            "en": "Get fluent with upper-staff notes: B4 (Line 3), C5 (Space 3), D5 (Line 4), and E5 (Space 4)."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 76, "finger": 5, "tip": { "vi": "E5 — Ngón 5 (khe 4)", "en": "E5 — Finger 5 (Space 4)" } },
+        { "midi": 74, "finger": 4, "tip": { "vi": "D5 — Ngón 4 (dòng 4)", "en": "D5 — Finger 4 (Line 4)" } },
+        { "midi": 72, "finger": 3, "tip": { "vi": "C5 — Ngón 3 (khe 3)", "en": "C5 — Finger 3 (Space 3)" } },
+        { "midi": 71, "finger": 2, "tip": { "vi": "B4 — Ngón 2 (dòng 3)", "en": "B4 — Finger 2 (Line 3)" } },
+        { "midi": 69, "finger": 1, "tip": { "vi": "A4 — Ngón 1 (khe 2)", "en": "A4 — Finger 1 (Space 2)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Nửa đầu là các nốt Trắng khoan thai (2 phách), nửa sau chuyển sang nốt Đen linh hoạt (1 phách).",
+        "en": "The first half flows in stately 2-beat half notes, then blossoms into moving 1-beat quarter notes."
+      },
+      "practiceGoal": {
+        "vi": "Giữ âm thanh ngân vang đều đặn và chuyển mượt sang đoạn nốt đen ở nửa sau.",
+        "en": "Maintain lyrical phrasing and transition smoothly into the quarter-note second half."
+      }
+    },
+    "lib_jingle_bells_full": {
+      "badge": { "vi": "THƯ VIỆN • CƠ BẢN", "en": "LIBRARY • BEGINNER" },
+      "title": { "vi": "Jingle Bells (Điệp khúc đầy đủ)", "en": "Jingle Bells (Full Chorus)" },
+      "overview": {
+        "vi": "Phiên bản điệp khúc đầy đủ trên vị trí 5 ngón C4–G4! Bài hát giúp luyện đánh lặp nốt nhanh gọn (E–E–E, F–F–F–F) và giữ tốc độ vui tươi 104 BPM.",
+        "en": "The full festive chorus in 5-finger C4–G4 position! Great for crisp repeated notes (E–E–E, F–F–F–F) and upbeat 104 BPM energy."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Kỹ thuật đánh lặp lại cùng một phím", "en": "Crisp Repeated-Note Technique" },
+          "body": {
+            "vi": "Khi đánh liên tiếp 3–4 nốt E4 hoặc F4, để phím đàn nảy lên hết rồi mới nhấn tiếp bằng chuyển động cổ tay nhẹ nhàng.",
+            "en": "When repeating E4 or F4 rapidly, let the key rebound completely with a light wrist bounce."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "D4 — Ngón 2", "en": "D4 — Finger 2" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3 (nốt chủ đạo điệp khúc)", "en": "E4 — Finger 3 (main chorus note)" } },
+        { "midi": 65, "finger": 4, "tip": { "vi": "F4 — Ngón 4", "en": "F4 — Finger 4" } },
+        { "midi": 67, "finger": 5, "tip": { "vi": "G4 — Ngón 5", "en": "G4 — Finger 5" } }
+      ],
+      "rhythmTip": {
+        "vi": "Chú ý 2 nốt Tròn (4 phách) ở giữa và cuối điệp khúc — ngân tròn đầy trọn 1 ô nhịp.",
+        "en": "Hold both whole notes (4 beats) in the middle and finale for the full measure."
+      },
+      "practiceGoal": {
+        "vi": "Đạt 3 sao ở tốc độ 104 BPM với tiếng đàn giòn giã, vui tươi.",
+        "en": "Score 3 stars at 104 BPM with bright, bouncy articulation."
+      }
+    },
+    "lib_silent_night": {
+      "badge": { "vi": "NÂNG CAO • NHỊP 3/4", "en": "ADVANCED • 3/4 WALTZ" },
+      "title": { "vi": "Silent Night (Đêm Thánh Vô Cùng)", "en": "Silent Night" },
+      "overview": {
+        "vi": "Giai điệu Giáng sinh êm dịu ở nhịp 3/4 chậm rãi (74 BPM). Bạn sẽ luyện chuyển vị trí tay nhẹ nhàng từ G4–A4–E4 lên vùng cao D5–B4–C5.",
+        "en": "A serene holiday classic in gentle 3/4 time (74 BPM), practicing smooth hand shifts from G4–A4–E4 up to the radiant D5–B4–C5 peak."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Cảm nhận nhịp 3/4 êm ái", "en": "Feeling Flowing 3/4 Time" },
+          "body": {
+            "vi": "Đếm đều '1 - 2 - 3' nhẹ nhàng như sóng vỗ. Nốt đầu mỗi câu ngân 2 phách rồi chuyển sang nốt 1 phách.",
+            "en": "Count a gentle '1 - 2 - 3' sway, holding 2-beat half notes gracefully into each 1-beat step."
+          }
+        },
+        {
+          "heading": { "vi": "Dịch chuyển bàn tay lên D5", "en": "Shifting Up to D5" },
+          "body": {
+            "vi": "Ở giữa bài, nhấc nhẹ cổ tay đặt ngón út (5) lên D5 (dòng kẻ 4) để chơi câu cao trào thật trong trẻo.",
+            "en": "Midway through, glide your hand smoothly so pinky (5) lands on D5 (Line 4) for the luminous high phrase."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 64, "finger": 1, "tip": { "vi": "E4 — Ngón 1", "en": "E4 — Finger 1" } },
+        { "midi": 67, "finger": 3, "tip": { "vi": "G4 — Ngón 3", "en": "G4 — Finger 3" } },
+        { "midi": 69, "finger": 4, "tip": { "vi": "A4 — Ngón 4", "en": "A4 — Finger 4" } },
+        { "midi": 72, "finger": 4, "tip": { "vi": "C5 — Ngón 4 (khe 3)", "en": "C5 — Finger 4 (Space 3)" } },
+        { "midi": 74, "finger": 5, "tip": { "vi": "D5 — Ngón 5 (dòng 4)", "en": "D5 — Finger 5 (Line 4)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Chơi chậm rãi, thả lỏng và nhấn lực nhẹ (Piano - p) để giữ đúng không khí sâu lắng.",
+        "en": "Keep a gentle touch and relaxed tempo to preserve the peaceful lullaby mood."
+      },
+      "practiceGoal": {
+        "vi": "Dịch chuyển tay lên D5–B4–C5 mượt mà không bị vấp nhịp.",
+        "en": "Execute the upward shift to D5–B4–C5 smoothly in time."
+      }
+    },
+    "lib_london_bridge": {
+      "badge": { "vi": "THƯ VIỆN • CƠ BẢN", "en": "LIBRARY • BEGINNER" },
+      "title": { "vi": "London Bridge Is Falling Down", "en": "London Bridge Is Falling Down" },
+      "overview": {
+        "vi": "Dân ca Anh vui nhộn sử dụng 6 nốt từ C4 đến A4. Bài học giúp bạn rèn sự linh hoạt giữa ngón 4 (G4) và ngón 5 (A4) cùng câu kết nhảy quãng D4–G4–E4–C4.",
+        "en": "A cheerful English folk song spanning C4 to A4, building agility between fingers 4 (G4) and 5 (A4) plus a lively D4–G4–E4–C4 finale."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Vị trí tay phải từ D4 đến A4", "en": "Right-Hand D4–A4 Position" },
+          "body": {
+            "vi": "Đặt ngón 1 ở D4, ngón 2 ở E4, ngón 3 ở F4, ngón 4 ở G4 và ngón 5 ở A4 — chỉ cần mở nhẹ ngón cái xuống C4 ở nốt kết bài!",
+            "en": "Rest fingers 1–5 over D4–E4–F4–G4–A4, then reach thumb (1) gently down to C4 for the closing note!"
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1 (nốt kết bài)", "en": "C4 — Finger 1 (final note)" } },
+        { "midi": 62, "finger": 1, "tip": { "vi": "D4 — Ngón 1/2", "en": "D4 — Finger 1/2" } },
+        { "midi": 64, "finger": 2, "tip": { "vi": "E4 — Ngón 2", "en": "E4 — Finger 2" } },
+        { "midi": 67, "finger": 4, "tip": { "vi": "G4 — Ngón 4", "en": "G4 — Finger 4" } },
+        { "midi": 69, "finger": 5, "tip": { "vi": "A4 — Ngón 5", "en": "A4 — Finger 5" } }
+      ],
+      "rhythmTip": {
+        "vi": "Giữ nhịp 98 BPM đều đặn và nhấn nhẹ đầu mỗi ô nhịp 4/4.",
+        "en": "Keep a lively 98 BPM groove with a light accent on Beat 1 of every measure."
+      },
+      "practiceGoal": {
+        "vi": "Đọc mượt các bước đi lên xuống giữa G4–A4–G4–F4–E4–F4–G4.",
+        "en": "Play the rolling G4–A4–G4–F4–E4–F4–G4 contour cleanly."
+      }
+    },
+    "lib_frere_jacques": {
+      "badge": { "vi": "THƯ VIỆN • CƠ BẢN", "en": "LIBRARY • BEGINNER" },
+      "title": { "vi": "Frère Jacques (Kìa Con Bướm Vàng)", "en": "Frère Jacques" },
+      "overview": {
+        "vi": "Giai điệu tuổi thơ quen thuộc được xây dựng từ 4 câu nhạc ngắn lặp đôi (A–A–B–B–C–C). Cực kỳ phù hợp để luyện trí nhớ âm nhạc và khả năng đọc khuông không cần nhìn chữ.",
+        "en": "A beloved childhood round built from paired repeating motifs (A–A–B–B–C–C) — ideal for musical memory and Blind Reading practice."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Cấu trúc lặp đôi (Call & Echo)", "en": "Paired Motif Structure" },
+          "body": {
+            "vi": "Mỗi câu nhạc ngắn được chơi 2 lần liên tiếp (C–D–E–C x2, E–F–G x2). Hãy tận dụng nhịp nghỉ ở nốt Trắng để chuẩn bị cho câu kế tiếp.",
+            "en": "Every short motif plays twice in a row (C–D–E–C x2, E–F–G x2). Use each half note to look ahead to the next phrase."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 62, "finger": 2, "tip": { "vi": "D4 — Ngón 2", "en": "D4 — Finger 2" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3", "en": "E4 — Finger 3" } },
+        { "midi": 65, "finger": 4, "tip": { "vi": "F4 — Ngón 4", "en": "F4 — Finger 4" } },
+        { "midi": 67, "finger": 5, "tip": { "vi": "G4 — Ngón 5 (dịch sang ngón 4 khi lên A4)", "en": "G4 — Finger 5 (or 4 when reaching A4)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Giữ nhịp 4/4 vui tươi 96 BPM, tránh tăng tốc ở đoạn 'G–A–G–F–E–C'.",
+        "en": "Maintain a steady 96 BPM pulse and avoid speeding up on the 'G–A–G–F–E–C' run."
+      },
+      "practiceGoal": {
+        "vi": "Chinh phục cả Vương miện Đọc Khuông (Blind Reading) cho bài hát này!",
+        "en": "Earn the Blind Reading Crown on this familiar melody!"
+      }
+    },
+    "lib_row_boat": {
+      "badge": { "vi": "NÂNG CAO • NHỊP 3/4", "en": "ADVANCED • 3/4 TIME" },
+      "title": { "vi": "Row, Row, Row Your Boat", "en": "Row, Row, Row Your Boat" },
+      "overview": {
+        "vi": "Bài hát nhịp 3/4 du dương kết hợp thang âm đi lên C–D–E–F–G với hợp âm rải đi xuống từ C5 → G4 → E4 → C4 giúp bạn làm quen khái niệm Hợp âm Đô trưởng (C Major Arpeggio)!",
+        "en": "A lilting 3/4 melody pairing an ascending C–D–E–F–G scale with a sparkling descending C Major arpeggio (C5 → G4 → E4 → C4)!"
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Hợp âm rải Đô Trưởng (C Major Arpeggio)", "en": "C Major Broken Chord (Arpeggio)" },
+          "body": {
+            "vi": "Đoạn 'Merrily, merrily' sử dụng 4 nốt C5 – G4 – E4 – C4: đây chính là các nốt tạo nên hợp âm Đô trưởng (C–E–G–C). Nhận diện hợp âm rải giúp bạn chơi nhạc cổ điển & nhạc nhẹ nhanh hơn rất nhiều.",
+            "en": "The 'Merrily, merrily' line descends through C5 – G4 – E4 – C4 — the exact tones of a C Major chord! Spotting arpeggios accelerates all piano reading."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 64, "finger": 2, "tip": { "vi": "E4 — Ngón 2/3", "en": "E4 — Finger 2/3" } },
+        { "midi": 67, "finger": 3, "tip": { "vi": "G4 — Ngón 3/5", "en": "G4 — Finger 3/5" } },
+        { "midi": 72, "finger": 5, "tip": { "vi": "C5 — Ngón 5 (khe 3)", "en": "C5 — Finger 5 (Space 3)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Giữ cảm giác lắc lư đều đặn của nhịp 3/4 như đang chèo thuyền trên mặt nước.",
+        "en": "Feel a steady rocking 3/4 motion like rowing gently downstream."
+      },
+      "practiceGoal": {
+        "vi": "Chơi gọn gàng đoạn hợp âm rải đi xuống C5–G4–E4–C4.",
+        "en": "Play the descending C5–G4–E4–C4 arpeggio cleanly and evenly."
+      }
+    },
+    "lib_amazing_grace": {
+      "badge": { "vi": "NÂNG CAO • BIỂU CẢM", "en": "ADVANCED • EXPRESSIVE" },
+      "title": { "vi": "Amazing Grace — Quãng 4 & Biểu cảm", "en": "Amazing Grace — Leaps & Phrasing" },
+      "overview": {
+        "vi": "Bản thánh ca sâu lắng ở nhịp 3/4 chậm rãi (78 BPM), nổi bật với những bước nhảy quãng rộng (C4 → E4 → G4 → C5) đầy cảm xúc và giàu tính hát (Cantabile).",
+        "en": "A soulful hymn in slow 3/4 time (78 BPM), featuring expressive interval leaps (C4 → E4 → G4 → C5) and singing cantabile phrasing."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Thang âm Ngũ Cung (Pentatonic Scale)", "en": "The Pentatonic Scale" },
+          "body": {
+            "vi": "Amazing Grace chỉ sử dụng 5 nốt ngũ cung (C – D – E – G – A) — không có nốt F hay B, tạo nên âm hưởng mộc mạc, trong sáng và rất dễ hát theo.",
+            "en": "Amazing Grace uses the 5-note major pentatonic scale (C – D – E – G – A), creating its timeless, resonant warmth."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 64, "finger": 2, "tip": { "vi": "E4 — Ngón 2", "en": "E4 — Finger 2" } },
+        { "midi": 67, "finger": 3, "tip": { "vi": "G4 — Ngón 3/4", "en": "G4 — Finger 3/4" } },
+        { "midi": 69, "finger": 4, "tip": { "vi": "A4 — Ngón 4", "en": "A4 — Finger 4" } },
+        { "midi": 72, "finger": 5, "tip": { "vi": "C5 — Ngón 5 (đỉnh cao trào cuối câu)", "en": "C5 — Finger 5 (expressive peak)" } }
+      ],
+      "rhythmTip": {
+        "vi": "Ngân đủ các nốt Trắng 2 phách và nốt ngân 3 phách cuối bài — không vội vàng.",
+        "en": "Give full value to every 2-beat and 3-beat sustained note — let the melody breathe."
+      },
+      "practiceGoal": {
+        "vi": "Kiểm soát hơi thở câu nhạc và chạm chính xác nốt đỉnh C5.",
+        "en": "Shape smooth singing phrases and land cleanly on the C5 climax."
+      }
+    },
+    "lib_auld_lang_syne": {
+      "badge": { "vi": "THƯ VIỆN • TRUNG BÌNH", "en": "LIBRARY • INTERMEDIATE" },
+      "title": { "vi": "Auld Lang Syne (Bài Ca Tạm Biệt)", "en": "Auld Lang Syne" },
+      "overview": {
+        "vi": "Điệu khúc năm mới nổi tiếng của Scotland! Bài hát rèn kỹ năng nhảy quãng 4 từ C4 lên F4 và mở rộng bàn tay dần lên tới C5 và D5.",
+        "en": "The beloved Scottish New Year anthem! You will practice the opening 4th leap (C4 to F4) and a soaring climb up to C5 and D5."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Chuyển dịch bàn tay lên quãng cao", "en": "Expanding into the Upper Octave" },
+          "body": {
+            "vi": "Nửa sau bài hát vươn từ F4 → A4 → C5 → D5. Hãy chuyển ngón 2 về F4 để ngón 3 chạm A4 và ngón 5 vươn tới C5–D5 thật thoải mái.",
+            "en": "In the second half, place finger 2 on F4 so finger 3 reaches A4 and pinky (5) opens easily to C5 and D5."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 65, "finger": 3, "tip": { "vi": "F4 — Ngón 3 (hoặc ngón 2 nửa sau)", "en": "F4 — Finger 3 (or 2 in second half)" } },
+        { "midi": 67, "finger": 4, "tip": { "vi": "G4 — Ngón 4", "en": "G4 — Finger 4" } },
+        { "midi": 69, "finger": 5, "tip": { "vi": "A4 — Ngón 5 (hoặc ngón 3 nửa sau)", "en": "A4 — Finger 5 (or 3 in second half)" } },
+        { "midi": 72, "finger": 5, "tip": { "vi": "C5 / D5 — Ngón 5", "en": "C5 / D5 — Finger 5" } }
+      ],
+      "rhythmTip": {
+        "vi": "Giữ nhịp 4/4 ấm áp ở 86 BPM và ngân dài nốt Tròn D5 cuối đoạn.",
+        "en": "Keep a warm 86 BPM 4/4 flow and hold the final whole note D5 steadily."
+      },
+      "practiceGoal": {
+        "vi": "Chuyển đổi vị trí tay tự tin từ vùng C4–A4 lên F4–D5.",
+        "en": "Shift hand position smoothly from C4–A4 up into F4–D5."
+      }
+    },
+    "lib_minuet_in_g": {
+      "badge": { "vi": "NÂNG CAO • BACH", "en": "ADVANCED • J.S. BACH" },
+      "title": { "vi": "Minuet in G (J.S. Bach) — Thanh lịch Cổ điển", "en": "Minuet in G (J.S. Bach) — Classical Elegance" },
+      "overview": {
+        "vi": "Tác phẩm cổ điển kinh điển nhất trong giáo trình Piano! Toàn bộ trích đoạn nằm gọn trong vị trí 5 ngón Sol trưởng (G4–D5), giúp bạn làm quen ngay với việc chơi ở vùng cao hơn Đô Trung.",
+        "en": "One of the most celebrated classical pieces for piano learners! This excerpt sits cleanly in the G Position (G4–D5), teaching you to play effortlessly above Middle C."
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Vị trí 5 ngón Sol (G Position: G4–D5)", "en": "The 5-Finger G Position (G4–D5)" },
+          "body": {
+            "vi": "Đặt ngón cái (1) lên nốt Sol (G4 - dòng 2), các ngón 2–3–4–5 lần lượt lên A4–B4–C5–D5. Khi cần chạm E5, vươn nhẹ ngón út (5) sang một phím!",
+            "en": "Place thumb (1) on G4 (Line 2) and fingers 2–5 on A4–B4–C5–D5. Reach pinky (5) one white key higher for E5!"
+          }
+        },
+        {
+          "heading": { "vi": "Phong cách vũ điệu Minuet (3/4)", "en": "Minuet Dance Articulation (3/4)" },
+          "body": {
+            "vi": "Minuet là điệu khiêu vũ cung đình nhịp 3/4: các nốt liền bậc đánh mượt (Legato), các nốt nhảy quãng (D5 → G4) đánh gọn gàng, thanh thoát.",
+            "en": "A Minuet is a graceful court dance in 3/4 time: play stepwise runs smoothly (legato) and leaps (D5 → G4) with light clarity."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 67, "finger": 1, "tip": { "vi": "G4 — Ngón 1 (điểm tựa Sol)", "en": "G4 — Finger 1 (G anchor)" } },
+        { "midi": 69, "finger": 2, "tip": { "vi": "A4 — Ngón 2", "en": "A4 — Finger 2" } },
+        { "midi": 71, "finger": 3, "tip": { "vi": "B4 — Ngón 3", "en": "B4 — Finger 3" } },
+        { "midi": 72, "finger": 4, "tip": { "vi": "C5 — Ngón 4", "en": "C5 — Finger 4" } },
+        { "midi": 74, "finger": 5, "tip": { "vi": "D5 (và vươn E5) — Ngón 5", "en": "D5 (and E5 stretch) — Finger 5" } }
+      ],
+      "rhythmTip": {
+        "vi": "Giữ nhịp 3/4 thanh thoát ở 96 BPM, đếm rõ 1–2–3 ở mỗi ô nhịp.",
+        "en": "Keep a poised 96 BPM 3/4 dance pulse, counting a crisp 1–2–3 per measure."
+      },
+      "practiceGoal": {
+        "vi": "Làm chủ vị trí G Position (G4–D5) và chơi trọn trích đoạn Minuet in G.",
+        "en": "Master G Position (G4–D5) and perform the Minuet in G excerpt smoothly."
+      }
+    }
+  }
+}
