@@ -33,6 +33,14 @@
         "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
         "shiftBadge": "↙ Về C4–G4",
         "instruction": "Thu tay về thế C4–G4 để đánh D4 (ngón 2) và C4 (ngón 1)"
+      },
+      {
+        "beat": 16.0,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 67, "5": 69 },
+        "shiftBadge": "↗ Lên D4–A4",
+        "instruction": "Dịch nhẹ bàn tay lên thế D4–A4: ngón 4 đặt trên G4, đi xuống 4–3–2–1 về D4"
       }
     ],
     "day5_song": [
@@ -46,10 +54,18 @@
       {
         "beat": 16.0,
         "hand": "RIGHT",
-        "anchorMidi": 65,
+        "anchorMidi": 62,
         "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 69, "5": 72 },
-        "shiftBadge": "↗ Vươn 5→C5",
-        "instruction": "Mở rộng bàn tay phải lên cao: đặt ngón út (5) chạm Đô Cao C5"
+        "shiftBadge": "↗ Lên D4–C5",
+        "instruction": "Nhấc và dịch bàn tay phải lên cao (không căng giữ C4): ngón út (5) chạm Đô Cao C5"
+      },
+      {
+        "beat": 22.0,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 67, "5": 69 },
+        "shiftBadge": "↙ Về D4–A4",
+        "instruction": "Thu bàn tay về thế D4–A4: ngón 5 chạm A4, ngón 4 chạm G4, ngón 3 kết trên F4"
       }
     ],
     "stage6_m12_drill": [
@@ -84,6 +100,30 @@
         "anchorMidi": 69,
         "fingerMap": { "1": 69, "2": 71, "3": 72, "4": 75, "5": 76 },
         "instruction": "Đặt tay phải vùng cao: ngón 5 trên E5, ngón 4 trên phím đen D♯5"
+      },
+      {
+        "beat": 6.0,
+        "hand": "RIGHT",
+        "anchorMidi": 69,
+        "fingerMap": { "1": 69, "2": 71, "3": 72, "4": 74, "5": 76 },
+        "shiftBadge": "♮ D5 phím trắng",
+        "instruction": "Đưa ngón 4 về phím trắng D5, tiếp tục đi xuống C5 (ngón 3) và A4 (ngón 1)"
+      },
+      {
+        "beat": 10.0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": { "1": 60, "2": 64, "3": 67, "4": 69, "5": 71 },
+        "shiftBadge": "↙ Về C4–B4",
+        "instruction": "Dịch bàn tay xuống quãng thấp: ngón 1 ở C4, rải lên E4 (2) – A4 (4) – B4 (5)"
+      },
+      {
+        "beat": 15.0,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": { "1": 64, "2": 68, "3": 69, "4": 71, "5": 72 },
+        "shiftBadge": "↗ Lên E4–C5",
+        "instruction": "Chuyển ngón 1 lên E4, ngón 2 chạm phím đen G♯4, đi lên B4 (4) – C5 (5)"
       }
     ]
   }

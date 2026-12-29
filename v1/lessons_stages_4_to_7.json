@@ -12,7 +12,11 @@
           "number": 8,
           "title": "Chặng 8: Định vị Khóa Fa (C3 – F3 – G3)",
           "subtitle": "Làm quen 2 chấm Khóa Fa (F3) và ngón út (5) trên Đô Trầm C3",
-          "focusNotes": [48, 53, 55],
+          "focusNotes": [
+            48,
+            53,
+            55
+          ],
           "lessons": [
             {
               "id": "stage4_m8_drill",
@@ -24,16 +28,72 @@
               "bpm": 76,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 53, 55],
+              "focusNotes": [
+                48,
+                53,
+                55
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 55, "beat": 2.0, "dur": 2.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 53, "beat": 4.0, "dur": 2.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 55, "beat": 6.0, "dur": 2.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 48, "beat": 8.0, "dur": 1.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 53, "beat": 9.0, "dur": 1.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 55, "beat": 10.0, "dur": 2.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 48, "beat": 12.0, "dur": 4.0, "finger": 5, "hand": "LEFT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 55,
+                  "beat": 2,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 55,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 48,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 53,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT"
+                }
               ]
             },
             {
@@ -46,18 +106,86 @@
               "bpm": 82,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 53, 55],
+              "focusNotes": [
+                48,
+                53,
+                55
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 1.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 48, "beat": 1.0, "dur": 1.0, "finger": 5, "hand": "LEFT" },
-                { "midi": 55, "beat": 2.0, "dur": 2.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 53, "beat": 4.0, "dur": 1.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 53, "beat": 5.0, "dur": 1.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 48, "beat": 6.0, "dur": 2.0, "finger": 5, "hand": "LEFT" },
-                { "midi": 55, "beat": 8.0, "dur": 1.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 53, "beat": 9.0, "dur": 1.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 55, "beat": 10.0, "dur": 2.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 48, "beat": 12.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 48,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 2,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 4,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 53,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 53,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                }
               ]
             }
           ]
@@ -67,7 +195,13 @@
           "number": 9,
           "title": "Chặng 9: Vị trí 5 ngón Tay trái (C3–G3)",
           "subtitle": "Thêm D3 (ngón 4) & E3 (ngón 3) hoàn thiện C-Position tay trái",
-          "focusNotes": [48, 50, 52, 53, 55],
+          "focusNotes": [
+            48,
+            50,
+            52,
+            53,
+            55
+          ],
           "lessons": [
             {
               "id": "stage4_m9_drill",
@@ -79,20 +213,98 @@
               "bpm": 82,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 50, 52, 53, 55],
+              "focusNotes": [
+                48,
+                50,
+                52,
+                53,
+                55
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 1.0, "finger": 5, "hand": "LEFT" },
-                { "midi": 50, "beat": 1.0, "dur": 1.0, "finger": 4, "hand": "LEFT" },
-                { "midi": 52, "beat": 2.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 53, "beat": 3.0, "dur": 1.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 55, "beat": 4.0, "dur": 1.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 53, "beat": 5.0, "dur": 1.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 52, "beat": 6.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 50, "beat": 7.0, "dur": 1.0, "finger": 4, "hand": "LEFT" },
-                { "midi": 48, "beat": 8.0, "dur": 2.0, "finger": 5, "hand": "LEFT" },
-                { "midi": 52, "beat": 10.0, "dur": 2.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 55, "beat": 12.0, "dur": 2.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 48, "beat": 14.0, "dur": 2.0, "finger": 5, "hand": "LEFT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 50,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 4,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 6,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 50,
+                  "beat": 7,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 8,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 12,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT"
+                }
               ]
             },
             {
@@ -105,22 +317,112 @@
               "bpm": 88,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 50, 52, 53, 55],
+              "focusNotes": [
+                48,
+                50,
+                52,
+                53,
+                55
+              ],
               "notes": [
-                { "midi": 52, "beat": 0.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 52, "beat": 1.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 53, "beat": 2.0, "dur": 1.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 55, "beat": 3.0, "dur": 1.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 55, "beat": 4.0, "dur": 1.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 53, "beat": 5.0, "dur": 1.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 52, "beat": 6.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 50, "beat": 7.0, "dur": 1.0, "finger": 4, "hand": "LEFT" },
-                { "midi": 48, "beat": 8.0, "dur": 1.0, "finger": 5, "hand": "LEFT" },
-                { "midi": 48, "beat": 9.0, "dur": 1.0, "finger": 5, "hand": "LEFT" },
-                { "midi": 50, "beat": 10.0, "dur": 1.0, "finger": 4, "hand": "LEFT" },
-                { "midi": 52, "beat": 11.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 50, "beat": 12.0, "dur": 2.0, "finger": 4, "hand": "LEFT" },
-                { "midi": 48, "beat": 14.0, "dur": 2.0, "finger": 5, "hand": "LEFT" }
+                {
+                  "midi": 52,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 4,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 6,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 50,
+                  "beat": 7,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 50,
+                  "beat": 10,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 11,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 50,
+                  "beat": 12,
+                  "dur": 2,
+                  "finger": 4,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT"
+                }
               ]
             }
           ]
@@ -139,7 +441,17 @@
           "number": 10,
           "title": "Chặng 10: Ghép 2 Tay Luân phiên & Đồng âm",
           "subtitle": "Tay trái giữ nền trầm, tay phải chơi giai điệu trên Khuông nhạc kép",
-          "focusNotes": [48, 53, 55, 60, 62, 64, 65, 67],
+          "focusNotes": [
+            48,
+            53,
+            55,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69
+          ],
           "lessons": [
             {
               "id": "stage5_m10_drill",
@@ -151,24 +463,133 @@
               "bpm": 76,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 53, 55, 60, 62, 64, 65, 67],
+              "focusNotes": [
+                48,
+                53,
+                55,
+                60,
+                62,
+                64,
+                65,
+                67
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 62, "beat": 1.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 64, "beat": 2.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 67, "beat": 3.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 53, "beat": 4.0, "dur": 4.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 65, "beat": 4.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 64, "beat": 5.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 62, "beat": 6.0, "dur": 2.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 55, "beat": 8.0, "dur": 4.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 67, "beat": 8.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 65, "beat": 9.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 64, "beat": 10.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 62, "beat": 11.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 48, "beat": 12.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 60, "beat": 12.0, "dur": 4.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 60,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 65,
+                  "beat": 4,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 67,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 10,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 11,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 60,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             },
             {
@@ -181,29 +602,172 @@
               "bpm": 82,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 53, 55, 60, 62, 64, 65, 67, 69],
+              "focusNotes": [
+                48,
+                53,
+                55,
+                60,
+                62,
+                64,
+                65,
+                67,
+                69
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 60, "beat": 1.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 67, "beat": 2.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 67, "beat": 3.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 53, "beat": 4.0, "dur": 2.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 69, "beat": 4.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 69, "beat": 5.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 48, "beat": 6.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 67, "beat": 6.0, "dur": 2.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 53, "beat": 8.0, "dur": 2.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 65, "beat": 8.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 65, "beat": 9.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 48, "beat": 10.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 64, "beat": 10.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 64, "beat": 11.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 55, "beat": 12.0, "dur": 2.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 62, "beat": 12.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 62, "beat": 13.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 48, "beat": 14.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 60, "beat": 14.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 60,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 69,
+                  "beat": 4,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 67,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 8,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 65,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 64,
+                  "beat": 10,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 11,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 12,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 62,
+                  "beat": 12,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 13,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 60,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             }
           ]
@@ -213,68 +777,339 @@
           "number": 11,
           "title": "Chặng 11: Hợp âm 3 nốt (C – F – G – Am)",
           "subtitle": "Tay trái bấm đồng thời 2–3 nốt tạo hòa âm đầy đặn cùng giai điệu",
-          "focusNotes": [48, 52, 53, 55, 57, 60, 64, 67],
+          "focusNotes": [
+            43,
+            45,
+            47,
+            48,
+            50,
+            52,
+            53,
+            55,
+            57,
+            60,
+            62,
+            64,
+            65,
+            67
+          ],
           "lessons": [
             {
               "id": "stage5_m11_drill",
               "title": "Hợp âm C – F – G – Am (2 Tay)",
-              "subtitle": "Luyện bấm hợp âm 3 nốt tay trái cùng nốt giai điệu tay phải",
+              "subtitle": "Luyện bấm đầy đủ hợp âm 3 nốt tay trái (C, F, G, Am) cùng giai điệu tay phải",
               "isSong": false,
               "difficulty": "Trung bình",
               "clefMode": "GRAND_STAFF",
               "bpm": 74,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 52, 53, 55, 57, 60, 64, 67],
+              "focusNotes": [
+                43,
+                45,
+                47,
+                48,
+                50,
+                52,
+                53,
+                55,
+                57,
+                60,
+                62,
+                64,
+                65,
+                67
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 52, "beat": 0.0, "dur": 4.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 55, "beat": 0.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 64, "beat": 0.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 67, "beat": 2.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 53, "beat": 4.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 57, "beat": 4.0, "dur": 4.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 65, "beat": 4.0, "dur": 2.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 64, "beat": 6.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 55, "beat": 8.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 59, "beat": 8.0, "dur": 4.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 62, "beat": 8.0, "dur": 2.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 67, "beat": 10.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 48, "beat": 12.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 55, "beat": 12.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 60, "beat": 12.0, "dur": 4.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 52,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 0,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 2,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 57,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 43,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 47,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 50,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 8,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 45,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "Am"
+                },
+                {
+                  "midi": 48,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             },
             {
               "id": "stage5_m11_song",
-              "title": "Happy Birthday (Hòa âm 2 Tay)",
-              "subtitle": "Biểu diễn trọn vẹn Happy Birthday với quãng 5 đệm tay trái",
+              "title": "Happy Birthday (Hòa âm 2 Tay • 2 câu đầu)",
+              "subtitle": "Trích đoạn 2 câu đầu nhịp 3/4 (lấy đà 1 phách) với quãng 5 đệm tay trái",
               "isSong": true,
               "difficulty": "Trung bình",
               "clefMode": "GRAND_STAFF",
               "bpm": 86,
               "timeSignatureTop": 3,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 53, 55, 60, 62, 64, 65, 67, 69, 72],
+              "focusNotes": [
+                48,
+                55,
+                60,
+                62,
+                64,
+                65,
+                67
+              ],
               "notes": [
-                { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 60, "beat": 1.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 48, "beat": 2.0, "dur": 3.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 55, "beat": 2.0, "dur": 3.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 62, "beat": 2.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 60, "beat": 3.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 65, "beat": 4.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 55, "beat": 5.0, "dur": 3.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 64, "beat": 5.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 60, "beat": 7.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 60, "beat": 8.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 55, "beat": 9.0, "dur": 3.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 62, "beat": 9.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 60, "beat": 10.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 67, "beat": 11.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 48, "beat": 12.0, "dur": 3.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 55, "beat": 12.0, "dur": 3.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 65, "beat": 12.0, "dur": 2.0, "finger": 4, "hand": "RIGHT" }
+                {
+                  "midi": 60,
+                  "beat": 0,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 0.5,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 1,
+                  "dur": 3,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 55,
+                  "beat": 1,
+                  "dur": 3,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 4,
+                  "dur": 3,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 64,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 6,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 6.5,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 7,
+                  "dur": 3,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 62,
+                  "beat": 7,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 10,
+                  "dur": 3,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 55,
+                  "beat": 10,
+                  "dur": 3,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 10,
+                  "dur": 3,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                }
               ]
             }
           ]
@@ -293,7 +1128,19 @@
           "number": 12,
           "title": "Chặng 12: Luồn ngón cái (Thumb-Under C4–C5)",
           "subtitle": "Chạy mượt trọn thang âm Đô trưởng 1 quãng tám (1-2-3-1-2-3-4-5)",
-          "focusNotes": [60, 62, 64, 65, 67, 69, 71, 72],
+          "focusNotes": [
+            48,
+            53,
+            55,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
           "lessons": [
             {
               "id": "stage6_m12_drill",
@@ -305,23 +1152,122 @@
               "bpm": 84,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [60, 62, 64, 65, 67, 69, 71, 72],
+              "focusNotes": [
+                60,
+                62,
+                64,
+                65,
+                67,
+                69,
+                71,
+                72
+              ],
               "notes": [
-                { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 62, "beat": 1.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 64, "beat": 2.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 65, "beat": 3.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 67, "beat": 4.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 69, "beat": 5.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 71, "beat": 6.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 72, "beat": 7.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 71, "beat": 8.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 69, "beat": 9.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 67, "beat": 10.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 65, "beat": 11.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 64, "beat": 12.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 62, "beat": 13.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 60, "beat": 14.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 60,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 4,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 6,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 7,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 10,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 11,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 12,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 13,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             },
             {
@@ -334,26 +1280,152 @@
               "bpm": 88,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 53, 55, 60, 62, 64, 65, 67, 69, 71, 72],
+              "focusNotes": [
+                48,
+                53,
+                55,
+                60,
+                62,
+                64,
+                65,
+                67,
+                69,
+                71,
+                72
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 72, "beat": 0.0, "dur": 1.5, "finger": 5, "hand": "RIGHT" },
-                { "midi": 71, "beat": 1.5, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 69, "beat": 2.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 67, "beat": 3.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 53, "beat": 4.0, "dur": 2.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 65, "beat": 4.0, "dur": 1.5, "finger": 1, "hand": "RIGHT" },
-                { "midi": 64, "beat": 5.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 55, "beat": 6.0, "dur": 2.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 62, "beat": 6.0, "dur": 2.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 48, "beat": 8.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 60, "beat": 8.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 67, "beat": 10.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 69, "beat": 11.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 55, "beat": 12.0, "dur": 2.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 71, "beat": 12.0, "dur": 2.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 48, "beat": 14.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 72, "beat": 14.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 72,
+                  "beat": 0,
+                  "dur": 1.5,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 1.5,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 65,
+                  "beat": 4,
+                  "dur": 1.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 5.5,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 62,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 60,
+                  "beat": 8,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 10,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 11,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 12,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 71,
+                  "beat": 12,
+                  "dur": 2,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 72,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                }
               ]
             }
           ]
@@ -363,7 +1435,26 @@
           "number": 13,
           "title": "Chặng 13: Phím đen & Dấu hóa (♯ / ♭)",
           "subtitle": "Làm chủ F♯ (giọng Sol trưởng), B♭ (Fa trưởng) và Für Elise 2 tay",
-          "focusNotes": [50, 55, 62, 66, 67, 70, 75, 76],
+          "focusNotes": [
+            45,
+            50,
+            52,
+            53,
+            55,
+            60,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            74,
+            75,
+            76
+          ],
           "lessons": [
             {
               "id": "stage6_m13_drill",
@@ -375,24 +1466,134 @@
               "bpm": 80,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [50, 55, 62, 66, 67, 69, 70, 71],
+              "focusNotes": [
+                50,
+                53,
+                55,
+                65,
+                66,
+                67,
+                69,
+                70,
+                71
+              ],
               "notes": [
-                { "midi": 55, "beat": 0.0, "dur": 4.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 67, "beat": 0.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 69, "beat": 1.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 71, "beat": 2.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 66, "beat": 3.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 50, "beat": 4.0, "dur": 4.0, "finger": 4, "hand": "LEFT", "chordSymbol": "D" },
-                { "midi": 67, "beat": 4.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 66, "beat": 6.0, "dur": 2.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 53, "beat": 8.0, "dur": 4.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 65, "beat": 8.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 67, "beat": 9.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 69, "beat": 10.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 70, "beat": 11.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 53, "beat": 12.0, "dur": 4.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 69, "beat": 12.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 65, "beat": 14.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 55,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 67,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 66,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 50,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 4,
+                  "hand": "LEFT",
+                  "chordSymbol": "D"
+                },
+                {
+                  "midi": 67,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 66,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 65,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 10,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 70,
+                  "beat": 11,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 69,
+                  "beat": 12,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             },
             {
@@ -405,29 +1606,171 @@
               "bpm": 88,
               "timeSignatureTop": 3,
               "timeSignatureBottom": 4,
-              "focusNotes": [45, 52, 64, 68, 69, 71, 72, 74, 75, 76],
+              "focusNotes": [
+                45,
+                52,
+                60,
+                64,
+                68,
+                69,
+                71,
+                72,
+                74,
+                75,
+                76
+              ],
               "notes": [
-                { "midi": 76, "beat": 0.0, "dur": 0.5, "finger": 5, "hand": "RIGHT", "dynamicMark": "p" },
-                { "midi": 75, "beat": 0.5, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 76, "beat": 1.0, "dur": 0.5, "finger": 5, "hand": "RIGHT" },
-                { "midi": 75, "beat": 1.5, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 76, "beat": 2.0, "dur": 0.5, "finger": 5, "hand": "RIGHT" },
-                { "midi": 71, "beat": 2.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 74, "beat": 3.0, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 72, "beat": 3.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 45, "beat": 4.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "Am" },
-                { "midi": 52, "beat": 4.0, "dur": 2.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 69, "beat": 4.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 60, "beat": 6.0, "dur": 0.5, "finger": 1, "hand": "RIGHT" },
-                { "midi": 64, "beat": 6.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 69, "beat": 7.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 52, "beat": 8.0, "dur": 2.0, "finger": 1, "hand": "LEFT", "chordSymbol": "E" },
-                { "midi": 71, "beat": 8.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 64, "beat": 10.0, "dur": 0.5, "finger": 1, "hand": "RIGHT" },
-                { "midi": 68, "beat": 10.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 71, "beat": 11.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 45, "beat": 12.0, "dur": 3.0, "finger": 5, "hand": "LEFT", "chordSymbol": "Am" },
-                { "midi": 72, "beat": 12.0, "dur": 3.0, "finger": 5, "hand": "RIGHT" }
+                {
+                  "midi": 76,
+                  "beat": 0,
+                  "dur": 0.5,
+                  "finger": 5,
+                  "hand": "RIGHT",
+                  "dynamicMark": "p"
+                },
+                {
+                  "midi": 75,
+                  "beat": 0.5,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 76,
+                  "beat": 1,
+                  "dur": 0.5,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 75,
+                  "beat": 1.5,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 76,
+                  "beat": 2,
+                  "dur": 0.5,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 2.5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 74,
+                  "beat": 3,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 3.5,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 45,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "Am"
+                },
+                {
+                  "midi": 52,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 6,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 6.5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 7,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 8,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "E"
+                },
+                {
+                  "midi": 71,
+                  "beat": 8,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 10,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 68,
+                  "beat": 10.5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 11,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 45,
+                  "beat": 12,
+                  "dur": 3,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "Am"
+                },
+                {
+                  "midi": 72,
+                  "beat": 12,
+                  "dur": 3,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                }
               ]
             }
           ]
@@ -437,42 +1780,208 @@
           "number": 14,
           "title": "Chặng 14: Vòng Hợp âm Pop (C – G – Am – F)",
           "subtitle": "Kiểu đệm rải Broken Chord / Alberti Bass cho hàng trăm ca khúc Pop",
-          "focusNotes": [45, 48, 52, 53, 55, 60, 64, 67, 69, 72],
+          "focusNotes": [
+            45,
+            48,
+            52,
+            53,
+            55,
+            57,
+            59,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
           "lessons": [
             {
               "id": "stage6_m14_drill",
               "title": "Đệm rải Pop (Broken Chord C–G–Am–F)",
-              "subtitle": "Tay trái chạy rải đều 1–5–8 kết hợp hợp âm giai điệu tay phải",
+              "subtitle": "Tay trái chạy rải đều 1–5–3–5 (và kết về hợp âm C) cùng giai điệu tay phải",
               "isSong": false,
               "difficulty": "Trung bình",
               "clefMode": "GRAND_STAFF",
               "bpm": 84,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [45, 48, 53, 55, 60, 64, 67, 69],
+              "focusNotes": [
+                45,
+                48,
+                52,
+                53,
+                55,
+                59,
+                60,
+                62,
+                64,
+                65,
+                67,
+                69
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 1.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 64, "beat": 0.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 55, "beat": 1.0, "dur": 1.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 52, "beat": 2.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 67, "beat": 2.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 55, "beat": 3.0, "dur": 1.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 55, "beat": 4.0, "dur": 1.0, "finger": 5, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 62, "beat": 4.0, "dur": 2.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 59, "beat": 5.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 55, "beat": 6.0, "dur": 1.0, "finger": 5, "hand": "LEFT" },
-                { "midi": 67, "beat": 6.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 59, "beat": 7.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 45, "beat": 8.0, "dur": 1.0, "finger": 5, "hand": "LEFT", "chordSymbol": "Am" },
-                { "midi": 64, "beat": 8.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 52, "beat": 9.0, "dur": 1.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 48, "beat": 10.0, "dur": 1.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 69, "beat": 10.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 52, "beat": 11.0, "dur": 1.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 53, "beat": 12.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 65, "beat": 12.0, "dur": 2.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 48, "beat": 14.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 60, "beat": 14.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 64,
+                  "beat": 0,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 2,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 2,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 4,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 62,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 59,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 6,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 59,
+                  "beat": 7,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 45,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "Am"
+                },
+                {
+                  "midi": 64,
+                  "beat": 8,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 10,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 52,
+                  "beat": 11,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 12,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 65,
+                  "beat": 12,
+                  "dur": 2,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 60,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             },
             {
@@ -485,28 +1994,169 @@
               "bpm": 82,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [45, 48, 53, 55, 60, 62, 64, 65, 67, 69, 72],
+              "focusNotes": [
+                45,
+                48,
+                52,
+                53,
+                55,
+                57,
+                59,
+                60,
+                62,
+                64,
+                65,
+                67,
+                69,
+                71,
+                72
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C", "dynamicMark": "mf" },
-                { "midi": 55, "beat": 0.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 64, "beat": 0.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 67, "beat": 1.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 72, "beat": 2.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 55, "beat": 4.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 59, "beat": 4.0, "dur": 4.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 71, "beat": 4.0, "dur": 1.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 67, "beat": 5.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 62, "beat": 6.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 45, "beat": 8.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "Am" },
-                { "midi": 52, "beat": 8.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 64, "beat": 8.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 69, "beat": 9.0, "dur": 1.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 67, "beat": 10.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 53, "beat": 12.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 57, "beat": 12.0, "dur": 4.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 65, "beat": 12.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 64, "beat": 13.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 60, "beat": 14.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C",
+                  "dynamicMark": "mf"
+                },
+                {
+                  "midi": 55,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 0,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 2,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 59,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 4,
+                  "dur": 1.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 5.5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 45,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "Am"
+                },
+                {
+                  "midi": 52,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 8,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 9,
+                  "dur": 1,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 57,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 12,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 13,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 14,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             }
           ]
@@ -525,7 +2175,22 @@
           "number": 15,
           "title": "Chặng 15: Nốt Móc đơn (0.5) & Nốt Chấm dôi",
           "subtitle": "Đếm nhịp '1-và-2-và-3-và-4-và' mượt mà trên chùm móc đơn có gạch nối",
-          "focusNotes": [48, 53, 55, 60, 64, 67, 69, 71, 72, 74, 76],
+          "focusNotes": [
+            45,
+            48,
+            53,
+            55,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72,
+            74,
+            76
+          ],
           "lessons": [
             {
               "id": "stage7_m15_drill",
@@ -537,57 +2202,293 @@
               "bpm": 78,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [48, 55, 60, 62, 64, 65, 67],
+              "focusNotes": [
+                48,
+                55,
+                60,
+                62,
+                64,
+                65,
+                67
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 60, "beat": 0.0, "dur": 0.5, "finger": 1, "hand": "RIGHT" },
-                { "midi": 62, "beat": 0.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 64, "beat": 1.0, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 65, "beat": 1.5, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 67, "beat": 2.0, "dur": 1.5, "finger": 5, "hand": "RIGHT" },
-                { "midi": 65, "beat": 3.5, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 55, "beat": 4.0, "dur": 4.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 64, "beat": 4.0, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 62, "beat": 4.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 64, "beat": 5.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 62, "beat": 6.0, "dur": 1.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 64, "beat": 7.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 48, "beat": 8.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 60, "beat": 8.0, "dur": 4.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 60,
+                  "beat": 0,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 0.5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 1,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 1.5,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 2,
+                  "dur": 1.5,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 3.5,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 64,
+                  "beat": 4,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 4.5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 6,
+                  "dur": 1.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 7.5,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 60,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             },
             {
               "id": "stage7_m15_song",
-              "title": "Canon in D (2 Tay Móc đơn)",
-              "subtitle": "Biến tấu móc đơn lấp lánh kết hợp âm trầm Canon cổ điển",
+              "title": "Canon in D (Biến tấu Đô trưởng 2 Tay)",
+              "subtitle": "Biến tấu tự do móc đơn trên vòng C–G–Am–F–C kết hợp tay trái",
               "isSong": true,
               "difficulty": "Nâng cao",
               "clefMode": "GRAND_STAFF",
               "bpm": 76,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [45, 48, 50, 53, 55, 64, 67, 69, 71, 72, 74, 76],
+              "focusNotes": [
+                45,
+                48,
+                53,
+                55,
+                69,
+                71,
+                72,
+                74,
+                76
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 76, "beat": 0.0, "dur": 0.5, "finger": 5, "hand": "RIGHT" },
-                { "midi": 72, "beat": 0.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 74, "beat": 1.0, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 76, "beat": 1.5, "dur": 0.5, "finger": 5, "hand": "RIGHT" },
-                { "midi": 55, "beat": 2.0, "dur": 2.0, "finger": 1, "hand": "LEFT", "chordSymbol": "G" },
-                { "midi": 74, "beat": 2.0, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 71, "beat": 2.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 72, "beat": 3.0, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 74, "beat": 3.5, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
-                { "midi": 45, "beat": 4.0, "dur": 2.0, "finger": 5, "hand": "LEFT", "chordSymbol": "Am" },
-                { "midi": 72, "beat": 4.0, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 69, "beat": 4.5, "dur": 0.5, "finger": 1, "hand": "RIGHT" },
-                { "midi": 71, "beat": 5.0, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 72, "beat": 5.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 53, "beat": 6.0, "dur": 2.0, "finger": 2, "hand": "LEFT", "chordSymbol": "F" },
-                { "midi": 69, "beat": 6.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 72, "beat": 7.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 48, "beat": 8.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C" },
-                { "midi": 72, "beat": 8.0, "dur": 4.0, "finger": 3, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 76,
+                  "beat": 0,
+                  "dur": 0.5,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 0.5,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 74,
+                  "beat": 1,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 76,
+                  "beat": 1.5,
+                  "dur": 0.5,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 2,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "LEFT",
+                  "chordSymbol": "G"
+                },
+                {
+                  "midi": 74,
+                  "beat": 2,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 2.5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 3,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 74,
+                  "beat": 3.5,
+                  "dur": 0.5,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 45,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "Am"
+                },
+                {
+                  "midi": 72,
+                  "beat": 4,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 4.5,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 71,
+                  "beat": 5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 5.5,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 2,
+                  "hand": "LEFT",
+                  "chordSymbol": "F"
+                },
+                {
+                  "midi": 69,
+                  "beat": 6,
+                  "dur": 1,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 7,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C"
+                },
+                {
+                  "midi": 72,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                }
               ]
             }
           ]
@@ -597,7 +2498,23 @@
           "number": 16,
           "title": "Chặng 16: Hợp âm Đảo, Sắc thái & Pedal",
           "subtitle": "Chuyển hợp âm tối giản quãng nhảy, điều khiển sắc thái p–mf–f và Sustain Pedal",
-          "focusNotes": [48, 52, 53, 55, 57, 60, 64, 67, 69, 72],
+          "focusNotes": [
+            45,
+            47,
+            48,
+            50,
+            52,
+            53,
+            55,
+            57,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            72
+          ],
           "lessons": [
             {
               "id": "stage7_m16_drill",
@@ -609,26 +2526,160 @@
               "bpm": 74,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [47, 48, 52, 53, 55, 57, 60, 64, 67],
+              "focusNotes": [
+                47,
+                48,
+                50,
+                52,
+                53,
+                55,
+                57,
+                60,
+                62,
+                64,
+                65,
+                67,
+                69
+              ],
               "notes": [
-                { "midi": 48, "beat": 0.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C", "dynamicMark": "p", "requirePedal": true },
-                { "midi": 52, "beat": 0.0, "dur": 4.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 55, "beat": 0.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 64, "beat": 0.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 67, "beat": 2.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 48, "beat": 4.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "F/C", "dynamicMark": "mf", "requirePedal": true },
-                { "midi": 53, "beat": 4.0, "dur": 4.0, "finger": 2, "hand": "LEFT" },
-                { "midi": 57, "beat": 4.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 69, "beat": 4.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 65, "beat": 6.0, "dur": 2.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 47, "beat": 8.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "G/B", "dynamicMark": "f", "requirePedal": true },
-                { "midi": 50, "beat": 8.0, "dur": 4.0, "finger": 3, "hand": "LEFT" },
-                { "midi": 55, "beat": 8.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 67, "beat": 8.0, "dur": 2.0, "finger": 4, "hand": "RIGHT" },
-                { "midi": 62, "beat": 10.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" },
-                { "midi": 48, "beat": 12.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C", "dynamicMark": "p", "requirePedal": true },
-                { "midi": 55, "beat": 12.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 60, "beat": 12.0, "dur": 4.0, "finger": 1, "hand": "RIGHT" }
+                {
+                  "midi": 48,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C",
+                  "dynamicMark": "p",
+                  "requirePedal": true
+                },
+                {
+                  "midi": 52,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 0,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 2,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "F/C",
+                  "dynamicMark": "mf",
+                  "requirePedal": true
+                },
+                {
+                  "midi": 53,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 2,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 57,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 4,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 6,
+                  "dur": 2,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 47,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "G/B",
+                  "dynamicMark": "f",
+                  "requirePedal": true
+                },
+                {
+                  "midi": 50,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 3,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 55,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 8,
+                  "dur": 2,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 62,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C",
+                  "dynamicMark": "p",
+                  "requirePedal": true
+                },
+                {
+                  "midi": 55,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 60,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                }
               ]
             },
             {
@@ -641,29 +2692,179 @@
               "bpm": 72,
               "timeSignatureTop": 4,
               "timeSignatureBottom": 4,
-              "focusNotes": [45, 48, 52, 53, 55, 60, 64, 67, 69, 72],
+              "focusNotes": [
+                45,
+                48,
+                52,
+                53,
+                55,
+                60,
+                64,
+                65,
+                67,
+                69,
+                72
+              ],
               "notes": [
-                { "midi": 45, "beat": 0.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "Am", "dynamicMark": "p", "requirePedal": true },
-                { "midi": 60, "beat": 0.0, "dur": 0.5, "finger": 1, "hand": "RIGHT" },
-                { "midi": 64, "beat": 0.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 69, "beat": 1.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 64, "beat": 2.0, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 69, "beat": 2.5, "dur": 0.5, "finger": 5, "hand": "RIGHT" },
-                { "midi": 72, "beat": 3.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 53, "beat": 4.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "F", "dynamicMark": "mf", "requirePedal": true },
-                { "midi": 60, "beat": 4.0, "dur": 0.5, "finger": 1, "hand": "RIGHT" },
-                { "midi": 65, "beat": 4.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 69, "beat": 5.0, "dur": 1.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 65, "beat": 6.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
-                { "midi": 64, "beat": 7.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
-                { "midi": 48, "beat": 8.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "C", "dynamicMark": "f", "requirePedal": true },
-                { "midi": 55, "beat": 8.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 64, "beat": 8.0, "dur": 1.5, "finger": 2, "hand": "RIGHT" },
-                { "midi": 67, "beat": 9.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
-                { "midi": 72, "beat": 10.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
-                { "midi": 45, "beat": 12.0, "dur": 4.0, "finger": 5, "hand": "LEFT", "chordSymbol": "Am", "dynamicMark": "p", "requirePedal": true },
-                { "midi": 52, "beat": 12.0, "dur": 4.0, "finger": 1, "hand": "LEFT" },
-                { "midi": 69, "beat": 12.0, "dur": 4.0, "finger": 4, "hand": "RIGHT" }
+                {
+                  "midi": 45,
+                  "beat": 0,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "Am",
+                  "dynamicMark": "p",
+                  "requirePedal": true
+                },
+                {
+                  "midi": 60,
+                  "beat": 0,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 0.5,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 1,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 2,
+                  "dur": 0.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 2.5,
+                  "dur": 0.5,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 3,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 53,
+                  "beat": 4,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "F",
+                  "dynamicMark": "mf",
+                  "requirePedal": true
+                },
+                {
+                  "midi": 60,
+                  "beat": 4,
+                  "dur": 0.5,
+                  "finger": 1,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 4.5,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 5,
+                  "dur": 1,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 65,
+                  "beat": 6,
+                  "dur": 1,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 7,
+                  "dur": 1,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 48,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "C",
+                  "dynamicMark": "f",
+                  "requirePedal": true
+                },
+                {
+                  "midi": 55,
+                  "beat": 8,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 64,
+                  "beat": 8,
+                  "dur": 1.5,
+                  "finger": 2,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 67,
+                  "beat": 9.5,
+                  "dur": 0.5,
+                  "finger": 3,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 72,
+                  "beat": 10,
+                  "dur": 2,
+                  "finger": 5,
+                  "hand": "RIGHT"
+                },
+                {
+                  "midi": 45,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 5,
+                  "hand": "LEFT",
+                  "chordSymbol": "Am",
+                  "dynamicMark": "p",
+                  "requirePedal": true
+                },
+                {
+                  "midi": 52,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 1,
+                  "hand": "LEFT"
+                },
+                {
+                  "midi": 69,
+                  "beat": 12,
+                  "dur": 4,
+                  "finger": 4,
+                  "hand": "RIGHT"
+                }
               ]
             }
           ]

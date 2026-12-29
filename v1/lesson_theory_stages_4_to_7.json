@@ -351,8 +351,8 @@
         {
           "heading": { "vi": "Cách đọc dấu Thăng (♯) & Giáng (♭)", "en": "Reading Sharps (♯) & Flats (♭)" },
           "body": {
-            "vi": "Dấu thăng (♯) nằm bên trái đầu nốt nâng phím lên nửa cung (phím đen bên phải). Khi gặp F♯4 hoặc A♯4/B♭4, hãy đưa tay tiến sâu hơn một chút vào trong bàn phím để chạm phím đen dễ dàng.",
-            "en": "A sharp (♯) raises the pitch by a half-step (the black key to the right). Slide your hand slightly further into the keys so black keys feel natural without twisting your wrist."
+            "vi": "Dấu thăng (♯) tăng cao độ lên nửa cung (nốt liền kề bên phải — thường là phím đen, ví dụ E♯ trùng phím F); dấu giáng (♭) giảm nửa cung (nốt liền kề bên trái). Khi gặp F♯4 hoặc B♭4, hãy đưa tay tiến sâu hơn một chút vào trong bàn phím để chạm phím đen dễ dàng.",
+            "en": "A sharp (♯) raises pitch by a half-step (the immediate key to the right — usually black, e.g. E♯ shares F); a flat (♭) lowers by a half-step to the left. Slide your hand slightly inward for comfortable black-key reach."
           }
         }
       ],
@@ -501,10 +501,10 @@
     },
     "stage7_m15_song": {
       "badge": { "vi": "GIAI ĐOẠN 7 • CHẶNG 15", "en": "STAGE 7 • MILESTONE 15" },
-      "title": { "vi": "Canon in D (Biến tấu 2 Tay Móc đơn)", "en": "Canon in D (Two-Hand Eighth Variation)" },
+      "title": { "vi": "Canon in D (Biến tấu Đô trưởng 2 Tay)", "en": "Canon in D (C-Major Two-Hand Variation)" },
       "overview": {
-        "vi": "Biến tấu móc đơn lấp lánh nổi tiếng nhất của Canon in D! Tay phải lướt nhanh qua các chùm móc đơn trên vùng cao C5–E5 trong khi tay trái giữ nhịp trầm Baroque trang trọng.",
-        "en": "The famous sparkling eighth-note variation of Canon in D! Your right hand dances through beamed eighths across C5–E5 above a stately Baroque bass."
+        "vi": "Biến tấu tự do móc đơn trên vòng C–G–Am–F–C! Tay phải lướt nhanh qua các chùm móc đơn trên vùng cao C5–E5 trong khi tay trái giữ nhịp trầm trang trọng.",
+        "en": "A free C-major eighth-note variation over C–G–Am–F–C! Your right hand dances through beamed eighths across C5–E5 above a stately bass."
       },
       "concepts": [
         {
@@ -522,8 +522,8 @@
         { "midi": 72, "finger": 3, "tip": { "vi": "C5 — Tay phải ngón 3", "en": "C5 — Right finger 3" } }
       ],
       "rhythmTip": {
-        "vi": "Đếm đều 4 nốt móc đơn cho mỗi lần tay trái đổi hợp âm Bass.",
-        "en": "Fit exactly 4 even eighth notes over every 2-beat left-hand bass change."
+        "vi": "Đếm đều 4 nốt móc đơn trên mỗi lần đổi bass ở 6 phách đầu, sau đó chuyển sang nốt đen và nốt tròn kết câu ở phách 6–8.",
+        "en": "Fit 4 even eighth notes per bass change across beats 0–6, then broaden into quarter notes and a whole-note cadence."
       },
       "practiceGoal": {
         "vi": "Chơi trọn biến tấu Canon in D 2 tay mượt mà ở 76 BPM.",
@@ -541,8 +541,8 @@
         {
           "heading": { "vi": "Hợp âm Đảo (Voice Leading)", "en": "Smooth Chord Inversions" },
           "body": {
-            "vi": "Từ C (C–E–G) sang F/C (C–F–A): giữ nguyên ngón út trên C3, chỉ dịch nhẹ 2 ngón trên sang F3–A3! Chuyển sang G/B (B–D–G): chỉ hạ ngón út xuống nửa cung tới B2!",
-            "en": "From C (C–E–G) to F/C (C–F–A): keep pinky on C3 and shift the upper two fingers to F3–A3! For G/B (B–D–G), simply drop pinky a half-step to B2!"
+            "vi": "Từ C (C–E–G) sang F/C (C–F–A): giữ nguyên ngón út trên C3, chỉ dịch nhẹ 2 ngón trên sang F3–A3! Khi chuyển sang G/B (B2–D3–G3): cả 3 ngón tay trái dịch gọn xuống nửa cung/bậc kế cận thay vì nhảy cả quãng xa.",
+            "en": "From C (C–E–G) to F/C (C–F–A): keep pinky on C3 and shift the upper two fingers to F3–A3! Moving to G/B (B2–D3–G3), all three voices step smoothly into adjacent keys with minimal leap."
           }
         },
         {

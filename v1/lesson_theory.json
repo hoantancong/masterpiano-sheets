@@ -388,18 +388,18 @@
       }
     },
     "lib_fur_elise": {
-      "badge": { "vi": "NÂNG CAO • CỔ ĐIỂN", "en": "ADVANCED • CLASSICAL" },
-      "title": { "vi": "Für Elise (Beethoven) — Nốt thăng & Dịch tay", "en": "Für Elise (Beethoven) — Sharps & Hand Shifts" },
+      "badge": { "vi": "TRUNG BÌNH • CỔ ĐIỂN", "en": "INTERMEDIATE • CLASSICAL" },
+      "title": { "vi": "Für Elise (Beethoven) — Chuyển soạn 3/4 & Dịch tay", "en": "Für Elise (Beethoven) — 3/4 Arrangement & Shifts" },
       "overview": {
-        "vi": "Khám phá kiệt tác bất hủ của Beethoven! Bài học giới thiệu nốt phím đen (D#5 và G#4) và kỹ thuật chuyển động mềm mại trên quãng cao E5–D#5.",
-        "en": "Explore Beethoven's iconic masterpiece! This lesson introduces black keys (D#5 and G#4) and delicate upper-register movement between E5 and D#5."
+        "vi": "Khám phá kiệt tác bất hủ của Beethoven (bản tập 3/4 giản lược từ nguyên tác 3/8)! Bài học giới thiệu nốt phím đen (D#5 và G#4) và kỹ thuật chuyển động mềm mại trên quãng cao E5–D#5.",
+        "en": "Explore Beethoven's iconic masterpiece (simplified 3/4 study version of the 3/8 original)! Introduces D#5 and G#4 accidentals and smooth hand shifts."
       },
       "concepts": [
         {
-          "heading": { "vi": "Làm quen Phím Đen (Dấu Thăng #)", "en": "Introducing Black Keys (Sharps #)" },
+          "heading": { "vi": "Làm quen Dấu Thăng (#)", "en": "Understanding Sharps (#)" },
           "body": {
-            "vi": "Dấu thăng (#) nâng cao độ nốt lên nửa cung — chính là phím đen ngay sát bên phải phím trắng. D#5 là phím đen bên phải D5; G#4 là phím đen bên phải G4.",
-            "en": "A sharp (#) raises a note by one half-step — the black key immediately to the right. D#5 is the black key right of D5; G#4 is right of G4."
+            "vi": "Dấu thăng (#) tăng cao độ nốt lên nửa cung (phím liền kề ngay bên phải — thường là phím đen, ví dụ E# trùng phím F). D#5 là phím đen bên phải D5; G#4 là phím đen bên phải G4.",
+            "en": "A sharp (#) raises a note by one half-step (the very next key to the right — usually a black key, e.g. E# shares the F key). D#5 is right of D5; G#4 is right of G4."
           }
         },
         {
@@ -426,7 +426,7 @@
       }
     },
     "lib_canon_in_d": {
-      "badge": { "vi": "NÂNG CAO • BAROQUE", "en": "ADVANCED • BAROQUE" },
+      "badge": { "vi": "CƠ BẢN • BAROQUE", "en": "BEGINNER • BAROQUE" },
       "title": { "vi": "Canon in D (Pachelbel) — Giai điệu đi xuống", "en": "Canon in D (Pachelbel) — Descending Melody" },
       "overview": {
         "vi": "Bản hòa tấu Baroque được yêu thích nhất mọi thời đại, chuyển soạn sang giọng Đô trưởng (toàn phím trắng) để bạn tập trung vào sự ngân vang đều đặn của chuỗi nốt Trắng đi xuống từ E5 về G4.",
@@ -466,7 +466,7 @@
     },
     "lib_jingle_bells_full": {
       "badge": { "vi": "THƯ VIỆN • CƠ BẢN", "en": "LIBRARY • BEGINNER" },
-      "title": { "vi": "Jingle Bells (Điệp khúc đầy đủ)", "en": "Jingle Bells (Full Chorus)" },
+      "title": { "vi": "Jingle Bells (Trích đoạn 8 ô nhịp)", "en": "Jingle Bells (8-Bar Chorus Excerpt)" },
       "overview": {
         "vi": "Phiên bản điệp khúc đầy đủ trên vị trí 5 ngón C4–G4! Bài hát giúp luyện đánh lặp nốt nhanh gọn (E–E–E, F–F–F–F) và giữ tốc độ vui tươi 104 BPM.",
         "en": "The full festive chorus in 5-finger C4–G4 position! Great for crisp repeated notes (E–E–E, F–F–F–F) and upbeat 104 BPM energy."
@@ -497,7 +497,7 @@
       }
     },
     "lib_silent_night": {
-      "badge": { "vi": "NÂNG CAO • NHỊP 3/4", "en": "ADVANCED • 3/4 WALTZ" },
+      "badge": { "vi": "CƠ BẢN • NHỊP 3/4", "en": "BEGINNER • 3/4 WALTZ" },
       "title": { "vi": "Silent Night (Đêm Thánh Vô Cùng)", "en": "Silent Night" },
       "overview": {
         "vi": "Giai điệu Giáng sinh êm dịu ở nhịp 3/4 chậm rãi (74 BPM). Bạn sẽ luyện chuyển vị trí tay nhẹ nhàng từ G4–A4–E4 lên vùng cao D5–B4–C5.",
@@ -569,10 +569,10 @@
     },
     "lib_frere_jacques": {
       "badge": { "vi": "THƯ VIỆN • CƠ BẢN", "en": "LIBRARY • BEGINNER" },
-      "title": { "vi": "Frère Jacques (Kìa Con Bướm Vàng)", "en": "Frère Jacques" },
+      "title": { "vi": "Frère Jacques (Trích đoạn)", "en": "Frère Jacques (Excerpt)" },
       "overview": {
-        "vi": "Giai điệu tuổi thơ quen thuộc được xây dựng từ 4 câu nhạc ngắn lặp đôi (A–A–B–B–C–C). Cực kỳ phù hợp để luyện trí nhớ âm nhạc và khả năng đọc khuông không cần nhìn chữ.",
-        "en": "A beloved childhood round built from paired repeating motifs (A–A–B–B–C–C) — ideal for musical memory and Blind Reading practice."
+        "vi": "Trích đoạn giai điệu tuổi thơ quen thuộc gồm 2 cặp câu lặp đôi (C–D–E–C x2, E–F–G x2) và câu kết vươn lên A4. Rất tốt để luyện trí nhớ âm nhạc và dịch nhẹ ngón 4–5 sang A4.",
+        "en": "A beloved childhood excerpt with 2 paired repeating motifs (C–D–E–C x2, E–F–G x2) followed by a closing phrase reaching A4."
       },
       "concepts": [
         {
@@ -600,7 +600,7 @@
       }
     },
     "lib_row_boat": {
-      "badge": { "vi": "NÂNG CAO • NHỊP 3/4", "en": "ADVANCED • 3/4 TIME" },
+      "badge": { "vi": "CƠ BẢN • NHỊP 3/4", "en": "BEGINNER • 3/4 TIME" },
       "title": { "vi": "Row, Row, Row Your Boat", "en": "Row, Row, Row Your Boat" },
       "overview": {
         "vi": "Bài hát nhịp 3/4 du dương kết hợp thang âm đi lên C–D–E–F–G với hợp âm rải đi xuống từ C5 → G4 → E4 → C4 giúp bạn làm quen khái niệm Hợp âm Đô trưởng (C Major Arpeggio)!",
@@ -631,8 +631,8 @@
       }
     },
     "lib_amazing_grace": {
-      "badge": { "vi": "NÂNG CAO • BIỂU CẢM", "en": "ADVANCED • EXPRESSIVE" },
-      "title": { "vi": "Amazing Grace — Quãng 4 & Biểu cảm", "en": "Amazing Grace — Leaps & Phrasing" },
+      "badge": { "vi": "TRUNG BÌNH • BIỂU CẢM", "en": "INTERMEDIATE • EXPRESSIVE" },
+      "title": { "vi": "Amazing Grace — Ngũ cung & Biểu cảm", "en": "Amazing Grace — Pentatonic & Phrasing" },
       "overview": {
         "vi": "Bản thánh ca sâu lắng ở nhịp 3/4 chậm rãi (78 BPM), nổi bật với những bước nhảy quãng rộng (C4 → E4 → G4 → C5) đầy cảm xúc và giàu tính hát (Cantabile).",
         "en": "A soulful hymn in slow 3/4 time (78 BPM), featuring expressive interval leaps (C4 → E4 → G4 → C5) and singing cantabile phrasing."
@@ -695,11 +695,11 @@
       }
     },
     "lib_minuet_in_g": {
-      "badge": { "vi": "NÂNG CAO • BACH", "en": "ADVANCED • J.S. BACH" },
-      "title": { "vi": "Minuet in G (J.S. Bach) — Thanh lịch Cổ điển", "en": "Minuet in G (J.S. Bach) — Classical Elegance" },
+      "badge": { "vi": "TRUNG BÌNH • PETZOLD", "en": "INTERMEDIATE • PETZOLD" },
+      "title": { "vi": "Minuet in G (Christian Petzold, BWV Anh. 114)", "en": "Minuet in G (Christian Petzold, BWV Anh. 114)" },
       "overview": {
-        "vi": "Tác phẩm cổ điển kinh điển nhất trong giáo trình Piano! Toàn bộ trích đoạn nằm gọn trong vị trí 5 ngón Sol trưởng (G4–D5), giúp bạn làm quen ngay với việc chơi ở vùng cao hơn Đô Trung.",
-        "en": "One of the most celebrated classical pieces for piano learners! This excerpt sits cleanly in the G Position (G4–D5), teaching you to play effortlessly above Middle C."
+        "vi": "Tác phẩm cổ điển kinh điển của Christian Petzold (từng được ghi nhận trong sổ tay Anna Magdalena Bach)! Trích đoạn đặt tay chính ở vị trí Sol (G4–D5) và vươn nhẹ ngón 5 lên E5 ở nửa sau.",
+        "en": "The beloved classical minuet by Christian Petzold (from the Notebook for Anna Magdalena Bach)! Anchored in G Position (G4–D5) with a gentle pinky reach to E5."
       },
       "concepts": [
         {

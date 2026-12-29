@@ -6,7 +6,10 @@
       "day": 1,
       "title": "Ngày 1: Nốt Đô (C4) & Rê (D4)",
       "subtitle": "Định vị ngón cái (1) & ngón trỏ (2) tay phải",
-      "focusNotes": [60, 62],
+      "focusNotes": [
+        60,
+        62
+      ],
       "drill": {
         "id": "day1_drill",
         "title": "Khởi động ngón 1–2 (C4–D4)",
@@ -14,43 +17,205 @@
         "bpm": 76,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62],
+        "focusNotes": [
+          60,
+          62
+        ],
         "notes": [
-          { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 60, "beat": 1.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 2.0, "dur": 1.0, "finger": 2 },
-          { "midi": 62, "beat": 3.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 4.0, "dur": 1.0, "finger": 1, "chord": [48, 52, 55] },
-          { "midi": 62, "beat": 5.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 6.0, "dur": 2.0, "finger": 1 },
-          { "midi": 62, "beat": 8.0, "dur": 1.0, "finger": 2, "chord": [50, 55] },
-          { "midi": 60, "beat": 9.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 10.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 11.0, "dur": 1.0, "finger": 1 },
-          { "midi": 60, "beat": 12.0, "dur": 2.0, "finger": 1, "chord": [48, 52, 55] },
-          { "midi": 62, "beat": 14.0, "dur": 2.0, "finger": 2 }
+          {
+            "midi": 60,
+            "beat": 0,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 1,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 2,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 62,
+            "beat": 3,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 4,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 5,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 6,
+            "dur": 2,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 8,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 9,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 10,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 11,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 60,
+            "beat": 12,
+            "dur": 2,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 14,
+            "dur": 2,
+            "finger": 2
+          }
         ]
       },
       "song": {
         "id": "day1_song",
-        "title": "Jingle Bells (Mở đầu C4–D4)",
-        "subtitle": "Biến tấu giáng sinh vui nhộn với 2 phím đầu tiên",
+        "title": "Jingle Bells (Luyện tiết tấu C4–D4)",
+        "subtitle": "Luyện tiết tấu theo Jingle Bells với 2 nốt cơ bản C4–D4",
         "bpm": 88,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62],
+        "focusNotes": [
+          60,
+          62
+        ],
         "notes": [
-          { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 60, "beat": 1.0, "dur": 1.0, "finger": 1 },
-          { "midi": 60, "beat": 2.0, "dur": 2.0, "finger": 1 },
-          { "midi": 62, "beat": 4.0, "dur": 1.0, "finger": 2, "chord": [50, 55] },
-          { "midi": 62, "beat": 5.0, "dur": 1.0, "finger": 2 },
-          { "midi": 62, "beat": 6.0, "dur": 2.0, "finger": 2 },
-          { "midi": 60, "beat": 8.0, "dur": 1.0, "finger": 1, "chord": [48, 52, 55] },
-          { "midi": 62, "beat": 9.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 10.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 11.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 12.0, "dur": 4.0, "finger": 1, "chord": [48, 52, 55] }
+          {
+            "midi": 60,
+            "beat": 0,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 1,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 60,
+            "beat": 2,
+            "dur": 2,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 4,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 5,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 62,
+            "beat": 6,
+            "dur": 2,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 8,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 9,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 10,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 11,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 12,
+            "dur": 4,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          }
         ]
       }
     },
@@ -58,7 +223,11 @@
       "day": 2,
       "title": "Ngày 2: Thêm nốt Mi (E4)",
       "subtitle": "Mở rộng vị trí 3 ngón tay (C4 – D4 – E4)",
-      "focusNotes": [60, 62, 64],
+      "focusNotes": [
+        60,
+        62,
+        64
+      ],
       "drill": {
         "id": "day2_drill",
         "title": "Chạy bậc 3 ngón (C–D–E)",
@@ -66,21 +235,108 @@
         "bpm": 80,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62, 64],
+        "focusNotes": [
+          60,
+          62,
+          64
+        ],
         "notes": [
-          { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 62, "beat": 1.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 2.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 3.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 4.0, "dur": 1.0, "finger": 1, "chord": [48, 52, 55] },
-          { "midi": 64, "beat": 5.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 6.0, "dur": 2.0, "finger": 2 },
-          { "midi": 64, "beat": 8.0, "dur": 1.0, "finger": 3, "chord": [48, 55] },
-          { "midi": 62, "beat": 9.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 10.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 11.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 12.0, "dur": 2.0, "finger": 3, "chord": [48, 52, 55] },
-          { "midi": 60, "beat": 14.0, "dur": 2.0, "finger": 1 }
+          {
+            "midi": 60,
+            "beat": 0,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 1,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 2,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 3,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 4,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 5,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 6,
+            "dur": 2,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 8,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 9,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 10,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 11,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 12,
+            "dur": 2,
+            "finger": 3,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 14,
+            "dur": 2,
+            "finger": 1
+          }
         ]
       },
       "song": {
@@ -90,33 +346,197 @@
         "bpm": 92,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62, 64],
+        "focusNotes": [
+          60,
+          62,
+          64
+        ],
         "notes": [
-          { "midi": 64, "beat": 0.0, "dur": 1.0, "finger": 3, "chord": [48, 55] },
-          { "midi": 62, "beat": 1.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 2.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 3.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 4.0, "dur": 1.0, "finger": 3, "chord": [48, 52, 55] },
-          { "midi": 64, "beat": 5.0, "dur": 1.0, "finger": 3 },
-          { "midi": 64, "beat": 6.0, "dur": 2.0, "finger": 3 },
-          { "midi": 62, "beat": 8.0, "dur": 1.0, "finger": 2, "chord": [50, 55] },
-          { "midi": 62, "beat": 9.0, "dur": 1.0, "finger": 2 },
-          { "midi": 62, "beat": 10.0, "dur": 2.0, "finger": 2 },
-          { "midi": 64, "beat": 12.0, "dur": 1.0, "finger": 3, "chord": [48, 55] },
-          { "midi": 64, "beat": 13.0, "dur": 1.0, "finger": 3 },
-          { "midi": 64, "beat": 14.0, "dur": 2.0, "finger": 3 },
-          { "midi": 64, "beat": 16.0, "dur": 1.0, "finger": 3, "chord": [48, 55] },
-          { "midi": 62, "beat": 17.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 18.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 19.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 20.0, "dur": 1.0, "finger": 3, "chord": [48, 52, 55] },
-          { "midi": 64, "beat": 21.0, "dur": 1.0, "finger": 3 },
-          { "midi": 64, "beat": 22.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 23.0, "dur": 1.0, "finger": 2 },
-          { "midi": 62, "beat": 24.0, "dur": 1.0, "finger": 2, "chord": [50, 55] },
-          { "midi": 64, "beat": 25.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 26.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 27.0, "dur": 3.0, "finger": 1, "chord": [48, 52, 55] }
+          {
+            "midi": 64,
+            "beat": 0,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 1,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 2,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 3,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 4,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 5,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 64,
+            "beat": 6,
+            "dur": 2,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 8,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 9,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 62,
+            "beat": 10,
+            "dur": 2,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 12,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 13,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 64,
+            "beat": 14,
+            "dur": 2,
+            "finger": 3
+          },
+          {
+            "midi": 64,
+            "beat": 16,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 17,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 18,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 19,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 20,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 21,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 64,
+            "beat": 22,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 23,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 62,
+            "beat": 24,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 25,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 26,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 27,
+            "dur": 3,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          }
         ]
       }
     },
@@ -124,29 +544,124 @@
       "day": 3,
       "title": "Ngày 3: Vị trí 5 ngón (C4–G4)",
       "subtitle": "Thêm nốt Fa (F4 - ngón 4) & Sol (G4 - ngón 5)",
-      "focusNotes": [60, 62, 64, 65, 67],
+      "focusNotes": [
+        60,
+        62,
+        64,
+        65,
+        67
+      ],
       "drill": {
         "id": "day3_drill",
-        "title": "Ngũ âm 5 ngón (Pentascale)",
+        "title": "Mẫu 5 nốt liền bậc (Pentascale)",
         "subtitle": "Làm chủ đủ 5 ngón tay phải C–D–E–F–G",
         "bpm": 84,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62, 64, 65, 67],
+        "focusNotes": [
+          60,
+          62,
+          64,
+          65,
+          67
+        ],
         "notes": [
-          { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 62, "beat": 1.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 2.0, "dur": 1.0, "finger": 3 },
-          { "midi": 65, "beat": 3.0, "dur": 1.0, "finger": 4 },
-          { "midi": 67, "beat": 4.0, "dur": 1.0, "finger": 5, "chord": [55, 59] },
-          { "midi": 65, "beat": 5.0, "dur": 1.0, "finger": 4 },
-          { "midi": 64, "beat": 6.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 7.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 8.0, "dur": 1.0, "finger": 1, "chord": [48, 52, 55] },
-          { "midi": 64, "beat": 9.0, "dur": 1.0, "finger": 3 },
-          { "midi": 67, "beat": 10.0, "dur": 1.0, "finger": 5 },
-          { "midi": 64, "beat": 11.0, "dur": 1.0, "finger": 3 },
-          { "midi": 60, "beat": 12.0, "dur": 4.0, "finger": 1, "chord": [48, 52, 55] }
+          {
+            "midi": 60,
+            "beat": 0,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 1,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 2,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 65,
+            "beat": 3,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 67,
+            "beat": 4,
+            "dur": 1,
+            "finger": 5,
+            "chord": [
+              55,
+              59
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 5,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 64,
+            "beat": 6,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 7,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 8,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 9,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 67,
+            "beat": 10,
+            "dur": 1,
+            "finger": 5
+          },
+          {
+            "midi": 64,
+            "beat": 11,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 60,
+            "beat": 12,
+            "dur": 4,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          }
         ]
       },
       "song": {
@@ -156,36 +671,221 @@
         "bpm": 96,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62, 64, 65, 67],
+        "focusNotes": [
+          60,
+          62,
+          64,
+          65,
+          67
+        ],
         "notes": [
-          { "midi": 64, "beat": 0.0, "dur": 1.0, "finger": 3, "chord": [48, 55] },
-          { "midi": 64, "beat": 1.0, "dur": 1.0, "finger": 3 },
-          { "midi": 65, "beat": 2.0, "dur": 1.0, "finger": 4 },
-          { "midi": 67, "beat": 3.0, "dur": 1.0, "finger": 5 },
-          { "midi": 67, "beat": 4.0, "dur": 1.0, "finger": 5, "chord": [55, 59] },
-          { "midi": 65, "beat": 5.0, "dur": 1.0, "finger": 4 },
-          { "midi": 64, "beat": 6.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 7.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 8.0, "dur": 1.0, "finger": 1, "chord": [48, 52, 55] },
-          { "midi": 60, "beat": 9.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 10.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 11.0, "dur": 1.0, "finger": 3 },
-          { "midi": 64, "beat": 12.0, "dur": 2.0, "finger": 3, "chord": [50, 55] },
-          { "midi": 62, "beat": 14.0, "dur": 2.0, "finger": 2 },
-          { "midi": 64, "beat": 16.0, "dur": 1.0, "finger": 3, "chord": [48, 55] },
-          { "midi": 64, "beat": 17.0, "dur": 1.0, "finger": 3 },
-          { "midi": 65, "beat": 18.0, "dur": 1.0, "finger": 4 },
-          { "midi": 67, "beat": 19.0, "dur": 1.0, "finger": 5 },
-          { "midi": 67, "beat": 20.0, "dur": 1.0, "finger": 5, "chord": [55, 59] },
-          { "midi": 65, "beat": 21.0, "dur": 1.0, "finger": 4 },
-          { "midi": 64, "beat": 22.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 23.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 24.0, "dur": 1.0, "finger": 1, "chord": [48, 52, 55] },
-          { "midi": 60, "beat": 25.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 26.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 27.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 28.0, "dur": 2.0, "finger": 2, "chord": [50, 55] },
-          { "midi": 60, "beat": 30.0, "dur": 2.0, "finger": 1, "chord": [48, 52, 55] }
+          {
+            "midi": 64,
+            "beat": 0,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 1,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 65,
+            "beat": 2,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 67,
+            "beat": 3,
+            "dur": 1,
+            "finger": 5
+          },
+          {
+            "midi": 67,
+            "beat": 4,
+            "dur": 1,
+            "finger": 5,
+            "chord": [
+              55,
+              59
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 5,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 64,
+            "beat": 6,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 7,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 8,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 9,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 10,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 11,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 64,
+            "beat": 12,
+            "dur": 2,
+            "finger": 3,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 14,
+            "dur": 2,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 16,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 17,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 65,
+            "beat": 18,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 67,
+            "beat": 19,
+            "dur": 1,
+            "finger": 5
+          },
+          {
+            "midi": 67,
+            "beat": 20,
+            "dur": 1,
+            "finger": 5,
+            "chord": [
+              55,
+              59
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 21,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 64,
+            "beat": 22,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 23,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 24,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 25,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 26,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 27,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 28,
+            "dur": 2,
+            "finger": 2,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 30,
+            "dur": 2,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          }
         ]
       }
     },
@@ -193,7 +893,14 @@
       "day": 4,
       "title": "Ngày 4: Nhịp phách Đen & Trắng",
       "subtitle": "Kết hợp Nốt Đen (1 phách) & Nốt Trắng (2 phách) theo Metronome",
-      "focusNotes": [60, 62, 64, 65, 67, 69],
+      "focusNotes": [
+        60,
+        62,
+        64,
+        65,
+        67,
+        69
+      ],
       "drill": {
         "id": "day4_drill",
         "title": "Giữ nhịp Đen – Trắng",
@@ -201,20 +908,103 @@
         "bpm": 86,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62, 64, 65, 67],
+        "focusNotes": [
+          60,
+          62,
+          64,
+          65,
+          67
+        ],
         "notes": [
-          { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 62, "beat": 1.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 2.0, "dur": 2.0, "finger": 3 },
-          { "midi": 65, "beat": 4.0, "dur": 1.0, "finger": 4, "chord": [53, 57] },
-          { "midi": 64, "beat": 5.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 6.0, "dur": 2.0, "finger": 2 },
-          { "midi": 64, "beat": 8.0, "dur": 2.0, "finger": 3, "chord": [48, 52, 55] },
-          { "midi": 67, "beat": 10.0, "dur": 2.0, "finger": 5 },
-          { "midi": 65, "beat": 12.0, "dur": 1.0, "finger": 4, "chord": [50, 55] },
-          { "midi": 64, "beat": 13.0, "dur": 1.0, "finger": 3 },
-          { "midi": 62, "beat": 14.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 15.0, "dur": 1.0, "finger": 1 }
+          {
+            "midi": 60,
+            "beat": 0,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 1,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 2,
+            "dur": 2,
+            "finger": 3
+          },
+          {
+            "midi": 65,
+            "beat": 4,
+            "dur": 1,
+            "finger": 4,
+            "chord": [
+              53,
+              57
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 5,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 6,
+            "dur": 2,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 8,
+            "dur": 2,
+            "finger": 3,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 67,
+            "beat": 10,
+            "dur": 2,
+            "finger": 5
+          },
+          {
+            "midi": 65,
+            "beat": 12,
+            "dur": 1,
+            "finger": 4,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 13,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 62,
+            "beat": 14,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 15,
+            "dur": 1,
+            "finger": 1
+          }
         ]
       },
       "song": {
@@ -224,29 +1014,186 @@
         "bpm": 94,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62, 64, 65, 67, 69],
+        "focusNotes": [
+          60,
+          62,
+          64,
+          65,
+          67,
+          69
+        ],
         "notes": [
-          { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 60, "beat": 1.0, "dur": 1.0, "finger": 1 },
-          { "midi": 67, "beat": 2.0, "dur": 1.0, "finger": 4 },
-          { "midi": 67, "beat": 3.0, "dur": 1.0, "finger": 4 },
-          { "midi": 69, "beat": 4.0, "dur": 1.0, "finger": 5, "chord": [53, 57] },
-          { "midi": 69, "beat": 5.0, "dur": 1.0, "finger": 5 },
-          { "midi": 67, "beat": 6.0, "dur": 2.0, "finger": 4, "chord": [48, 55] },
-          { "midi": 65, "beat": 8.0, "dur": 1.0, "finger": 3, "chord": [53, 57] },
-          { "midi": 65, "beat": 9.0, "dur": 1.0, "finger": 3 },
-          { "midi": 64, "beat": 10.0, "dur": 1.0, "finger": 2, "chord": [48, 52] },
-          { "midi": 64, "beat": 11.0, "dur": 1.0, "finger": 2 },
-          { "midi": 62, "beat": 12.0, "dur": 1.0, "finger": 2, "chord": [50, 55] },
-          { "midi": 62, "beat": 13.0, "dur": 1.0, "finger": 2 },
-          { "midi": 60, "beat": 14.0, "dur": 2.0, "finger": 1, "chord": [48, 52, 55] },
-          { "midi": 67, "beat": 16.0, "dur": 1.0, "finger": 4, "chord": [48, 55] },
-          { "midi": 67, "beat": 17.0, "dur": 1.0, "finger": 4 },
-          { "midi": 65, "beat": 18.0, "dur": 1.0, "finger": 3, "chord": [53, 57] },
-          { "midi": 65, "beat": 19.0, "dur": 1.0, "finger": 3 },
-          { "midi": 64, "beat": 20.0, "dur": 1.0, "finger": 2, "chord": [48, 52] },
-          { "midi": 64, "beat": 21.0, "dur": 1.0, "finger": 2 },
-          { "midi": 62, "beat": 22.0, "dur": 2.0, "finger": 1, "chord": [50, 55] }
+          {
+            "midi": 60,
+            "beat": 0,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 1,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 67,
+            "beat": 2,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 67,
+            "beat": 3,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 69,
+            "beat": 4,
+            "dur": 1,
+            "finger": 5,
+            "chord": [
+              53,
+              57
+            ]
+          },
+          {
+            "midi": 69,
+            "beat": 5,
+            "dur": 1,
+            "finger": 5
+          },
+          {
+            "midi": 67,
+            "beat": 6,
+            "dur": 2,
+            "finger": 4,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 8,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              53,
+              57
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 9,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 64,
+            "beat": 10,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              48,
+              52
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 11,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 62,
+            "beat": 12,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 13,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 60,
+            "beat": 14,
+            "dur": 2,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 67,
+            "beat": 16,
+            "dur": 1,
+            "finger": 4,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 67,
+            "beat": 17,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 65,
+            "beat": 18,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              53,
+              57
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 19,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 64,
+            "beat": 20,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              48,
+              52
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 21,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 62,
+            "beat": 22,
+            "dur": 2,
+            "finger": 1,
+            "chord": [
+              50,
+              55
+            ]
+          }
         ]
       }
     },
@@ -254,7 +1201,15 @@
       "day": 5,
       "title": "Ngày 5: Tổng hợp & Thử thách Tốc độ",
       "subtitle": "Chạy ngón linh hoạt và chinh phục Happy Birthday",
-      "focusNotes": [60, 62, 64, 65, 67, 69, 72],
+      "focusNotes": [
+        60,
+        62,
+        64,
+        65,
+        67,
+        69,
+        72
+      ],
       "drill": {
         "id": "day5_drill",
         "title": "Thử thách Tốc độ 5 Ngón",
@@ -262,23 +1217,126 @@
         "bpm": 104,
         "timeSignatureTop": 4,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62, 64, 65, 67],
+        "focusNotes": [
+          60,
+          62,
+          64,
+          65,
+          67
+        ],
         "notes": [
-          { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 62, "beat": 1.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 2.0, "dur": 1.0, "finger": 3 },
-          { "midi": 65, "beat": 3.0, "dur": 1.0, "finger": 4 },
-          { "midi": 67, "beat": 4.0, "dur": 1.0, "finger": 5, "chord": [55, 59] },
-          { "midi": 64, "beat": 5.0, "dur": 1.0, "finger": 3 },
-          { "midi": 65, "beat": 6.0, "dur": 1.0, "finger": 4 },
-          { "midi": 62, "beat": 7.0, "dur": 1.0, "finger": 2 },
-          { "midi": 64, "beat": 8.0, "dur": 1.0, "finger": 3, "chord": [48, 52, 55] },
-          { "midi": 60, "beat": 9.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 10.0, "dur": 1.0, "finger": 2 },
-          { "midi": 65, "beat": 11.0, "dur": 1.0, "finger": 4 },
-          { "midi": 64, "beat": 12.0, "dur": 1.0, "finger": 3, "chord": [50, 55] },
-          { "midi": 67, "beat": 13.0, "dur": 1.0, "finger": 5 },
-          { "midi": 60, "beat": 14.0, "dur": 2.0, "finger": 1, "chord": [48, 52, 55] }
+          {
+            "midi": 60,
+            "beat": 0,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 1,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 2,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 65,
+            "beat": 3,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 67,
+            "beat": 4,
+            "dur": 1,
+            "finger": 5,
+            "chord": [
+              55,
+              59
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 5,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 65,
+            "beat": 6,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 62,
+            "beat": 7,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 64,
+            "beat": 8,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 9,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 10,
+            "dur": 1,
+            "finger": 2
+          },
+          {
+            "midi": 65,
+            "beat": 11,
+            "dur": 1,
+            "finger": 4
+          },
+          {
+            "midi": 64,
+            "beat": 12,
+            "dur": 1,
+            "finger": 3,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 67,
+            "beat": 13,
+            "dur": 1,
+            "finger": 5
+          },
+          {
+            "midi": 60,
+            "beat": 14,
+            "dur": 2,
+            "finger": 1,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          }
         ]
       },
       "song": {
@@ -288,31 +1346,216 @@
         "bpm": 100,
         "timeSignatureTop": 3,
         "timeSignatureBottom": 4,
-        "focusNotes": [60, 62, 64, 65, 67, 69, 72],
+        "focusNotes": [
+          60,
+          62,
+          64,
+          65,
+          67,
+          69,
+          72
+        ],
         "notes": [
-          { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 60, "beat": 1.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 2.0, "dur": 1.0, "finger": 2, "chord": [50, 55] },
-          { "midi": 60, "beat": 3.0, "dur": 1.0, "finger": 1, "chord": [48, 55] },
-          { "midi": 65, "beat": 4.0, "dur": 1.0, "finger": 4, "chord": [53, 57] },
-          { "midi": 64, "beat": 5.0, "dur": 2.0, "finger": 3, "chord": [48, 52, 55] },
-          { "midi": 60, "beat": 7.0, "dur": 1.0, "finger": 1 },
-          { "midi": 60, "beat": 8.0, "dur": 1.0, "finger": 1 },
-          { "midi": 62, "beat": 9.0, "dur": 1.0, "finger": 2, "chord": [50, 55] },
-          { "midi": 60, "beat": 10.0, "dur": 1.0, "finger": 1 },
-          { "midi": 67, "beat": 11.0, "dur": 1.0, "finger": 5, "chord": [55, 59] },
-          { "midi": 65, "beat": 12.0, "dur": 2.0, "finger": 4, "chord": [53, 57] },
-          { "midi": 60, "beat": 14.0, "dur": 1.0, "finger": 1 },
-          { "midi": 60, "beat": 15.0, "dur": 1.0, "finger": 1 },
-          { "midi": 72, "beat": 16.0, "dur": 1.0, "finger": 5, "chord": [48, 55] },
-          { "midi": 69, "beat": 17.0, "dur": 1.0, "finger": 4, "chord": [53, 57] },
-          { "midi": 65, "beat": 18.0, "dur": 1.0, "finger": 3 },
-          { "midi": 64, "beat": 19.0, "dur": 1.0, "finger": 2, "chord": [48, 52] },
-          { "midi": 62, "beat": 20.0, "dur": 2.0, "finger": 1, "chord": [50, 55] },
-          { "midi": 69, "beat": 22.0, "dur": 1.0, "finger": 5, "chord": [53, 57] },
-          { "midi": 65, "beat": 23.0, "dur": 1.0, "finger": 3 },
-          { "midi": 67, "beat": 24.0, "dur": 1.0, "finger": 4, "chord": [50, 55] },
-          { "midi": 65, "beat": 25.0, "dur": 2.0, "finger": 3, "chord": [48, 52, 55] }
+          {
+            "midi": 60,
+            "beat": 0,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 1,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 2,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 3,
+            "dur": 1,
+            "finger": 1,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 4,
+            "dur": 1,
+            "finger": 4,
+            "chord": [
+              53,
+              57
+            ]
+          },
+          {
+            "midi": 64,
+            "beat": 5,
+            "dur": 2,
+            "finger": 3,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 7,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 60,
+            "beat": 8,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 62,
+            "beat": 9,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 10,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 67,
+            "beat": 11,
+            "dur": 1,
+            "finger": 5,
+            "chord": [
+              55,
+              59
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 12,
+            "dur": 2,
+            "finger": 4,
+            "chord": [
+              53,
+              57
+            ]
+          },
+          {
+            "midi": 60,
+            "beat": 14,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 60,
+            "beat": 15,
+            "dur": 1,
+            "finger": 1
+          },
+          {
+            "midi": 72,
+            "beat": 16,
+            "dur": 1,
+            "finger": 5,
+            "chord": [
+              48,
+              55
+            ]
+          },
+          {
+            "midi": 69,
+            "beat": 17,
+            "dur": 1,
+            "finger": 4,
+            "chord": [
+              53,
+              57
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 18,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 64,
+            "beat": 19,
+            "dur": 1,
+            "finger": 2,
+            "chord": [
+              48,
+              52
+            ]
+          },
+          {
+            "midi": 62,
+            "beat": 20,
+            "dur": 2,
+            "finger": 1,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 69,
+            "beat": 22,
+            "dur": 1,
+            "finger": 5,
+            "chord": [
+              53,
+              57
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 23,
+            "dur": 1,
+            "finger": 3
+          },
+          {
+            "midi": 67,
+            "beat": 24,
+            "dur": 1,
+            "finger": 4,
+            "chord": [
+              50,
+              55
+            ]
+          },
+          {
+            "midi": 65,
+            "beat": 25,
+            "dur": 2,
+            "finger": 3,
+            "chord": [
+              48,
+              52,
+              55
+            ]
+          }
         ]
       }
     }
