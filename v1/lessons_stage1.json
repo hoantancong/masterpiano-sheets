@@ -1342,7 +1342,7 @@
       "song": {
         "id": "day5_song",
         "title": "Happy Birthday (Giai điệu chính)",
-        "subtitle": "Bài tốt nghiệp Chặng 1 – Tự tin biểu diễn trọn vẹn!",
+        "subtitle": "Bài tốt nghiệp Chặng 1 • Nhịp 3/4 (lấy đà 1 phách, dịch tay lên C5)",
         "bpm": 100,
         "timeSignatureTop": 3,
         "timeSignatureBottom": 4,
@@ -1359,7 +1359,7 @@
           {
             "midi": 60,
             "beat": 0,
-            "dur": 1,
+            "dur": 0.5,
             "finger": 1,
             "chord": [
               48,
@@ -1368,13 +1368,13 @@
           },
           {
             "midi": 60,
-            "beat": 1,
-            "dur": 1,
+            "beat": 0.5,
+            "dur": 0.5,
             "finger": 1
           },
           {
             "midi": 62,
-            "beat": 2,
+            "beat": 1,
             "dur": 1,
             "finger": 2,
             "chord": [
@@ -1384,7 +1384,7 @@
           },
           {
             "midi": 60,
-            "beat": 3,
+            "beat": 2,
             "dur": 1,
             "finger": 1,
             "chord": [
@@ -1394,7 +1394,7 @@
           },
           {
             "midi": 65,
-            "beat": 4,
+            "beat": 3,
             "dur": 1,
             "finger": 4,
             "chord": [
@@ -1404,7 +1404,7 @@
           },
           {
             "midi": 64,
-            "beat": 5,
+            "beat": 4,
             "dur": 2,
             "finger": 3,
             "chord": [
@@ -1415,19 +1415,19 @@
           },
           {
             "midi": 60,
-            "beat": 7,
-            "dur": 1,
+            "beat": 6,
+            "dur": 0.5,
             "finger": 1
           },
           {
             "midi": 60,
-            "beat": 8,
-            "dur": 1,
+            "beat": 6.5,
+            "dur": 0.5,
             "finger": 1
           },
           {
             "midi": 62,
-            "beat": 9,
+            "beat": 7,
             "dur": 1,
             "finger": 2,
             "chord": [
@@ -1437,13 +1437,13 @@
           },
           {
             "midi": 60,
-            "beat": 10,
+            "beat": 8,
             "dur": 1,
             "finger": 1
           },
           {
             "midi": 67,
-            "beat": 11,
+            "beat": 9,
             "dur": 1,
             "finger": 5,
             "chord": [
@@ -1453,7 +1453,7 @@
           },
           {
             "midi": 65,
-            "beat": 12,
+            "beat": 10,
             "dur": 2,
             "finger": 4,
             "chord": [
@@ -1463,19 +1463,19 @@
           },
           {
             "midi": 60,
-            "beat": 14,
-            "dur": 1,
+            "beat": 12,
+            "dur": 0.5,
             "finger": 1
           },
           {
             "midi": 60,
-            "beat": 15,
-            "dur": 1,
+            "beat": 12.5,
+            "dur": 0.5,
             "finger": 1
           },
           {
             "midi": 72,
-            "beat": 16,
+            "beat": 13,
             "dur": 1,
             "finger": 5,
             "chord": [
@@ -1485,7 +1485,7 @@
           },
           {
             "midi": 69,
-            "beat": 17,
+            "beat": 14,
             "dur": 1,
             "finger": 4,
             "chord": [
@@ -1495,13 +1495,13 @@
           },
           {
             "midi": 65,
-            "beat": 18,
+            "beat": 15,
             "dur": 1,
             "finger": 3
           },
           {
             "midi": 64,
-            "beat": 19,
+            "beat": 16,
             "dur": 1,
             "finger": 2,
             "chord": [
@@ -1511,7 +1511,7 @@
           },
           {
             "midi": 62,
-            "beat": 20,
+            "beat": 17,
             "dur": 2,
             "finger": 1,
             "chord": [
@@ -1521,7 +1521,7 @@
           },
           {
             "midi": 69,
-            "beat": 22,
+            "beat": 19,
             "dur": 1,
             "finger": 5,
             "chord": [
@@ -1531,13 +1531,13 @@
           },
           {
             "midi": 65,
-            "beat": 23,
+            "beat": 20,
             "dur": 1,
             "finger": 3
           },
           {
             "midi": 67,
-            "beat": 24,
+            "beat": 21,
             "dur": 1,
             "finger": 4,
             "chord": [
@@ -1547,13 +1547,13 @@
           },
           {
             "midi": 65,
-            "beat": 25,
-            "dur": 2,
+            "beat": 22,
+            "dur": 3,
             "finger": 3,
             "chord": [
-              48,
-              52,
-              55
+              53,
+              57,
+              60
             ]
           }
         ]

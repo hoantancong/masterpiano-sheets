@@ -1143,6 +1143,37 @@
           ],
           "lessons": [
             {
+              "id": "stage6_m12_rhythm_prep",
+              "title": "Làm quen Móc đơn & Chấm dôi (1 Tay)",
+              "subtitle": "Khởi động đếm '1-và-2-và' (0.5 phách) & chấm dôi (1.5 phách) trên C4–G4",
+              "isSong": false,
+              "difficulty": "Cơ bản",
+              "clefMode": "TREBLE_ONLY",
+              "bpm": 76,
+              "timeSignatureTop": 4,
+              "timeSignatureBottom": 4,
+              "focusNotes": [60, 62, 64, 65, 67],
+              "notes": [
+                { "midi": 60, "beat": 0.0, "dur": 1.0, "finger": 1, "hand": "RIGHT" },
+                { "midi": 62, "beat": 1.0, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
+                { "midi": 64, "beat": 1.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
+                { "midi": 65, "beat": 2.0, "dur": 1.5, "finger": 4, "hand": "RIGHT" },
+                { "midi": 64, "beat": 3.5, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
+                { "midi": 67, "beat": 4.0, "dur": 1.5, "finger": 5, "hand": "RIGHT" },
+                { "midi": 65, "beat": 5.5, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
+                { "midi": 64, "beat": 6.0, "dur": 1.0, "finger": 3, "hand": "RIGHT" },
+                { "midi": 62, "beat": 7.0, "dur": 1.0, "finger": 2, "hand": "RIGHT" },
+                { "midi": 60, "beat": 8.0, "dur": 0.5, "finger": 1, "hand": "RIGHT" },
+                { "midi": 62, "beat": 8.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
+                { "midi": 64, "beat": 9.0, "dur": 0.5, "finger": 3, "hand": "RIGHT" },
+                { "midi": 65, "beat": 9.5, "dur": 0.5, "finger": 4, "hand": "RIGHT" },
+                { "midi": 67, "beat": 10.0, "dur": 2.0, "finger": 5, "hand": "RIGHT" },
+                { "midi": 64, "beat": 12.0, "dur": 1.5, "finger": 3, "hand": "RIGHT" },
+                { "midi": 62, "beat": 13.5, "dur": 0.5, "finger": 2, "hand": "RIGHT" },
+                { "midi": 60, "beat": 14.0, "dur": 2.0, "finger": 1, "hand": "RIGHT" }
+              ]
+            },
+            {
               "id": "stage6_m12_drill",
               "title": "Thang âm Đô trưởng (Luồn ngón 1-2-3-1)",
               "subtitle": "Luồn ngón cái (1) xuống dưới ngón 3 từ E4 sang F4 thật mượt",

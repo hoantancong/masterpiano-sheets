@@ -108,10 +108,10 @@
       },
       "concepts": [
         {
-          "heading": { "vi": "Luyện độc lập bán cầu não", "en": "Building Left-Hand Fluency" },
+          "heading": { "vi": "Đọc Khóa Fa & kiểm soát ngón 4–5", "en": "Bass Clef Fluency & Finger 4–5 Control" },
           "body": {
-            "vi": "Khi tay trái có thể tự tin chơi một giai điệu hoàn chỉnh, việc ghép 2 tay ở Giai đoạn 5 sẽ trở nên nhẹ nhàng hơn rất nhiều.",
-            "en": "Once your left hand can carry a full melody on its own, combining both hands in Stage 5 becomes much easier."
+            "vi": "Luyện đọc trực tiếp nốt trên Khóa Fa và giữ lực bấm đồng đều giữa ngón 4 (D3), ngón 5 (C3) với các ngón còn lại để chuẩn bị ghép 2 tay ở Giai đoạn 5.",
+            "en": "Practice direct Bass Clef reading and balance touch across weaker fingers 4 (D3) and 5 (C3) to prepare for two-hand coordination in Stage 5."
           }
         }
       ],
@@ -269,6 +269,36 @@
       "practiceGoal": {
         "vi": "Hoàn thành Giai đoạn 5 với Happy Birthday 2 tay đạt 3 sao.",
         "en": "Complete Stage 5 with a 3-star performance of Two-Hand Happy Birthday."
+      }
+    },
+    "stage6_m12_rhythm_prep": {
+      "badge": { "vi": "GIAI ĐOẠN 6 • KHỞI ĐỘNG TIẾT TẤU", "en": "STAGE 6 • RHYTHM PREP" },
+      "title": { "vi": "Làm quen Móc đơn (0.5) & Chấm dôi (1.5) — 1 Tay", "en": "Intro to Eighth & Dotted Notes (1 Hand)" },
+      "overview": {
+        "vi": "Trước khi chơi Joy to the World và Für Elise 2 tay, hãy làm quen cách đếm nửa phách '1-và-2-và' (móc đơn 0.5 phách) và tiết tấu dài–ngắn (nốt đen chấm dôi 1.5 + móc đơn 0.5) ngay trên thế 5 ngón C4–G4 quen thuộc!",
+        "en": "Before tackling Joy to the World and Für Elise, practice counting half-beats ('1-and-2-and') and dotted-quarter long–short rhythms (1.5 + 0.5) in comfortable 5-finger C4–G4 position!"
+      },
+      "concepts": [
+        {
+          "heading": { "vi": "Đếm nửa phách: 1 - và - 2 - và", "en": "Subdividing Beats: 1-and-2-and" },
+          "body": {
+            "vi": "Hai nốt móc đơn (0.5 + 0.5) ghép lại vừa tròn 1 phách. Nốt đen chấm dôi (1.5 phách) kéo dài qua 1 phách rưỡi rồi nối ngay sang 1 nốt móc đơn (0.5) rất rộn ràng.",
+            "en": "Two eighth notes (0.5 + 0.5) equal one beat. A dotted quarter (1.5 beats) holds across one-and-a-half beats into a crisp 0.5-beat pickup."
+          }
+        }
+      ],
+      "fingerTips": [
+        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Ngón 1", "en": "C4 — Finger 1" } },
+        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Ngón 3", "en": "E4 — Finger 3" } },
+        { "midi": 67, "finger": 5, "tip": { "vi": "G4 — Ngón 5", "en": "G4 — Finger 5" } }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm thành tiếng '1-và-2-và-3-và-4-và' ở tốc độ 76 BPM trước khi tăng tốc.",
+        "en": "Count '1-and-2-and-3-and-4-and' aloud at 76 BPM for rock-solid subdivision."
+      },
+      "practiceGoal": {
+        "vi": "Nắm vững tiết tấu móc đơn và chấm dôi 1 tay trước khi bước vào Chặng 12.",
+        "en": "Master one-hand eighth and dotted-quarter rhythms before Milestone 12 songs."
       }
     },
     "stage6_m12_drill": {

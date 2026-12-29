@@ -28,6 +28,7 @@
       },
       {
         "beat": 12.0,
+        "prepareBeat": 10.0,
         "hand": "RIGHT",
         "anchorMidi": 60,
         "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
@@ -36,11 +37,12 @@
       },
       {
         "beat": 16.0,
+        "prepareBeat": 14.0,
         "hand": "RIGHT",
         "anchorMidi": 62,
         "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 67, "5": 69 },
         "shiftBadge": "↗ Lên D4–A4",
-        "instruction": "Dịch nhẹ bàn tay lên thế D4–A4: ngón 4 đặt trên G4, đi xuống 4–3–2–1 về D4"
+        "instruction": "Chuẩn bị dịch nhẹ bàn tay lên thế D4–A4: ngón 4 đặt trên G4, đi xuống 4–3–2–1 về D4"
       }
     ],
     "day5_song": [
@@ -49,10 +51,11 @@
         "hand": "RIGHT",
         "anchorMidi": 60,
         "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
-        "instruction": "Bắt đầu tại thế tay C4–G4: ngón 1 ở C4"
+        "instruction": "Bắt đầu tại thế tay C4–G4: ngón 1 ở C4 (lấy đà 1 phách)"
       },
       {
-        "beat": 16.0,
+        "beat": 13.0,
+        "prepareBeat": 11.0,
         "hand": "RIGHT",
         "anchorMidi": 62,
         "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 69, "5": 72 },
@@ -60,12 +63,31 @@
         "instruction": "Nhấc và dịch bàn tay phải lên cao (không căng giữ C4): ngón út (5) chạm Đô Cao C5"
       },
       {
-        "beat": 22.0,
+        "beat": 19.0,
+        "prepareBeat": 17.0,
         "hand": "RIGHT",
         "anchorMidi": 62,
         "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 67, "5": 69 },
         "shiftBadge": "↙ Về D4–A4",
         "instruction": "Thu bàn tay về thế D4–A4: ngón 5 chạm A4, ngón 4 chạm G4, ngón 3 kết trên F4"
+      }
+    ],
+    "stage4_m8_drill": [
+      {
+        "beat": 0.0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": { "5": 48, "4": 50, "3": 52, "2": 53, "1": 55 },
+        "instruction": "Thế tay trái C3–G3 (ngược tay phải): ngón út (5) bên trái ở C3, ngón cái (1) bên phải ở G3"
+      }
+    ],
+    "stage4_m9_drill": [
+      {
+        "beat": 0.0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": { "5": 48, "4": 50, "3": 52, "2": 53, "1": 55 },
+        "instruction": "Đặt 5 ngón tay trái lên C3–G3 (5:C3, 4:D3, 3:E3, 2:F3, 1:G3), giữ cổ tay phẳng đều"
       }
     ],
     "stage6_m12_drill": [
@@ -78,6 +100,7 @@
       },
       {
         "beat": 3.0,
+        "prepareBeat": 2.0,
         "hand": "RIGHT",
         "anchorMidi": 65,
         "fingerMap": { "1": 65, "2": 67, "3": 69, "4": 71, "5": 72 },
@@ -86,6 +109,7 @@
       },
       {
         "beat": 12.0,
+        "prepareBeat": 11.0,
         "hand": "RIGHT",
         "anchorMidi": 60,
         "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
@@ -103,6 +127,7 @@
       },
       {
         "beat": 6.0,
+        "prepareBeat": 5.0,
         "hand": "RIGHT",
         "anchorMidi": 69,
         "fingerMap": { "1": 69, "2": 71, "3": 72, "4": 74, "5": 76 },
@@ -111,6 +136,7 @@
       },
       {
         "beat": 10.0,
+        "prepareBeat": 8.5,
         "hand": "RIGHT",
         "anchorMidi": 60,
         "fingerMap": { "1": 60, "2": 64, "3": 67, "4": 69, "5": 71 },
@@ -119,6 +145,7 @@
       },
       {
         "beat": 15.0,
+        "prepareBeat": 13.5,
         "hand": "RIGHT",
         "anchorMidi": 64,
         "fingerMap": { "1": 64, "2": 68, "3": 69, "4": 71, "5": 72 },
