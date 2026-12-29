@@ -94,12 +94,65 @@ for (const item of allItems) {
         if ((c.hand || 'RIGHT') === hand && Number(c.beat) <= nb + 1e-6) active = c;
       }
       if (active) {
-        const mapped = active.fingerMap[String(n.finger)];
+        const mapped = active.fingerMap?.[String(n.finger)];
         if (mapped !== Number(n.midi)) {
           errors.push(`${id}: hand guide mismatch at beat ${nb} (${hand} f${n.finger}: guide=${mapped}, note=${n.midi})`);
         }
       }
     }
+  }
+}
+
+// The public v4 pack provides a per-hand map even for fixed positions.
+for (const key of Object.keys({...guides, ...allTheories})) {
+  if (!ids.has(key)) errors.push('Orphan guide or theory: ' + key);
+}
+for (const item of allItems) {
+  const {id, notes = [], pickupBeats = 0} = item;
+  const fail = message => errors.push(id + ': ' + message);
+  if (!notes.length || !(item.bpm > 0)) fail('empty notes or missing tempo');
+  const bar = 4 * item.timeSignatureTop / item.timeSignatureBottom;
+  if (!(bar > 0 && Number.isFinite(bar) && pickupBeats >= 0 && pickupBeats < bar)) fail('invalid meter or pickup');
+  const end = Math.max(...notes.map(n => n.beat + n.dur));
+  if ((pickupBeats || id.startsWith('lib_easy_')) && Math.abs((end - pickupBeats) / bar - Math.round((end - pickupBeats) / bar)) > 1e-6)
+    fail('unexpected bar length after pickup');
+  const handOf = n => n.hand || 'RIGHT';
+  const cues = guides[id] || [];
+  const hands = new Set(notes.map(handOf));
+  for (const h of hands) {
+    const track = cues.filter(c => handOf(c) === h);
+    if (!track.length || track[0].beat !== 0) fail(h + ' missing initial guide');
+    track.forEach((c,i) => {
+      const values = [1,2,3,4,5].map(f => c.fingerMap?.[f]);
+      if (values.some((v,j) => !Number.isInteger(v) || v < 21 || v > 108 ||
+          (j > 0 && (v-values[j-1]) * (h === 'LEFT' ? -1 : 1) <= 0)))
+        fail('invalid finger order at ' + c.beat);
+      if (Math.min(...values) !== c.anchorMidi) fail('anchor mismatch at ' + c.beat);
+      if (i > 0 && !(c.prepareBeat >= track[i-1].beat && c.prepareBeat < c.beat &&
+          notes.some(n => handOf(n) === h && n.beat === c.beat))) fail('invalid transition at ' + c.beat);
+    });
+  }
+  if (cues.some(c => !hands.has(handOf(c)))) fail('guide for inactive hand');
+  const active = [];
+  for (const n of notes) {
+    if (!Number.isInteger(n.midi) || !Number.isInteger(n.finger) ||
+        !Number.isFinite(n.beat) || n.beat < 0 || !Number.isFinite(n.dur) ||
+        !['LEFT','RIGHT'].includes(handOf(n))) fail('invalid note fields');
+    for (let i=active.length-1; i>=0; i--) {
+      const p = active[i];
+      if (p.beat+p.dur <= n.beat+1e-6) active.splice(i,1);
+      else if (p.midi === n.midi || (handOf(p) === handOf(n) && p.finger === n.finger))
+        fail('overlapping pitch or finger at ' + n.beat);
+    }
+    active.push(n);
+  }
+  const theory = allTheories[id];
+  if (!theory) continue;
+  const fields = [theory.badge, theory.title, theory.overview, theory.rhythmTip, theory.practiceGoal,
+    ...theory.concepts.flatMap(c => [c.heading,c.body]), ...theory.fingerTips.map(t => t.tip)];
+  for (const field of fields) {
+    if (!field?.vi?.trim() || !field?.en?.trim()) fail('missing translation');
+    if (/[ạ-ỹĐđơưƠƯ]/u.test(field?.en || '')) fail('check Vietnamese in English text: ' + field.en.slice(0,45));
   }
 }
 

@@ -55,9 +55,9 @@ Bạn có 2 lựa chọn URL (trỏ thẳng vào thư mục `v1` chứa `manifes
 | `manifest.json` | File điều phối trung tâm: khai báo phiên bản của từng file và danh sách bài hát mới (`extraSongFiles`). |
 | `lessons_stage1.json` | Lộ trình Giai đoạn 1 & 2 (Chặng 1–5, tay phải cơ bản). |
 | `lessons_stages_4_to_7.json` | Lộ trình Giai đoạn 4 → 7 (Chặng 8–16: Khóa Fa, 2 tay Grand Staff, hợp âm, móc đơn, Pedal). |
-| `songs_library.json` | 10 bài hát đầu trong Thư viện Tự do. |
+| `songs_library.json` | 20 bài tập tay phải, bao gồm 10 bản tập dễ bổ sung trong v4. |
 | `songs_library_extended.json` | 27 bài hát mở rộng (2 tay Grand Staff) trong Thư viện Tự do. |
-| `lesson_theory.json` | Lý thuyết song ngữ Việt – Anh cho Giai đoạn 1–3 & 10 bài thư viện đầu. |
+| `lesson_theory.json` | Lý thuyết Việt–Anh cho ngày 1–5 và cả 47 bài tự chọn. |
 | `lesson_theory_stages_4_to_7.json` | Lý thuyết song ngữ Việt – Anh cho Giai đoạn 4–7. |
 | `hand_guides.json` | Hướng dẫn đặt 5 ngón tay & cảnh báo dịch chuyển thế tay tùy chỉnh theo `lessonId`. |
 

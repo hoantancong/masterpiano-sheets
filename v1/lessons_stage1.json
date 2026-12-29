@@ -1091,13 +1091,13 @@
             "midi": 65,
             "beat": 9,
             "dur": 1,
-            "finger": 3
+            "finger": 4
           },
           {
             "midi": 64,
             "beat": 10,
             "dur": 1,
-            "finger": 2,
+            "finger": 3,
             "chord": [
               48,
               52
@@ -1107,7 +1107,7 @@
             "midi": 64,
             "beat": 11,
             "dur": 1,
-            "finger": 2
+            "finger": 3
           },
           {
             "midi": 62,
@@ -1341,9 +1341,9 @@
       },
       "song": {
         "id": "day5_song",
-        "title": "Happy Birthday (Giai điệu chính)",
-        "subtitle": "Bài tốt nghiệp Chặng 1 • Nhịp 3/4 (lấy đà 1 phách, dịch tay lên C5)",
-        "bpm": 100,
+        "title": "Happy Birthday (Bản tập rút gọn)",
+        "subtitle": "Bài tốt nghiệp Chặng 5 • Lấy đà 1 phách và chuyển tay lên C5",
+        "bpm": 84,
         "timeSignatureTop": 3,
         "timeSignatureBottom": 4,
         "focusNotes": [
@@ -1556,7 +1556,8 @@
               60
             ]
           }
-        ]
+        ],
+        "pickupBeats": 1
       }
     }
   ]

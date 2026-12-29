@@ -78,12 +78,12 @@
         "en": "SONG • MILESTONE 1"
       },
       "title": {
-        "vi": "Jingle Bells (Mở đầu C4–D4)",
-        "en": "Jingle Bells (C4–D4 Opening)"
+        "vi": "Jingle Bells (Luyện tiết tấu C4–D4)",
+        "en": "Jingle Bells (C4–D4 rhythm study)"
       },
       "overview": {
-        "vi": "Áp dụng ngay 2 nốt C4 và D4 vừa học vào giai điệu Giáng sinh quen thuộc! Bạn sẽ làm quen với việc kết hợp nốt Đen (1 phách), nốt Trắng (2 phách) và nốt Tròn (4 phách) kết thúc bản nhạc.",
-        "en": "Put C4 and D4 straight into action with a cheerful holiday melody! You will combine quarter notes (1 beat), half notes (2 beats), and a whole note (4 beats) at the ending."
+        "vi": "Bài tập tiết tấu phỏng theo Jingle Bells chỉ dùng hai phím C4 và D4. Đếm đều theo nốt đen, nốt trắng và nốt tròn.",
+        "en": "A two-key rhythm study inspired by Jingle Bells. Count quarter, half and whole notes on C4 and D4."
       },
       "concepts": [
         {
@@ -92,8 +92,8 @@
             "en": "Three Fundamental Note Values"
           },
           "body": {
-            "vi": "Nốt Đen (1 phách) có thân đen + đuôi; Nốt Trắng (2 phách) có thân rỗng + đuôi; Nốt Tròn (4 phách) chỉ có hình bầu dục rỗng không có đuôi, ngân suốt cả ô nhịp 4/4.",
-            "en": "Quarter note (1 beat) has a filled head + stem; Half note (2 beats) has a hollow head + stem; Whole note (4 beats) is a hollow oval with no stem, ringing for a full 4/4 measure."
+            "vi": "Trong nhịp 4/4, nốt đen có đầu đặc và thân, giữ 1 phách. Nốt trắng có đầu rỗng và thân, giữ 2 phách. Nốt tròn có đầu rỗng, không có thân, giữ 4 phách.",
+            "en": "In 4/4, a filled notehead and stem lasts one beat. An open notehead with a stem lasts two beats. A whole note has no stem and lasts four beats."
           }
         },
         {
@@ -542,8 +542,8 @@
         "en": "Twinkle, Twinkle, Little Star"
       },
       "overview": {
-        "vi": "Bài hát mở rộng lên nốt mới: La (A4 — khe thứ 2 trên khuông nhạc)! Bạn sẽ học cách vươn nhẹ ngón út sang A4 khi nhảy quãng 5 từ C4 lên G4.",
-        "en": "This beloved melody introduces a new note: A4 (Space 2 on the staff)! You will practice stretching smoothly up to A4 after the opening 5th leap from C4 to G4."
+        "vi": "Dùng ngón 4 cho G4 để dành ngón 5 cho A4. Hai lần bấm F4 dùng ngón 3 rồi ngón 4 để thu tay về C4–G4. Câu cuối chuyển sang D4–A4.",
+        "en": "Use 4 on G4 to leave 5 free for A4. Play F4 with 3 and repeat with 4 to return to C4–G4. Move to D4–A4 for the last phrase."
       },
       "concepts": [
         {
@@ -572,40 +572,40 @@
           "midi": 60,
           "finger": 1,
           "tip": {
-            "vi": "C4 — Ngón 1",
-            "en": "C4 — Finger 1"
-          }
-        },
-        {
-          "midi": 64,
-          "finger": 2,
-          "tip": {
-            "vi": "E4 — Ngón 2 (khi dịch tay nhẹ)",
-            "en": "E4 — Finger 2 (slight shift)"
-          }
-        },
-        {
-          "midi": 65,
-          "finger": 3,
-          "tip": {
-            "vi": "F4 — Ngón 3",
-            "en": "F4 — Finger 3"
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
           }
         },
         {
           "midi": 67,
           "finger": 4,
           "tip": {
-            "vi": "G4 — Ngón 4 (nhường ngón 5 cho A4)",
-            "en": "G4 — Finger 4 (frees finger 5 for A4)"
+            "vi": "G4 — Tay phải, ngón 4",
+            "en": "G4 — Right hand, finger 4"
           }
         },
         {
           "midi": 69,
           "finger": 5,
           "tip": {
-            "vi": "A4 — Ngón út (5), nằm ở khe 2",
-            "en": "A4 — Pinky (5), sits in Space 2"
+            "vi": "A4 — Tay phải, ngón 5",
+            "en": "A4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 4,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 4",
+            "en": "F4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 3",
+            "en": "E4 — Right hand, finger 3"
           }
         }
       ],
@@ -710,14 +710,24 @@
         "en": "GRADUATION SONG • MILESTONE 5"
       },
       "title": {
-        "vi": "Happy Birthday (Giai điệu chính)",
-        "en": "Happy Birthday (Main Melody)"
+        "vi": "Happy Birthday (Bản tập rút gọn)",
+        "en": "Happy Birthday (short study)"
       },
       "overview": {
-        "vi": "Bài tốt nghiệp Giai đoạn Cơ bản! Bạn sẽ chơi giai điệu quen thuộc nhất thế giới ở nhịp 3/4 và thực hiện bước nhảy quãng 8 (Octave) ấn tượng từ Đô Trung (C4) lên Đô Cao (C5)!",
-        "en": "Your Basics Graduation piece! You will play the world's most recognizable melody in 3/4 time, featuring an expressive octave leap from Middle C (C4) up to High C (C5)!"
+        "vi": "Tập riêng hai nốt lấy đà ở 60 BPM trước khi chơi đoạn rút gọn trong nhịp 3/4. Khi nhảy từ C4 tới C5, mắt tìm phím đích trước khi tay di chuyển.",
+        "en": "Practice the two pickup notes at 60 BPM before playing this short 3/4 study. Find C5 with your eyes before moving from C4."
       },
       "concepts": [
+        {
+          "heading": {
+            "vi": "Đếm hai móc đơn lấy đà",
+            "en": "Count two pickup eighth notes"
+          },
+          "body": {
+            "vi": "Gõ đều ba phách. Ở phách 3, chia thành hai nửa bằng nhau và nhấn C4 hai lần, đếm “ba và”. Đặt D4 đúng phách 1 tiếp theo.",
+            "en": "Tap three steady beats. Divide beat 3 into two equal parts and play C4 twice, counting “three and”. Land on D4 on beat 1."
+          }
+        },
         {
           "heading": {
             "vi": "Nhịp 3/4 (Nhịp điệu Waltz)",
@@ -734,8 +744,8 @@
             "en": "The Octave Leap: C4 to C5"
           },
           "body": {
-            "vi": "Nốt C5 nằm ở khe thứ 3 (giữa dòng 3 và dòng 4). Khi thấy bước nhảy từ C4 lên C5, mở nhẹ bàn tay để ngón cái ở C4 và ngón út (5) chạm C5.",
-            "en": "High C (C5) sits in Space 3 (between Lines 3 and 4). Open your hand gracefully from thumb (1) on C4 to pinky (5) on C5."
+            "vi": "C5 nằm ở khe thứ ba của khóa Sol. Sau lần nhấn C4 thứ hai ngay trước bước nhảy, nhả ngón cái, dịch cẳng tay sang phải và đặt ngón út lên C5. Các nốt vang lần lượt nên không cần giữ hai đầu quãng tám.",
+            "en": "C5 sits in the third treble space. After the second C4 just before the leap, release the thumb and move the forearm right to land on C5 with finger 5. The keys sound in sequence, so let go of the lower C."
           }
         }
       ],
@@ -744,8 +754,8 @@
           "midi": 60,
           "finger": 1,
           "tip": {
-            "vi": "C4 — Ngón 1 (điểm tựa)",
-            "en": "C4 — Finger 1 (anchor)"
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
           }
         },
         {
@@ -782,12 +792,12 @@
         }
       ],
       "rhythmTip": {
-        "vi": "Nhấn nhẹ câu cao trào 'Happy Birth-day dear...' khi nhảy lên nốt C5!",
-        "en": "Give a warm accent on the C5 octave leap for the celebratory climax!"
+        "vi": "Đếm “ba và, một, hai, ba”. Chỉ chuyển tay sau khi nhả C4 cuối cùng trước bước nhảy.",
+        "en": "Count “three and, one, two, three”. Move only after releasing the last C4 before the leap."
       },
       "practiceGoal": {
-        "vi": "Tự tin biểu diễn trọn vẹn Happy Birthday ở tốc độ 100% cùng nhạc đệm.",
-        "en": "Perform Happy Birthday confidently at 100% tempo with backing chords."
+        "vi": "Chơi đều đoạn tập ở 84 BPM và chạm đúng C5 không bị ngắt nhịp.",
+        "en": "Play the study at 84 BPM and land on C5 in time."
       }
     },
     "lib_fur_elise": {
@@ -964,8 +974,8 @@
         "en": "Jingle Bells (8-Bar Chorus Excerpt)"
       },
       "overview": {
-        "vi": "Phiên bản điệp khúc đầy đủ trên vị trí 5 ngón C4–G4! Bài hát giúp luyện đánh lặp nốt nhanh gọn (E–E–E, F–F–F–F) và giữ tốc độ vui tươi 104 BPM.",
-        "en": "The full festive chorus in 5-finger C4–G4 position! Great for crisp repeated notes (E–E–E, F–F–F–F) and upbeat 104 BPM energy."
+        "vi": "Trong trích đoạn 8 ô nhịp này, giữ tay phải ở C4–G4. Nhả phím sau mỗi lần bấm để các nốt lặp vang rõ.",
+        "en": "Keep the right hand over C4–G4 for this eight-bar excerpt. Release each repeated key before playing it again."
       },
       "concepts": [
         {
@@ -1432,8 +1442,8 @@
             "en": "Expanding into the Upper Octave"
           },
           "body": {
-            "vi": "Nửa sau bài hát vươn từ F4 → A4 → C5 → D5. Hãy chuyển ngón 2 về F4 để ngón 3 chạm A4 và ngón 5 vươn tới C5–D5 thật thoải mái.",
-            "en": "In the second half, place finger 2 on F4 so finger 3 reaches A4 and pinky (5) opens easily to C5 and D5."
+            "vi": "Ở lần lặp F4, chuyển từ ngón 3 sang 2. Đưa tay theo từng nốt khi đi lên A4, C5 và D5 bằng ngón 3, 4, 5.",
+            "en": "Change from 3 to 2 on the repeated F4. Let the hand travel right to A4, C5 and D5 with 3, 4 and 5."
           }
         }
       ],
@@ -1472,10 +1482,10 @@
         },
         {
           "midi": 72,
-          "finger": 5,
+          "finger": 4,
           "tip": {
-            "vi": "C5 / D5 — Ngón 5",
-            "en": "C5 / D5 — Finger 5"
+            "vi": "C5 — Tay phải, ngón 4",
+            "en": "C5 — Right hand, finger 4"
           }
         }
       ],
@@ -1498,8 +1508,8 @@
         "en": "Minuet in G (Christian Petzold, BWV Anh. 114)"
       },
       "overview": {
-        "vi": "Tác phẩm cổ điển kinh điển của Christian Petzold (từng được ghi nhận trong sổ tay Anna Magdalena Bach)! Trích đoạn đặt tay chính ở vị trí Sol (G4–D5) và vươn nhẹ ngón 5 lên E5 ở nửa sau.",
-        "en": "The beloved classical minuet by Christian Petzold (from the Notebook for Anna Magdalena Bach)! Anchored in G Position (G4–D5) with a gentle pinky reach to E5."
+        "vi": "Trích đoạn BWV Anh. 114 của Christian Petzold. Bắt đầu ở thế G4–D5, dịch lên A4–E5 rồi trở về G4.",
+        "en": "Christian Petzold, BWV Anh. 114. Start over G4–D5, move up to A4–E5 and return to G4."
       },
       "concepts": [
         {
@@ -1508,8 +1518,8 @@
             "en": "The 5-Finger G Position (G4–D5)"
           },
           "body": {
-            "vi": "Đặt ngón cái (1) lên nốt Sol (G4 - dòng 2), các ngón 2–3–4–5 lần lượt lên A4–B4–C5–D5. Khi cần chạm E5, vươn nhẹ ngón út (5) sang một phím!",
-            "en": "Place thumb (1) on G4 (Line 2) and fingers 2–5 on A4–B4–C5–D5. Reach pinky (5) one white key higher for E5!"
+            "vi": "Bắt đầu với ngón 1 ở G4. Lên E5 bằng ngón 5 sau khi dịch tay. Khi xuống, dùng ngón 1 trên C5 rồi đưa ngón 3 qua để chạm B4.",
+            "en": "Start with 1 on G4. Shift for 5 on E5. On the way down play C5 with 1 and cross 3 over to B4."
           }
         },
         {
@@ -1594,8 +1604,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Truyền thống • Bản 2 tay (tay phải thế 5 ngón C4–G4). Tốc độ đích 92 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Truyền thống • Bản 2 tay (tay phải thế 5 ngón C4–G4). Target tempo 92 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Truyền thống • Bản 2 tay (tay phải thế 5 ngón C4–G4). Bắt đầu chậm rồi tăng dần đến 92 BPM.",
+            "en": "Traditional tune for both hands. Keep the right hand in C position. Start slowly, then work up to 92 BPM."
           }
         }
       ],
@@ -1662,8 +1672,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Dân ca thiếu nhi • Nhộn nhịp vui tươi. Tốc độ đích 98 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Dân ca thiếu nhi • Nhộn nhịp vui tươi. Target tempo 98 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Dân ca thiếu nhi • Nhộn nhịp vui tươi. Bắt đầu chậm rồi tăng dần đến 98 BPM.",
+            "en": "A lively children’s folk tune with a steady bass. Start slowly, then work up to 98 BPM."
           }
         }
       ],
@@ -1730,8 +1740,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Bài tập nhảy quãng 3 & staccato nhẹ nhàng. Tốc độ đích 96 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Bài tập nhảy quãng 3 & staccato nhẹ nhàng. Target tempo 96 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Bài tập nhảy quãng 3 & staccato nhẹ nhàng. Bắt đầu chậm rồi tăng dần đến 96 BPM.",
+            "en": "Practice light, detached thirds without lifting the wrist high. Start slowly, then work up to 96 BPM."
           }
         }
       ],
@@ -1798,8 +1808,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "Giai điệu buổi sáng trong trẻo trên vị trí C–G. Tốc độ đích 88 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Giai điệu buổi sáng trong trẻo trên vị trí C–G. Target tempo 88 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Giai điệu buổi sáng trong trẻo trên vị trí C–G. Bắt đầu chậm rồi tăng dần đến 88 BPM.",
+            "en": "A gentle morning tune in C position. Start slowly, then work up to 88 BPM."
           }
         }
       ],
@@ -1866,8 +1876,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Dân ca Đức (Hänschen klein) • Luyện bước nhảy & liền bậc. Tốc độ đích 96 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Dân ca Đức (Hänschen klein) • Luyện bước nhảy & liền bậc. Target tempo 96 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Dân ca Đức (Hänschen klein) • Luyện bước nhảy & liền bậc. Bắt đầu chậm rồi tăng dần đến 96 BPM.",
+            "en": "German folk song. Alternate skips and steps. Start slowly, then work up to 96 BPM."
           }
         }
       ],
@@ -1934,8 +1944,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Sur le pont d'Avignon • Dân ca Pháp rộn ràng. Tốc độ đích 100 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Sur le pont d'Avignon • Dân ca Pháp rộn ràng. Target tempo 100 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Sur le pont d'Avignon • Dân ca Pháp rộn ràng. Bắt đầu chậm rồi tăng dần đến 100 BPM.",
+            "en": "French folk song with a lively pulse. Start slowly, then work up to 100 BPM."
           }
         }
       ],
@@ -2002,8 +2012,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Ludwig van Beethoven • Phiên bản hòa tấu 2 tay. Tốc độ đích 96 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Ludwig van Beethoven • Phiên bản hòa tấu 2 tay. Target tempo 96 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Ludwig van Beethoven • Phiên bản hòa tấu 2 tay. Bắt đầu chậm rồi tăng dần đến 96 BPM.",
+            "en": "Beethoven. Follow the melody over a sustained bass. Start slowly, then work up to 96 BPM."
           }
         }
       ],
@@ -2070,8 +2080,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "W.A. Mozart • Trích đoạn Non più andrai sôi động. Tốc độ đích 104 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "W.A. Mozart • Trích đoạn Non più andrai sôi động. Target tempo 104 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "W.A. Mozart • Trích đoạn Non più andrai sôi động. Bắt đầu chậm rồi tăng dần đến 104 BPM.",
+            "en": "Mozart. A short excerpt from Non più andrai. Start slowly, then work up to 104 BPM."
           }
         }
       ],
@@ -2128,8 +2138,8 @@
         "en": "Twinkle, Twinkle, Little Star"
       },
       "overview": {
-        "vi": "Trích đoạn 4 ô nhịp đầu bản hòa âm 2 tay của Twinkle Twinkle. Lưu ý thu nhẹ ngón 2 từ E4 về D4 ở phách 12.",
-        "en": "First 4 bars of Twinkle Twinkle in two hands. Tuck finger 2 smoothly from E4 down to D4 at beat 12."
+        "vi": "Bốn ô đầu ghép hai tay. Chơi F4 bằng ngón 3 rồi 4, sau đó tiếp tục với 3–2–1.",
+        "en": "Play the opening four bars hands together. Play F4 with 3 and repeat with 4, then descend using 3–2–1."
       },
       "concepts": [
         {
@@ -2138,8 +2148,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Truyền thống • Trích đoạn 4 ô nhịp hòa âm 2 tay. Tốc độ đích 92 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Truyền thống • Trích đoạn 4 ô nhịp hòa âm 2 tay. Target tempo 92 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Truyền thống • Trích đoạn 4 ô nhịp hòa âm 2 tay. Bắt đầu chậm rồi tăng dần đến 92 BPM.",
+            "en": "Traditional tune. Four bars for both hands. Start slowly, then work up to 92 BPM."
           }
         }
       ],
@@ -2206,8 +2216,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Dân ca Mỹ • Luyện hợp âm rải C & G vui nhộn. Tốc độ đích 100 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Dân ca Mỹ • Luyện hợp âm rải C & G vui nhộn. Target tempo 100 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Dân ca Mỹ • Luyện hợp âm rải C & G vui nhộn. Bắt đầu chậm rồi tăng dần đến 100 BPM.",
+            "en": "American folk tune. Listen for broken chords. Start slowly, then work up to 100 BPM."
           }
         }
       ],
@@ -2274,8 +2284,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Emilia • Pop Ballad quen thuộc trên vòng C–G–Am–F. Tốc độ đích 86 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Emilia • Pop Ballad quen thuộc trên vòng C–G–Am–F. Target tempo 86 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Emilia • Pop Ballad quen thuộc trên vòng C–G–Am–F. Bắt đầu chậm rồi tăng dần đến 86 BPM.",
+            "en": "Emilia. Practice slow chord changes under a short melody. Start slowly, then work up to 86 BPM."
           }
         }
       ],
@@ -2329,7 +2339,7 @@
       },
       "title": {
         "vi": "Happy Birthday to You (2 câu đầu)",
-        "en": "Happy Birthday to You (2 câu đầu)"
+        "en": "Happy Birthday to You (first two phrases)"
       },
       "overview": {
         "vi": "Trích đoạn 2 câu đầu Happy Birthday nhịp 3/4 lấy đà 1 phách (hai móc đơn C4–C4 mở đầu), tay trái đệm C–G–G–C đúng phách mạnh.",
@@ -2342,8 +2352,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "Truyền thống • Trích đoạn 2 câu đầu nhịp 3/4 (lấy đà 1 phách). Tốc độ đích 92 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Truyền thống • Trích đoạn 2 câu đầu nhịp 3/4 (lấy đà 1 phách). Target tempo 92 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Truyền thống • Trích đoạn 2 câu đầu nhịp 3/4 (lấy đà 1 phách). Bắt đầu chậm rồi tăng dần đến 92 BPM.",
+            "en": "Traditional tune. Two opening phrases in 3/4 with a one-beat pickup. Start slowly, then work up to 92 BPM."
           }
         }
       ],
@@ -2382,12 +2392,12 @@
         }
       ],
       "rhythmTip": {
-        "vi": "Đếm lấy đà “3-và | 1-2-3” để vào hợp âm C đúng phách mạnh đầu ô nhịp.",
-        "en": "Count the pickup “3-and | 1-2-3” so the left-hand C chord lands squarely on Beat 1."
+        "vi": "Đếm “ba và” cho hai nốt đầu, sau đó vào bass ở phách 1. Giữ mỗi tiếng bass đủ 3 phách.",
+        "en": "Count “three and” for the two opening notes. Enter with the bass on beat 1 and sustain each bass for three beats."
       },
       "practiceGoal": {
         "vi": "Hoàn thành mượt mà trích đoạn Happy Birthday to You (2 câu đầu) ở 92 BPM.",
-        "en": "Perform the Happy Birthday to You (2 câu đầu) excerpt cleanly at 92 BPM."
+        "en": "Play the first two phrases at 92 BPM with an even one-beat pickup."
       }
     },
     "lib_east_of_eden": {
@@ -2410,8 +2420,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "Leonard Rosenman • Nhạc phim lãng mạn sâu lắng. Tốc độ đích 78 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Leonard Rosenman • Nhạc phim lãng mạn sâu lắng. Target tempo 78 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Leonard Rosenman • Nhạc phim lãng mạn sâu lắng. Bắt đầu chậm rồi tăng dần đến 78 BPM.",
+            "en": "Leonard Rosenman. Shape the melody over the held bass. Start slowly, then work up to 78 BPM."
           }
         }
       ],
@@ -2478,8 +2488,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Antonio Vivaldi • Chương Mùa Xuân tươi sáng. Tốc độ đích 102 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Antonio Vivaldi • Chương Mùa Xuân tươi sáng. Target tempo 102 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Antonio Vivaldi • Chương Mùa Xuân tươi sáng. Bắt đầu chậm rồi tăng dần đến 102 BPM.",
+            "en": "Vivaldi. Keep the repeated eighth notes even. Start slowly, then work up to 102 BPM."
           }
         }
       ],
@@ -2546,8 +2556,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "W.A. Mozart • Vũ điệu cung đình thanh lịch. Tốc độ đích 92 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "W.A. Mozart • Vũ điệu cung đình thanh lịch. Target tempo 92 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "W.A. Mozart • Vũ điệu cung đình thanh lịch. Bắt đầu chậm rồi tăng dần đến 92 BPM.",
+            "en": "Mozart. Feel the downbeat of each minuet bar. Start slowly, then work up to 92 BPM."
           }
         }
       ],
@@ -2604,8 +2614,8 @@
         "en": "The Sound of Silence"
       },
       "overview": {
-        "vi": "Trích đoạn 4 ô nhịp chuyển soạn giọng La thứ (Am–G–Am). Lưu ý dịch tay trái nhẹ ở phách 12.",
-        "en": "4-bar A-minor arrangement (Am–G–Am). Prepare the left-hand bass shift at beat 12."
+        "vi": "Trích đoạn 4 ô nhịp giọng La thứ. Tay trái đi qua Am, G, C rồi trở về Am. Chuẩn bị chuyển về La trầm ở beat 12.",
+        "en": "Four bars in A minor. The bass follows Am, G, C and returns to Am. Prepare the low A at beat 12."
       },
       "concepts": [
         {
@@ -2614,8 +2624,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Simon & Garfunkel • Giai điệu Acoustic trầm lắng. Tốc độ đích 86 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Simon & Garfunkel • Giai điệu Acoustic trầm lắng. Target tempo 86 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Simon & Garfunkel • Giai điệu Acoustic trầm lắng. Bắt đầu chậm rồi tăng dần đến 86 BPM.",
+            "en": "Simon & Garfunkel. Prepare the bass changes before playing both hands. Start slowly, then work up to 86 BPM."
           }
         }
       ],
@@ -2682,8 +2692,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Sholom Secunda • Dân ca giọng thứ giàu cảm xúc. Tốc độ đích 88 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Sholom Secunda • Dân ca giọng thứ giàu cảm xúc. Target tempo 88 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Sholom Secunda • Dân ca giọng thứ giàu cảm xúc. Bắt đầu chậm rồi tăng dần đến 88 BPM.",
+            "en": "Sholom Secunda. Keep the minor-key melody connected. Start slowly, then work up to 88 BPM."
           }
         }
       ],
@@ -2750,8 +2760,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Ballade Piano trữ tình • Dòng giai điệu ngân vang. Tốc độ đích 76 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Ballade Piano trữ tình • Dòng giai điệu ngân vang. Target tempo 76 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Ballade Piano trữ tình • Dòng giai điệu ngân vang. Bắt đầu chậm rồi tăng dần đến 76 BPM.",
+            "en": "Balance a singing melody against a quiet bass. Start slowly, then work up to 76 BPM."
           }
         }
       ],
@@ -2808,8 +2818,8 @@
         "en": "In the Hall of the Mountain King"
       },
       "overview": {
-        "vi": "Trích đoạn chủ đề Grieg ở tốc độ cố định 104 BPM, luyện nốt thăng/giáng thấp (B♭3, C♯4) và chuyển ngón 5 ở phách 10.",
-        "en": "Fixed-tempo (104 BPM) Grieg theme excerpt practicing lower accidentals (B♭3) and the beat-10 shift."
+        "vi": "Ở 104 BPM, tập riêng B♭3 và D♯4. Nhả ngón út rồi dịch tay sang phải trước khi dùng lại ngón út ở beat 10.",
+        "en": "At 104 BPM, isolate B♭3 and D♯4. Release the little finger and shift right before using it again at beat 10."
       },
       "concepts": [
         {
@@ -2818,8 +2828,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Edvard Grieg • Chủ đề Peer Gynt kịch tính tăng dần. Tốc độ đích 104 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Edvard Grieg • Chủ đề Peer Gynt kịch tính tăng dần. Target tempo 104 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Edvard Grieg • Luyện phím đen và đổi vị trí ở tốc độ đều. Bắt đầu chậm rồi tăng dần đến 104 BPM.",
+            "en": "Grieg. Keep the tempo steady while the melody changes register. Start slowly, then work up to 104 BPM."
           }
         }
       ],
@@ -2876,8 +2886,8 @@
         "en": "Greensleeves"
       },
       "overview": {
-        "vi": "Trích đoạn dân ca Anh nhịp 3/4 lấy đà 1 phách. Đã tối ưu ngón 4–5–4 cho cụm E5–F5–E5 (phách 4–6) để lướt mượt không bị nhảy ngón út.",
-        "en": "English folk excerpt in 3/4 with a 1-beat pickup. Uses ergonomic 4–5–4 fingering on E5–F5–E5 (beats 4–6)."
+        "vi": "Đếm một phách lấy đà. Từ A4, đi lên bằng 1–2–3–4–5 rồi về E5 bằng ngón 4. Dịch nhẹ cả tay theo hướng giai điệu.",
+        "en": "Count a one-beat pickup. From A4 ascend with fingers 1–2–3–4–5, then return to E5 with 4. Let the hand travel with the line."
       },
       "concepts": [
         {
@@ -2886,8 +2896,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "Dân ca Anh cổ điển • Nhịp 3/4 sâu lắng. Tốc độ đích 82 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Dân ca Anh cổ điển • Nhịp 3/4 sâu lắng. Target tempo 82 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Dân ca Anh cổ điển • Nhịp 3/4 sâu lắng. Bắt đầu chậm rồi tăng dần đến 82 BPM.",
+            "en": "English folk tune. Follow the pickup into the first downbeat. Start slowly, then work up to 82 BPM."
           }
         }
       ],
@@ -2896,32 +2906,48 @@
           "midi": 69,
           "finger": 1,
           "tip": {
-            "vi": "A4 — Tay phải ngón 1",
-            "en": "A4 — Right hand finger 1"
+            "vi": "A4 — Tay phải, ngón 1",
+            "en": "A4 — Right hand, finger 1"
           }
         },
         {
           "midi": 45,
           "finger": 5,
           "tip": {
-            "vi": "A2 — Tay trái ngón 5",
-            "en": "A2 — Left hand finger 5"
+            "vi": "A2 — Tay trái, ngón 5",
+            "en": "A2 — Left hand, finger 5"
           }
         },
         {
           "midi": 72,
-          "finger": 3,
+          "finger": 2,
           "tip": {
-            "vi": "C5 — Tay phải ngón 3",
-            "en": "C5 — Right hand finger 3"
+            "vi": "C5 — Tay phải, ngón 2",
+            "en": "C5 — Right hand, finger 2"
           }
         },
         {
           "midi": 74,
+          "finger": 3,
+          "tip": {
+            "vi": "D5 — Tay phải, ngón 3",
+            "en": "D5 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 76,
           "finger": 4,
           "tip": {
-            "vi": "D5 — Tay phải ngón 4",
-            "en": "D5 — Right hand finger 4"
+            "vi": "E5 — Tay phải, ngón 4",
+            "en": "E5 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 77,
+          "finger": 5,
+          "tip": {
+            "vi": "F5 — Tay phải, ngón 5",
+            "en": "F5 — Right hand, finger 5"
           }
         }
       ],
@@ -2954,8 +2980,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "Giai điệu bất hủ Jeux Interdits • Nhịp 3/4 rải mộng mơ. Tốc độ đích 80 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Giai điệu bất hủ Jeux Interdits • Nhịp 3/4 rải mộng mơ. Target tempo 80 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Giai điệu bất hủ Jeux Interdits • Nhịp 3/4 rải mộng mơ. Bắt đầu chậm rồi tăng dần đến 80 BPM.",
+            "en": "Romance de Amor. Sustain the bass while the melody moves. Start slowly, then work up to 80 BPM."
           }
         }
       ],
@@ -3022,8 +3048,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "Johann Strauss II • Điệu Waltz Viên lộng lẫy. Tốc độ đích 102 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Johann Strauss II • Điệu Waltz Viên lộng lẫy. Target tempo 102 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Johann Strauss II • Điệu Waltz Viên lộng lẫy. Bắt đầu chậm rồi tăng dần đến 102 BPM.",
+            "en": "Johann Strauss II. Feel a gentle waltz pulse. Start slowly, then work up to 102 BPM."
           }
         }
       ],
@@ -3090,8 +3116,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "Vũ điệu dân gian Ý • Tốc độ nhanh & linh hoạt. Tốc độ đích 112 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Vũ điệu dân gian Ý • Tốc độ nhanh & linh hoạt. Target tempo 112 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Vũ điệu dân gian Ý • Tốc độ nhanh & linh hoạt. Bắt đầu chậm rồi tăng dần đến 112 BPM.",
+            "en": "Quick Italian dance study. Keep the eighth notes light. Start slowly, then work up to 112 BPM."
           }
         }
       ],
@@ -3158,8 +3184,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "Frédéric Chopin • Chuyển soạn 3/4 dễ tập từ nguyên tác 12/8. Tốc độ đích 72 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Frédéric Chopin • Chuyển soạn 3/4 dễ tập từ nguyên tác 12/8. Target tempo 72 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Frédéric Chopin • Chuyển soạn 3/4 dễ tập từ nguyên tác 12/8. Bắt đầu chậm rồi tăng dần đến 72 BPM.",
+            "en": "Chopin. Simplified 3/4 setting of the original 12/8 nocturne. Start slowly, then work up to 72 BPM."
           }
         }
       ],
@@ -3168,32 +3194,32 @@
           "midi": 51,
           "finger": 5,
           "tip": {
-            "vi": "D#3 — Tay trái ngón 5",
-            "en": "D#3 — Left hand finger 5"
+            "vi": "E♭3 — Tay trái, ngón 5",
+            "en": "E♭3 — Left hand, finger 5"
           }
         },
         {
           "midi": 58,
           "finger": 1,
           "tip": {
-            "vi": "A#3 — Tay phải ngón 1",
-            "en": "A#3 — Right hand finger 1"
+            "vi": "B♭3 — Tay phải, ngón 1",
+            "en": "B♭3 — Right hand, finger 1"
           }
         },
         {
           "midi": 67,
           "finger": 4,
           "tip": {
-            "vi": "G4 — Tay phải ngón 4",
-            "en": "G4 — Right hand finger 4"
+            "vi": "G4 — Tay phải, ngón 4",
+            "en": "G4 — Right hand, finger 4"
           }
         },
         {
           "midi": 65,
           "finger": 3,
           "tip": {
-            "vi": "F4 — Tay phải ngón 3",
-            "en": "F4 — Right hand finger 3"
+            "vi": "F4 — Tay phải, ngón 3",
+            "en": "F4 — Right hand, finger 3"
           }
         }
       ],
@@ -3226,8 +3252,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Yiruma • Giai điệu Piano đương đại lãng mạn. Tốc độ đích 76 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Yiruma • Giai điệu Piano đương đại lãng mạn. Target tempo 76 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Yiruma • Giai điệu Piano đương đại lãng mạn. Bắt đầu chậm rồi tăng dần đến 76 BPM.",
+            "en": "Yiruma. Focus on balance and smooth hand shifts. Start slowly, then work up to 76 BPM."
           }
         }
       ],
@@ -3294,8 +3320,8 @@
             "en": "Structure & 3/4 Meter"
           },
           "body": {
-            "vi": "W.A. Mozart • Điệu Waltz cổ điển duyên dáng. Tốc độ đích 96 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "W.A. Mozart • Điệu Waltz cổ điển duyên dáng. Target tempo 96 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "W.A. Mozart • Điệu Waltz cổ điển duyên dáng. Bắt đầu chậm rồi tăng dần đến 96 BPM.",
+            "en": "Classical waltz excerpt. Count in groups of three. Start slowly, then work up to 96 BPM."
           }
         }
       ],
@@ -3362,8 +3388,8 @@
             "en": "Structure & 4/4 Meter"
           },
           "body": {
-            "vi": "Nino Rota • Bản tình ca điện ảnh bất hủ. Tốc độ đích 74 BPM — hãy bắt đầu ở Chế độ Chờ (Bước 1) hoặc 60% tốc độ trước khi chơi đủ tốc độ.",
-            "en": "Nino Rota • Bản tình ca điện ảnh bất hủ. Target tempo 74 BPM — start with Wait Mode or 60% Slow Tempo before full speed."
+            "vi": "Nino Rota • Bản tình ca điện ảnh bất hủ. Bắt đầu chậm rồi tăng dần đến 74 BPM.",
+            "en": "Nino Rota. Shape the line while keeping an even pulse. Start slowly, then work up to 74 BPM."
           }
         }
       ],
@@ -3408,6 +3434,1006 @@
       "practiceGoal": {
         "vi": "Hoàn thành mượt mà trích đoạn Romeo and Juliet (A Time for Us) ở 74 BPM.",
         "en": "Perform the Romeo and Juliet (A Time for Us) excerpt cleanly at 74 BPM."
+      }
+    },
+    "lib_easy_jack_jill": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Jack and Jill",
+        "en": "Jack and Jill"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 43). Mỗi nốt trên màn hình có số ngón riêng. Chỉ dùng E4, F4 và G4. Giữ nguyên thế C4–G4.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 43. Use just E4, F4 and G4 within C position."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Ba phím liền kề",
+            "en": "Three adjacent keys"
+          },
+          "body": {
+            "vi": "Đặt ngón 3 lên E4. Đếm “một, hai” khi giữ nốt dài và bấm nốt ngắn ở phách ba.",
+            "en": "Start with finger 3 on E4. Count one and two on the longer note, then play the short note on beat three."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 3",
+            "en": "E4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 4,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 4",
+            "en": "F4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 5,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 5",
+            "en": "G4 — Right hand, finger 5"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 3 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 3. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 66 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 66 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_three_blind_mice": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Three Blind Mice",
+        "en": "Three Blind Mice"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 15). Mỗi nốt trên màn hình có số ngón riêng. Ghép câu đầu với câu kết. Chú ý các phím thấp dần trong nhóm ba nốt.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 15. Join the opening and closing phrases. Follow the three descending steps."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Đi xuống từng bậc",
+            "en": "Descending steps"
+          },
+          "body": {
+            "vi": "Đặt ngón 3 lên E4. Đếm trọn ba phách trước khi đổi ngón ở hai ô đầu.",
+            "en": "Start with finger 3 on E4. Count all three beats before moving on in the first two bars."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 3",
+            "en": "E4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 2,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 2",
+            "en": "D4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 5,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 5",
+            "en": "G4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 4,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 4",
+            "en": "F4 — Right hand, finger 4"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 3 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 3. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 72 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 72 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_girls_boys": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Girls and Boys Come Out to Play",
+        "en": "Girls and Boys Come Out to Play"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 41). Mỗi nốt trên màn hình có số ngón riêng. Giữ thế năm ngón C4–G4 trong cả đoạn. Nghe sự khác nhau giữa đi liền bậc và bỏ qua một phím trắng.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 41. Stay in C position. Listen for steps and skips."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Nhảy quãng ba",
+            "en": "Skipping a third"
+          },
+          "body": {
+            "vi": "Đặt ngón 5 lên G4. Để ngón 4 thả lỏng khi đi từ G4 đến E4. Thử lại với F4 đến D4.",
+            "en": "Start with finger 5 on G4. Keep finger 4 relaxed on the skip from G4 to E4. Try the same motion from F4 to D4."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 67,
+          "finger": 5,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 5",
+            "en": "G4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 3",
+            "en": "E4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 4,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 4",
+            "en": "F4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 2,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 2",
+            "en": "D4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 3 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 3. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 68 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 68 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_pat_a_cake": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Pat-a-Cake",
+        "en": "Pat-a-Cake"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 21). Mỗi nốt trên màn hình có số ngón riêng. Hai mẫu rải có cùng cách đánh. Mẫu thứ hai bắt đầu thấp hơn một phím trắng.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 21. Use the same fingers for both broken chords. The second starts one white key lower."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Hợp âm rải và dịch tay",
+            "en": "Broken chords and a shift"
+          },
+          "body": {
+            "vi": "Đặt ngón 1 lên C4. Chơi lần lượt 1–3–5. Khi F4 còn ngân, nhìn trước B3 để chuyển tay.",
+            "en": "Start with finger 1 on C4. Play 1–3–5 in sequence. While F4 rings, look ahead to B3."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 3",
+            "en": "E4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 5,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 5",
+            "en": "G4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 4,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 4",
+            "en": "F4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 59,
+          "finger": 1,
+          "tip": {
+            "vi": "B3 — Tay phải, ngón 1",
+            "en": "B3 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 3,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 3",
+            "en": "D4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 5,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 5",
+            "en": "F4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 4,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 4",
+            "en": "E4 — Right hand, finger 4"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 3 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 3. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 72 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 72 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_ding_dong": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Ding Dong Bell",
+        "en": "Ding Dong Bell"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 13). Mỗi nốt trên màn hình có số ngón riêng. Luân phiên hai vị trí có ngón cái ở G3 và B3.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 13. Alternate between thumb positions on G3 and B3."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Đổi thế sau nốt dài",
+            "en": "Shifts after long notes"
+          },
+          "body": {
+            "vi": "Đặt ngón 3 lên C4. Tìm phím đích trong lúc đếm bốn phách. Chỉ nhả nốt dài khi đủ trường độ.",
+            "en": "Start with finger 3 on C4. Find the next key as you count four beats. Keep the long note sounding until the count is complete."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 60,
+          "finger": 3,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 3",
+            "en": "C4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 55,
+          "finger": 1,
+          "tip": {
+            "vi": "G3 — Tay phải, ngón 1",
+            "en": "G3 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 4,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 4",
+            "en": "E4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 5,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 5",
+            "en": "F4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 3,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 3",
+            "en": "D4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 2,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 2",
+            "en": "C4 — Right hand, finger 2"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 4 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 4. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 76 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 76 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_baa_baa": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Baa, Baa, Black Sheep",
+        "en": "Baa, Baa, Black Sheep"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 29). Mỗi nốt trên màn hình có số ngón riêng. Theo phiên bản Moffat, câu đầu đi lên C5 rồi trở về C4.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 29. In this Moffat version the opening climbs to C5 before returning to C4."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Đổi thế giữa câu",
+            "en": "Moving between positions"
+          },
+          "body": {
+            "vi": "Đặt ngón 1 lên C4. Chơi G4 bằng ngón 5 rồi lặp lại bằng ngón 2 để còn ngón 3, 4, 5 đi lên. Về lại C4–G4 sau nốt dài.",
+            "en": "Start with finger 1 on C4. Play G4 with 5, then repeat it with 2 to leave 3, 4 and 5 free to climb. Return to C position after the long note."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 5,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 5",
+            "en": "G4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 2,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 2",
+            "en": "G4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 69,
+          "finger": 3,
+          "tip": {
+            "vi": "A4 — Tay phải, ngón 3",
+            "en": "A4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 71,
+          "finger": 4,
+          "tip": {
+            "vi": "B4 — Tay phải, ngón 4",
+            "en": "B4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 72,
+          "finger": 5,
+          "tip": {
+            "vi": "C5 — Tay phải, ngón 5",
+            "en": "C5 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 4,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 4",
+            "en": "F4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 3",
+            "en": "E4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 2,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 2",
+            "en": "D4 — Right hand, finger 2"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 4 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 4. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 68 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 68 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_polly": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Polly Put the Kettle On",
+        "en": "Polly Put the Kettle On"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 61). Mỗi nốt trên màn hình có số ngón riêng. Tập bốn ô đầu thật chậm. Sau đó ghi nhớ lần chuyển từ G3 lên G4.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 61. Play the first four bars slowly. Then learn the move from G3 to G4."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Quan sát phím trước khi nhảy",
+            "en": "Looking ahead before a leap"
+          },
+          "body": {
+            "vi": "Đặt ngón 4 lên G4. Nhìn lên G4 trong khi G3 còn ngân. Đưa tay sang phải để ngón 4 đáp xuống G4.",
+            "en": "Start with finger 4 on G4. Look at G4 while G3 rings. Move right to land on G4 with finger 4."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 67,
+          "finger": 4,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 4",
+            "en": "G4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 69,
+          "finger": 5,
+          "tip": {
+            "vi": "A4 — Tay phải, ngón 5",
+            "en": "A4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 3,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 3",
+            "en": "F4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 2,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 2",
+            "en": "E4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 2,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 2",
+            "en": "D4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 3",
+            "en": "E4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 59,
+          "finger": 3,
+          "tip": {
+            "vi": "B3 — Tay phải, ngón 3",
+            "en": "B3 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 55,
+          "finger": 1,
+          "tip": {
+            "vi": "G3 — Tay phải, ngón 1",
+            "en": "G3 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 5,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 5",
+            "en": "E4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 57,
+          "finger": 1,
+          "tip": {
+            "vi": "A3 — Tay phải, ngón 1",
+            "en": "A3 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 59,
+          "finger": 2,
+          "tip": {
+            "vi": "B3 — Tay phải, ngón 2",
+            "en": "B3 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 3,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 3",
+            "en": "C4 — Right hand, finger 3"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 4 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 4. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 66 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 66 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_yankee_doodle": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Yankee Doodle",
+        "en": "Yankee Doodle"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 45). Mỗi nốt trên màn hình có số ngón riêng. C5 mở đầu bằng ngón 3. Khi câu nhạc vươn cao hơn, C5 được chơi bằng ngón 2.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 45. Start on C5 with 3. Later play C5 with 2 as the phrase moves higher."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Hai cách đặt ngón trên C5",
+            "en": "Two fingers for C5"
+          },
+          "body": {
+            "vi": "Đặt ngón 3 lên C5. Tập riêng điểm vào ô thứ năm. Dịch tay sang phải để ngón 2 đến C5.",
+            "en": "Start with finger 3 on C5. Practice the start of bar five alone. Move right to land finger 2 on C5."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 72,
+          "finger": 3,
+          "tip": {
+            "vi": "C5 — Tay phải, ngón 3",
+            "en": "C5 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 74,
+          "finger": 4,
+          "tip": {
+            "vi": "D5 — Tay phải, ngón 4",
+            "en": "D5 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 76,
+          "finger": 5,
+          "tip": {
+            "vi": "E5 — Tay phải, ngón 5",
+            "en": "E5 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 71,
+          "finger": 2,
+          "tip": {
+            "vi": "B4 — Tay phải, ngón 2",
+            "en": "B4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 1,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 1",
+            "en": "G4 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 72,
+          "finger": 2,
+          "tip": {
+            "vi": "C5 — Tay phải, ngón 2",
+            "en": "C5 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 74,
+          "finger": 3,
+          "tip": {
+            "vi": "D5 — Tay phải, ngón 3",
+            "en": "D5 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 76,
+          "finger": 4,
+          "tip": {
+            "vi": "E5 — Tay phải, ngón 4",
+            "en": "E5 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 77,
+          "finger": 5,
+          "tip": {
+            "vi": "F5 — Tay phải, ngón 5",
+            "en": "F5 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 71,
+          "finger": 1,
+          "tip": {
+            "vi": "B4 — Tay phải, ngón 1",
+            "en": "B4 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 3,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 3",
+            "en": "G4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 2,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 2",
+            "en": "F4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 1,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 1",
+            "en": "E4 — Right hand, finger 1"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 4 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 4. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 72 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 72 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_lavenders_blue": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Lavender’s Blue",
+        "en": "Lavender’s Blue"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1912, tr. 49). Mỗi nốt trên màn hình có số ngón riêng. Bài tập nhịp ba có cả nốt đen và móc đơn. Bắt đầu ở chế độ chờ để tìm đúng phím.",
+        "en": "Right-hand study from Alfred Moffat’s 1912 collection, p. 49. This triple-meter study mixes quarter and eighth notes. Find the keys in wait mode first."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Chia đôi phách",
+            "en": "Dividing the beat"
+          },
+          "body": {
+            "vi": "Đặt ngón 1 lên C4. Ở ô thứ hai, đếm “một, hai và, ba và”. Giữ phách đều khi ngón đi xuống.",
+            "en": "Start with finger 1 on C4. In bar two, count “one, two and, three and”. Keep the beat even on the way down."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 5,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 5",
+            "en": "G4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 4,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 4",
+            "en": "F4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 3",
+            "en": "E4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 2,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 2",
+            "en": "D4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 69,
+          "finger": 5,
+          "tip": {
+            "vi": "A4 — Tay phải, ngón 5",
+            "en": "A4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 3,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 3",
+            "en": "D4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 2,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 2",
+            "en": "C4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 59,
+          "finger": 1,
+          "tip": {
+            "vi": "B3 — Tay phải, ngón 1",
+            "en": "B3 — Right hand, finger 1"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 3 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 3. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 60 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 60 BPM, then try again without finger numbers."
+      }
+    },
+    "lib_easy_hickory": {
+      "badge": {
+        "vi": "THƯ VIỆN • CƠ BẢN",
+        "en": "LIBRARY • BEGINNER"
+      },
+      "title": {
+        "vi": "Hickory Dickory Dock",
+        "en": "Hickory Dickory Dock"
+      },
+      "overview": {
+        "vi": "Bản tập tay phải từ tuyển tập của Alfred Moffat (1911, tr. 39). Mỗi nốt trên màn hình có số ngón riêng. Tập bốn ô một lượt, sau đó ghép thành đoạn 16 ô. Nốt cao nhất là C5.",
+        "en": "Right-hand study from Alfred Moffat’s 1911 collection, p. 39. Work in groups of four bars and join them into a 16-bar study. C5 is the highest note."
+      },
+      "concepts": [
+        {
+          "heading": {
+            "vi": "Giữ nhịp qua nhiều thế tay",
+            "en": "Steady pulse across positions"
+          },
+          "body": {
+            "vi": "Đặt ngón 1 lên E4. Để dành ngón út cho C5. Khi đi xuống, nhìn trước phím tiếp theo và đưa cẳng tay theo.",
+            "en": "Start with finger 1 on E4. Save the little finger for C5. On the descent, look ahead and let the forearm follow."
+          }
+        }
+      ],
+      "fingerTips": [
+        {
+          "midi": 64,
+          "finger": 1,
+          "tip": {
+            "vi": "E4 — Tay phải, ngón 1",
+            "en": "E4 — Right hand, finger 1"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 2,
+          "tip": {
+            "vi": "F4 — Tay phải, ngón 2",
+            "en": "F4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 3,
+          "tip": {
+            "vi": "G4 — Tay phải, ngón 3",
+            "en": "G4 — Right hand, finger 3"
+          }
+        },
+        {
+          "midi": 69,
+          "finger": 4,
+          "tip": {
+            "vi": "A4 — Tay phải, ngón 4",
+            "en": "A4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 71,
+          "finger": 5,
+          "tip": {
+            "vi": "B4 — Tay phải, ngón 5",
+            "en": "B4 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 72,
+          "finger": 5,
+          "tip": {
+            "vi": "C5 — Tay phải, ngón 5",
+            "en": "C5 — Right hand, finger 5"
+          }
+        },
+        {
+          "midi": 71,
+          "finger": 4,
+          "tip": {
+            "vi": "B4 — Tay phải, ngón 4",
+            "en": "B4 — Right hand, finger 4"
+          }
+        },
+        {
+          "midi": 62,
+          "finger": 2,
+          "tip": {
+            "vi": "D4 — Tay phải, ngón 2",
+            "en": "D4 — Right hand, finger 2"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải, ngón 1",
+            "en": "C4 — Right hand, finger 1"
+          }
+        }
+      ],
+      "rhythmTip": {
+        "vi": "Đếm từng nhóm 3 phách. Nhấn nhẹ phách đầu và giữ nốt dài đủ số phách.",
+        "en": "Count in groups of 3. Give beat one a gentle accent and hold long notes for their full value."
+      },
+      "practiceGoal": {
+        "vi": "Chơi hai lượt liên tiếp ở 72 BPM. Sau đó thử lại khi ẩn số ngón.",
+        "en": "Play twice at 72 BPM, then try again without finger numbers."
       }
     }
   }

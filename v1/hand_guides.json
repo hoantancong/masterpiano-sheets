@@ -5,7 +5,13 @@
         "beat": 0.0,
         "hand": "RIGHT",
         "anchorMidi": 60,
-        "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
         "instruction": "Đặt ngón cái (1) lên C4 và ngón trỏ (2) lên D4 — giữ nguyên vị trí C4–G4"
       }
     ],
@@ -14,35 +20,59 @@
         "beat": 0.0,
         "hand": "RIGHT",
         "anchorMidi": 60,
-        "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
         "instruction": "Thế tay chuẩn C4–G4: 1:C4, 2:D4, 3:E4, 4:F4, 5:G4 (không cần dịch tay)"
       }
     ],
     "day4_song": [
       {
-        "beat": 0.0,
+        "beat": 0,
         "hand": "RIGHT",
         "anchorMidi": 60,
-        "fingerMap": { "1": 60, "2": 64, "3": 65, "4": 67, "5": 69 },
-        "instruction": "Mở nhẹ tay phải: ngón 1 ở C4, ngón 4 đặt lên G4 và ngón 5 sẵn sàng trên A4"
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Tay phải ở vùng C4–A4. Bắt đầu với ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
       },
       {
-        "beat": 12.0,
-        "prepareBeat": 10.0,
+        "beat": 9,
         "hand": "RIGHT",
         "anchorMidi": 60,
-        "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
-        "shiftBadge": "↙ Về C4–G4",
-        "instruction": "Thu tay về thế C4–G4 để đánh D4 (ngón 2) và C4 (ngón 1)"
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Hai lần nhấn F4 dùng ngón 3 rồi 4. Thu tay về C4–G4 để chơi tiếp bằng 3–2–1.",
+        "prepareBeat": 7,
+        "shiftBadge": "P · 4→F4"
       },
       {
-        "beat": 16.0,
-        "prepareBeat": 14.0,
+        "beat": 16,
         "hand": "RIGHT",
         "anchorMidi": 62,
-        "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 67, "5": 69 },
-        "shiftBadge": "↗ Lên D4–A4",
-        "instruction": "Chuẩn bị dịch nhẹ bàn tay lên thế D4–A4: ngón 4 đặt trên G4, đi xuống 4–3–2–1 về D4"
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–A4, đặt ngón 4 trên G4.",
+        "prepareBeat": 14,
+        "shiftBadge": "P · 4→G4"
       }
     ],
     "day5_song": [
@@ -50,7 +80,13 @@
         "beat": 0.0,
         "hand": "RIGHT",
         "anchorMidi": 60,
-        "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
         "instruction": "Bắt đầu tại thế tay C4–G4: ngón 1 ở C4 (lấy đà 1 phách)"
       },
       {
@@ -58,16 +94,28 @@
         "prepareBeat": 11.0,
         "hand": "RIGHT",
         "anchorMidi": 62,
-        "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 69, "5": 72 },
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 65,
+          "4": 69,
+          "5": 72
+        },
         "shiftBadge": "↗ Lên D4–C5",
-        "instruction": "Nhấc và dịch bàn tay phải lên cao (không căng giữ C4): ngón út (5) chạm Đô Cao C5"
+        "instruction": "Nhìn trước C5. Sau hai lần bấm C4, nhả ngón cái và chuyển tay để ngón 5 đáp xuống C5."
       },
       {
         "beat": 19.0,
         "prepareBeat": 17.0,
         "hand": "RIGHT",
         "anchorMidi": 62,
-        "fingerMap": { "1": 62, "2": 64, "3": 65, "4": 67, "5": 69 },
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
         "shiftBadge": "↙ Về D4–A4",
         "instruction": "Thu bàn tay về thế D4–A4: ngón 5 chạm A4, ngón 4 chạm G4, ngón 3 kết trên F4"
       }
@@ -77,7 +125,13 @@
         "beat": 0.0,
         "hand": "LEFT",
         "anchorMidi": 48,
-        "fingerMap": { "5": 48, "4": 50, "3": 52, "2": 53, "1": 55 },
+        "fingerMap": {
+          "5": 48,
+          "4": 50,
+          "3": 52,
+          "2": 53,
+          "1": 55
+        },
         "instruction": "Thế tay trái C3–G3 (ngược tay phải): ngón út (5) bên trái ở C3, ngón cái (1) bên phải ở G3"
       }
     ],
@@ -86,7 +140,13 @@
         "beat": 0.0,
         "hand": "LEFT",
         "anchorMidi": 48,
-        "fingerMap": { "5": 48, "4": 50, "3": 52, "2": 53, "1": 55 },
+        "fingerMap": {
+          "5": 48,
+          "4": 50,
+          "3": 52,
+          "2": 53,
+          "1": 55
+        },
         "instruction": "Đặt 5 ngón tay trái lên C3–G3 (5:C3, 4:D3, 3:E3, 2:F3, 1:G3), giữ cổ tay phẳng đều"
       }
     ],
@@ -95,7 +155,13 @@
         "beat": 0.0,
         "hand": "RIGHT",
         "anchorMidi": 60,
-        "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
         "instruction": "Bắt đầu C4–D4–E4 bằng ngón 1–2–3"
       },
       {
@@ -103,7 +169,13 @@
         "prepareBeat": 2.0,
         "hand": "RIGHT",
         "anchorMidi": 65,
-        "fingerMap": { "1": 65, "2": 67, "3": 69, "4": 71, "5": 72 },
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
         "shiftBadge": "↷ Luồn 1→F4",
         "instruction": "Luồn ngón cái (1) xuống dưới ngón 3 sang phím F4, trượt tay lên F4–C5"
       },
@@ -112,7 +184,13 @@
         "prepareBeat": 11.0,
         "hand": "RIGHT",
         "anchorMidi": 60,
-        "fingerMap": { "1": 60, "2": 62, "3": 64, "4": 65, "5": 67 },
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
         "shiftBadge": "↶ Vắt 3→E4",
         "instruction": "Vắt ngón giữa (3) qua ngón cái sang E4 để về C4"
       }
@@ -122,7 +200,13 @@
         "beat": 0.0,
         "hand": "RIGHT",
         "anchorMidi": 69,
-        "fingerMap": { "1": 69, "2": 71, "3": 72, "4": 75, "5": 76 },
+        "fingerMap": {
+          "1": 69,
+          "2": 71,
+          "3": 72,
+          "4": 75,
+          "5": 76
+        },
         "instruction": "Đặt tay phải vùng cao: ngón 5 trên E5, ngón 4 trên phím đen D♯5"
       },
       {
@@ -130,7 +214,13 @@
         "prepareBeat": 5.0,
         "hand": "RIGHT",
         "anchorMidi": 69,
-        "fingerMap": { "1": 69, "2": 71, "3": 72, "4": 74, "5": 76 },
+        "fingerMap": {
+          "1": 69,
+          "2": 71,
+          "3": 72,
+          "4": 74,
+          "5": 76
+        },
         "shiftBadge": "♮ D5 phím trắng",
         "instruction": "Đưa ngón 4 về phím trắng D5, tiếp tục đi xuống C5 (ngón 3) và A4 (ngón 1)"
       },
@@ -139,7 +229,13 @@
         "prepareBeat": 8.5,
         "hand": "RIGHT",
         "anchorMidi": 60,
-        "fingerMap": { "1": 60, "2": 64, "3": 67, "4": 69, "5": 71 },
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
         "shiftBadge": "↙ Về C4–B4",
         "instruction": "Dịch bàn tay xuống quãng thấp: ngón 1 ở C4, rải lên E4 (2) – A4 (4) – B4 (5)"
       },
@@ -148,9 +244,3085 @@
         "prepareBeat": 13.5,
         "hand": "RIGHT",
         "anchorMidi": 64,
-        "fingerMap": { "1": 64, "2": 68, "3": 69, "4": 71, "5": 72 },
+        "fingerMap": {
+          "1": 64,
+          "2": 68,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
         "shiftBadge": "↗ Lên E4–C5",
         "instruction": "Chuyển ngón 1 lên E4, ngón 2 chạm phím đen G♯4, đi lên B4 (4) – C5 (5)"
+      }
+    ],
+    "stage4_m8_song": [
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "stage4_m9_song": [
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 3 trên E3."
+      }
+    ],
+    "stage5_m10_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "stage5_m10_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Tay phải ở vùng C4–A4. Bắt đầu với ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 9,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Hai lần nhấn F4 dùng ngón 3 rồi 4. Thu tay về C4–G4 để chơi tiếp bằng 3–2–1.",
+        "prepareBeat": 7,
+        "shiftBadge": "P · 4→F4"
+      }
+    ],
+    "stage5_m11_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 53,
+        "fingerMap": {
+          "1": 60,
+          "2": 59,
+          "3": 57,
+          "4": 55,
+          "5": 53
+        },
+        "instruction": "Chuyển tay trái đến vùng F3–C4, đặt ngón 5 trên F3.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→F3"
+      },
+      {
+        "beat": 8,
+        "hand": "LEFT",
+        "anchorMidi": 43,
+        "fingerMap": {
+          "1": 50,
+          "2": 48,
+          "3": 47,
+          "4": 45,
+          "5": 43
+        },
+        "instruction": "Nhả hợp âm F và đưa ngón út xuống G2. Bấm cùng lúc 5–3–1.",
+        "prepareBeat": 6,
+        "shiftBadge": "T · 5→G2"
+      },
+      {
+        "beat": 12,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 10,
+        "shiftBadge": "T · 5→A2"
+      }
+    ],
+    "stage5_m11_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "stage6_m12_rhythm_prep": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      }
+    ],
+    "stage6_m12_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Tay phải ở vùng F4–C5. Bắt đầu với ngón 5 trên C5."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 5.5,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Đưa ngón 3 qua ngón cái, chạm E4 rồi đi xuống D4 và C4.",
+        "prepareBeat": 3.5,
+        "shiftBadge": "P · 3→E4"
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng F4–C5, đặt ngón 2 trên G4.",
+        "prepareBeat": 8,
+        "shiftBadge": "P · 2→G4"
+      }
+    ],
+    "stage6_m13_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 66,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Tay phải ở vùng E4–B4. Bắt đầu với ngón 3 trên G4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 1 trên G3."
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 70,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng F4–C5, đặt ngón 1 trên F4.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 1→F4"
+      }
+    ],
+    "stage6_m13_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 69,
+        "fingerMap": {
+          "1": 69,
+          "2": 71,
+          "3": 72,
+          "4": 75,
+          "5": 76
+        },
+        "instruction": "Tay phải ở vùng A4–E5. Bắt đầu với ngón 5 trên E5."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      },
+      {
+        "beat": 3,
+        "hand": "RIGHT",
+        "anchorMidi": 69,
+        "fingerMap": {
+          "1": 69,
+          "2": 71,
+          "3": 72,
+          "4": 74,
+          "5": 76
+        },
+        "instruction": "Ngón 4 chuyển từ D♯5 sang D5.",
+        "prepareBeat": 2,
+        "shiftBadge": "P · 4→D5"
+      },
+      {
+        "beat": 6,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–B4, đặt ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 5,
+        "shiftBadge": "P · 1→C4"
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 68,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng E4–C5, đặt ngón 1 trên E4.",
+        "prepareBeat": 8,
+        "shiftBadge": "P · 1→E4"
+      }
+    ],
+    "stage6_m14_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 55,
+        "fingerMap": {
+          "1": 62,
+          "2": 60,
+          "3": 59,
+          "4": 57,
+          "5": 55
+        },
+        "instruction": "Chuyển tay trái đến vùng G3–D4, đặt ngón 5 trên G3.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→G3"
+      },
+      {
+        "beat": 8,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 6,
+        "shiftBadge": "T · 5→A2"
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–A4, đặt ngón 5 trên A4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 8,
+        "shiftBadge": "P · 5→A4"
+      },
+      {
+        "beat": 12,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 2 trên F3.",
+        "prepareBeat": 10,
+        "shiftBadge": "T · 2→F3"
+      }
+    ],
+    "stage6_m14_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Tay phải ở vùng C4–C5. Bắt đầu với ngón 2 trên E4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 4,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–C5, đặt ngón 4 trên B4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 2,
+        "shiftBadge": "P · 4→B4"
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 55,
+        "fingerMap": {
+          "1": 62,
+          "2": 60,
+          "3": 59,
+          "4": 57,
+          "5": 55
+        },
+        "instruction": "Chuyển tay trái đến vùng G3–D4, đặt ngón 5 trên G3.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→G3"
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–A4, đặt ngón 2 trên E4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 2→E4"
+      },
+      {
+        "beat": 8,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 6,
+        "shiftBadge": "T · 5→A2"
+      },
+      {
+        "beat": 12,
+        "hand": "LEFT",
+        "anchorMidi": 53,
+        "fingerMap": {
+          "1": 60,
+          "2": 59,
+          "3": 57,
+          "4": 55,
+          "5": 53
+        },
+        "instruction": "Chuyển tay trái đến vùng F3–C4, đặt ngón 5 trên F3.",
+        "prepareBeat": 10,
+        "shiftBadge": "T · 5→F3"
+      }
+    ],
+    "stage7_m15_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "stage7_m15_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 69,
+        "fingerMap": {
+          "1": 69,
+          "2": 71,
+          "3": 72,
+          "4": 74,
+          "5": 76
+        },
+        "instruction": "Tay phải ở vùng A4–E5. Bắt đầu với ngón 5 trên E5."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→A2"
+      },
+      {
+        "beat": 6,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 2 trên F3.",
+        "prepareBeat": 5,
+        "shiftBadge": "T · 2→F3"
+      }
+    ],
+    "stage7_m16_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 4,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–A4, đặt ngón 5 trên A4.",
+        "prepareBeat": 2,
+        "shiftBadge": "P · 5→A4"
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 57,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–A3, đặt ngón 5 trên C3. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→C3"
+      },
+      {
+        "beat": 8,
+        "hand": "LEFT",
+        "anchorMidi": 47,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 50,
+          "4": 48,
+          "5": 47
+        },
+        "instruction": "Chuyển tay trái đến vùng B2–G3, đặt ngón 5 trên B2.",
+        "prepareBeat": 6,
+        "shiftBadge": "T · 5→B2"
+      },
+      {
+        "beat": 12,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 1 trên C4.",
+        "prepareBeat": 10,
+        "shiftBadge": "P · 1→C4"
+      },
+      {
+        "beat": 12,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 5 trên C3.",
+        "prepareBeat": 10,
+        "shiftBadge": "T · 5→C3"
+      }
+    ],
+    "stage7_m16_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Tay phải ở vùng C4–C5. Bắt đầu với ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      },
+      {
+        "beat": 4,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–A4, đặt ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 2,
+        "shiftBadge": "P · 1→C4"
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 53,
+        "fingerMap": {
+          "1": 60,
+          "2": 59,
+          "3": 57,
+          "4": 55,
+          "5": 53
+        },
+        "instruction": "Chuyển tay trái đến vùng F3–C4, đặt ngón 5 trên F3.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→F3"
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–C5, đặt ngón 2 trên E4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 2→E4"
+      },
+      {
+        "beat": 8,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 5 trên C3.",
+        "prepareBeat": 6,
+        "shiftBadge": "T · 5→C3"
+      },
+      {
+        "beat": 12,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 10,
+        "shiftBadge": "T · 5→A2"
+      }
+    ],
+    "lib_canon_in_d": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 69,
+        "fingerMap": {
+          "1": 69,
+          "2": 71,
+          "3": 72,
+          "4": 74,
+          "5": 76
+        },
+        "instruction": "Tay phải ở vùng A4–E5. Bắt đầu với ngón 5 trên E5."
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Đưa ngón 2 qua ngón cái để chơi G4.",
+        "prepareBeat": 8,
+        "shiftBadge": "P · 2→G4"
+      },
+      {
+        "beat": 23,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Chuyển tay phải đến vùng E4–B4, đặt ngón 1 trên E4.",
+        "prepareBeat": 21,
+        "shiftBadge": "P · 1→E4"
+      }
+    ],
+    "lib_jingle_bells_full": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      }
+    ],
+    "lib_silent_night": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Tay phải ở vùng E4–B4. Bắt đầu với ngón 3 trên G4."
+      },
+      {
+        "beat": 12,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 74
+        },
+        "instruction": "Nhìn D5 khi E4 còn ngân, sau đó nhả ngón cái và đưa tay sang phải.",
+        "prepareBeat": 10,
+        "shiftBadge": "P · 5→D5"
+      }
+    ],
+    "lib_london_bridge": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Tay phải ở vùng D4–A4. Bắt đầu với ngón 4 trên G4."
+      },
+      {
+        "beat": 24,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 2 trên D4.",
+        "prepareBeat": 22,
+        "shiftBadge": "P · 2→D4"
+      }
+    ],
+    "lib_frere_jacques": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 16,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–A4, đặt ngón 4 trên G4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 14,
+        "shiftBadge": "P · 4→G4"
+      }
+    ],
+    "lib_row_boat": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 12,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Nhả G4, đưa ngón 5 lên C5 rồi rải xuống. Để tay đi theo từng nốt.",
+        "prepareBeat": 10,
+        "shiftBadge": "P · 5→C5"
+      },
+      {
+        "beat": 16,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 5 trên G4.",
+        "prepareBeat": 14,
+        "shiftBadge": "P · 5→G4"
+      }
+    ],
+    "lib_amazing_grace": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Tay phải ở vùng C4–A4. Bắt đầu với ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 2 trên D4.",
+        "prepareBeat": 8,
+        "shiftBadge": "P · 2→D4"
+      },
+      {
+        "beat": 14,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–C5, đặt ngón 2 trên E4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 12,
+        "shiftBadge": "P · 2→E4"
+      }
+    ],
+    "lib_auld_lang_syne": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Tay phải ở vùng C4–A4. Bắt đầu với ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 12,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 69,
+          "4": 72,
+          "5": 74
+        },
+        "instruction": "Chuyển tay phải đến vùng E4–D5, đặt ngón 2 trên F4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 10,
+        "shiftBadge": "P · 2→F4"
+      }
+    ],
+    "lib_minuet_in_g": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 74
+        },
+        "instruction": "Tay phải ở vùng G4–D5. Bắt đầu với ngón 5 trên D5."
+      },
+      {
+        "beat": 9,
+        "hand": "RIGHT",
+        "anchorMidi": 69,
+        "fingerMap": {
+          "1": 69,
+          "2": 71,
+          "3": 72,
+          "4": 74,
+          "5": 76
+        },
+        "instruction": "Chuyển tay phải đến vùng A4–E5, đặt ngón 5 trên E5.",
+        "prepareBeat": 7,
+        "shiftBadge": "P · 5→E5"
+      },
+      {
+        "beat": 14,
+        "hand": "RIGHT",
+        "anchorMidi": 72,
+        "fingerMap": {
+          "1": 72,
+          "2": 74,
+          "3": 76,
+          "4": 77,
+          "5": 79
+        },
+        "instruction": "Đặt ngón 1 ở C5 để ngón 3 qua B4 tiếp theo.",
+        "prepareBeat": 12,
+        "shiftBadge": "P · 1→C5"
+      },
+      {
+        "beat": 15,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 74
+        },
+        "instruction": "Vắt ngón 3 qua ngón cái đến B4. Kết bằng ngón 2 và 1.",
+        "prepareBeat": 14,
+        "shiftBadge": "P · 3→B4"
+      }
+    ],
+    "lib_mary_lamb": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_bingo": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_hopping_along": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_beautiful_morning": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_lightly_row": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 5 trên G4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_bridge_avignon": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_symphony_9": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_marriage_figaro": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng E4–C5, đặt ngón 5 trên C5.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 5→C5"
+      },
+      {
+        "beat": 14,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 1 trên C4.",
+        "prepareBeat": 12,
+        "shiftBadge": "P · 1→C4"
+      }
+    ],
+    "lib_twinkle_star": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Tay phải ở vùng C4–A4. Bắt đầu với ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 9,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Hai lần nhấn F4 dùng ngón 3 rồi 4. Thu tay về C4–G4 để chơi tiếp bằng 3–2–1.",
+        "prepareBeat": 7,
+        "shiftBadge": "P · 4→F4"
+      }
+    ],
+    "lib_ten_little_indians": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_big_big_world": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 8,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 6,
+        "shiftBadge": "T · 5→A2"
+      },
+      {
+        "beat": 12,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 2 trên F3.",
+        "prepareBeat": 10,
+        "shiftBadge": "T · 2→F3"
+      }
+    ],
+    "lib_happy_birthday": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_east_of_eden": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Tay phải ở vùng E4–C5. Bắt đầu với ngón 3 trên G4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 5,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng F4–C5, đặt ngón 4 trên B4.",
+        "prepareBeat": 3,
+        "shiftBadge": "P · 4→B4"
+      },
+      {
+        "beat": 9,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 3 trên E4.",
+        "prepareBeat": 7,
+        "shiftBadge": "P · 3→E4"
+      }
+    ],
+    "lib_vivaldi_spring": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      }
+    ],
+    "lib_don_juan": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Tay phải ở vùng D4–C5. Bắt đầu với ngón 3 trên G4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 2,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng F4–C5, đặt ngón 4 trên B4.",
+        "prepareBeat": 1,
+        "shiftBadge": "P · 4→B4"
+      },
+      {
+        "beat": 6,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 3 trên E4.",
+        "prepareBeat": 4,
+        "shiftBadge": "P · 3→E4"
+      }
+    ],
+    "lib_sound_of_silence": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Tay phải ở vùng E4–B4. Bắt đầu với ngón 1 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 1 trên G3.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 1→G3"
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 65,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–B4, đặt ngón 1 trên D4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 1→D4"
+      },
+      {
+        "beat": 12,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 10,
+        "shiftBadge": "T · 5→A2"
+      },
+      {
+        "beat": 14,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Chuyển tay phải đến vùng E4–B4, đặt ngón 1 trên E4.",
+        "prepareBeat": 12,
+        "shiftBadge": "P · 1→E4"
+      }
+    ],
+    "lib_donna_donna": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Tay phải ở vùng C4–A4. Bắt đầu với ngón 3 trên E4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      },
+      {
+        "beat": 4,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–A4, đặt ngón 3 trên F4.",
+        "prepareBeat": 2,
+        "shiftBadge": "P · 3→F4"
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 1 trên C4.",
+        "prepareBeat": 8,
+        "shiftBadge": "P · 1→C4"
+      }
+    ],
+    "lib_romantic_story": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Tay phải ở vùng E4–C5. Bắt đầu với ngón 1 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→A2"
+      },
+      {
+        "beat": 8,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 2 trên F3.",
+        "prepareBeat": 6,
+        "shiftBadge": "T · 2→F3"
+      },
+      {
+        "beat": 12,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 74
+        },
+        "instruction": "Chuyển tay phải đến vùng G4–D5, đặt ngón 5 trên D5.",
+        "prepareBeat": 10,
+        "shiftBadge": "P · 5→D5"
+      }
+    ],
+    "lib_mountain_king": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 57,
+        "fingerMap": {
+          "1": 57,
+          "2": 59,
+          "3": 60,
+          "4": 62,
+          "5": 64
+        },
+        "instruction": "Tay phải ở vùng A3–E4. Bắt đầu với ngón 1 trên A3."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      },
+      {
+        "beat": 4,
+        "hand": "RIGHT",
+        "anchorMidi": 57,
+        "fingerMap": {
+          "1": 57,
+          "2": 59,
+          "3": 60,
+          "4": 63,
+          "5": 64
+        },
+        "instruction": "Chuyển tay phải đến vùng A3–E4, đặt ngón 4 trên E♭4.",
+        "prepareBeat": 2,
+        "shiftBadge": "P · 4→E♭4"
+      },
+      {
+        "beat": 6,
+        "hand": "RIGHT",
+        "anchorMidi": 58,
+        "fingerMap": {
+          "1": 58,
+          "2": 60,
+          "3": 62,
+          "4": 63,
+          "5": 64
+        },
+        "instruction": "Chuyển tay phải đến vùng B♭3–E4, đặt ngón 3 trên D4.",
+        "prepareBeat": 5,
+        "shiftBadge": "P · 3→D4"
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–A4, đặt ngón 5 trên A4.",
+        "prepareBeat": 8,
+        "shiftBadge": "P · 5→A4"
+      }
+    ],
+    "lib_greensleeves": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 69,
+        "fingerMap": {
+          "1": 69,
+          "2": 72,
+          "3": 74,
+          "4": 76,
+          "5": 77
+        },
+        "instruction": "Tay phải ở vùng A4–F5. Bắt đầu với ngón 1 trên A4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 5 trên C3.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→C3"
+      },
+      {
+        "beat": 7,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 71,
+          "3": 74,
+          "4": 76,
+          "5": 77
+        },
+        "instruction": "Chuyển tay phải đến vùng G4–F5, đặt ngón 3 trên D5. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 5,
+        "shiftBadge": "P · 3→D5"
+      },
+      {
+        "beat": 10,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 8,
+        "shiftBadge": "T · 5→A2"
+      },
+      {
+        "beat": 11.5,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 74
+        },
+        "instruction": "Chuyển tay phải đến vùng G4–D5, đặt ngón 2 trên A4.",
+        "prepareBeat": 9.5,
+        "shiftBadge": "P · 2→A4"
+      }
+    ],
+    "lib_romance_amor": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 69,
+        "fingerMap": {
+          "1": 69,
+          "2": 71,
+          "3": 72,
+          "4": 74,
+          "5": 76
+        },
+        "instruction": "Tay phải ở vùng A4–E5. Bắt đầu với ngón 5 trên E5."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      },
+      {
+        "beat": 9,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 76
+        },
+        "instruction": "Chuyển tay phải đến vùng G4–E5, đặt ngón 2 trên A4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 7,
+        "shiftBadge": "P · 2→A4"
+      }
+    ],
+    "lib_blue_danube": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Tay phải ở vùng C4–C5. Bắt đầu với ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 4,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 76
+        },
+        "instruction": "Chuyển tay phải đến vùng G4–E5, đặt ngón 5 trên E5. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 2,
+        "shiftBadge": "P · 5→E5"
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 74
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–D5, đặt ngón 2 trên G4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 2→G4"
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 65,
+          "3": 69,
+          "4": 71,
+          "5": 74
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–D5, đặt ngón 2 trên F4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 9,
+        "shiftBadge": "P · 2→F4"
+      }
+    ],
+    "lib_tarantella": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 68,
+        "fingerMap": {
+          "1": 68,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 76
+        },
+        "instruction": "Tay phải ở vùng G♯4–E5. Bắt đầu với ngón 2 trên A4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      }
+    ],
+    "lib_nocturne_eb": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 58,
+        "fingerMap": {
+          "1": 58,
+          "2": 63,
+          "3": 65,
+          "4": 67,
+          "5": 70
+        },
+        "instruction": "Tay phải ở vùng B♭3–B♭4. Bắt đầu với ngón 1 trên B♭3. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 51,
+        "fingerMap": {
+          "1": 58,
+          "2": 56,
+          "3": 55,
+          "4": 53,
+          "5": 51
+        },
+        "instruction": "Tay trái ở vùng E♭3–B♭3. Bắt đầu với ngón 5 trên E♭3."
+      },
+      {
+        "beat": 3,
+        "hand": "LEFT",
+        "anchorMidi": 55,
+        "fingerMap": {
+          "1": 62,
+          "2": 60,
+          "3": 58,
+          "4": 56,
+          "5": 55
+        },
+        "instruction": "Chuyển tay trái đến vùng G3–D4, đặt ngón 5 trên G3.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→G3"
+      },
+      {
+        "beat": 6,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 51,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 5 trên C3.",
+        "prepareBeat": 5,
+        "shiftBadge": "T · 5→C3"
+      },
+      {
+        "beat": 7,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 68,
+          "4": 70,
+          "5": 72
+        },
+        "instruction": "Nhìn C5 trước khi nhả B♭3 rồi dịch cả tay tới C5. Không cố với hai phím cùng lúc.",
+        "prepareBeat": 5,
+        "shiftBadge": "P · 5→C5"
+      },
+      {
+        "beat": 9,
+        "hand": "LEFT",
+        "anchorMidi": 51,
+        "fingerMap": {
+          "1": 58,
+          "2": 56,
+          "3": 55,
+          "4": 53,
+          "5": 51
+        },
+        "instruction": "Chuyển tay trái đến vùng E♭3–B♭3, đặt ngón 5 trên E♭3.",
+        "prepareBeat": 8,
+        "shiftBadge": "T · 5→E♭3"
+      }
+    ],
+    "lib_kiss_the_rain": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 71,
+          "4": 72,
+          "5": 74
+        },
+        "instruction": "Tay phải ở vùng F4–D5. Bắt đầu với ngón 2 trên G4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 4,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 76
+        },
+        "instruction": "Chuyển tay phải đến vùng G4–E5, đặt ngón 2 trên A4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 2,
+        "shiftBadge": "P · 2→A4"
+      },
+      {
+        "beat": 4,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Chuyển tay trái đến vùng A2–E3, đặt ngón 5 trên A2.",
+        "prepareBeat": 2,
+        "shiftBadge": "T · 5→A2"
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 69,
+          "3": 71,
+          "4": 72,
+          "5": 74
+        },
+        "instruction": "Chuyển tay phải đến vùng G4–D5, đặt ngón 5 trên D5.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 5→D5"
+      },
+      {
+        "beat": 8,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Chuyển tay trái đến vùng C3–G3, đặt ngón 2 trên F3.",
+        "prepareBeat": 6,
+        "shiftBadge": "T · 2→F3"
+      }
+    ],
+    "lib_valse_favorite": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 48,
+        "fingerMap": {
+          "1": 55,
+          "2": 53,
+          "3": 52,
+          "4": 50,
+          "5": 48
+        },
+        "instruction": "Tay trái ở vùng C3–G3. Bắt đầu với ngón 5 trên C3."
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–C5, đặt ngón 5 trên C5. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 5→C5"
+      }
+    ],
+    "lib_romeo_juliet": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Tay phải ở vùng E4–C5. Bắt đầu với ngón 1 trên E4."
+      },
+      {
+        "beat": 0,
+        "hand": "LEFT",
+        "anchorMidi": 45,
+        "fingerMap": {
+          "1": 52,
+          "2": 50,
+          "3": 48,
+          "4": 47,
+          "5": 45
+        },
+        "instruction": "Tay trái ở vùng A2–E3. Bắt đầu với ngón 5 trên A2."
+      },
+      {
+        "beat": 6,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng F4–C5, đặt ngón 1 trên F4.",
+        "prepareBeat": 4,
+        "shiftBadge": "P · 1→F4"
+      },
+      {
+        "beat": 10,
+        "hand": "RIGHT",
+        "anchorMidi": 62,
+        "fingerMap": {
+          "1": 62,
+          "2": 64,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Chuyển tay phải đến vùng D4–B4, đặt ngón 2 trên E4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 8,
+        "shiftBadge": "P · 2→E4"
+      }
+    ],
+    "day1_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      }
+    ],
+    "day2_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      }
+    ],
+    "day2_song": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      }
+    ],
+    "day3_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      }
+    ],
+    "day4_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      }
+    ],
+    "day5_drill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      }
+    ],
+    "lib_easy_jack_jill": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      }
+    ],
+    "lib_easy_three_blind_mice": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 3 trên E4."
+      }
+    ],
+    "lib_easy_girls_boys": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 5 trên G4."
+      }
+    ],
+    "lib_easy_pat_a_cake": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 12,
+        "hand": "RIGHT",
+        "anchorMidi": 59,
+        "fingerMap": {
+          "1": 59,
+          "2": 60,
+          "3": 62,
+          "4": 64,
+          "5": 65
+        },
+        "instruction": "Chuyển tay phải đến vùng B3–F4, đặt ngón 1 trên B3.",
+        "prepareBeat": 10,
+        "shiftBadge": "P · 1→B3"
+      }
+    ],
+    "lib_easy_ding_dong": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 55,
+        "fingerMap": {
+          "1": 55,
+          "2": 57,
+          "3": 60,
+          "4": 62,
+          "5": 64
+        },
+        "instruction": "Tay phải ở vùng G3–E4. Bắt đầu với ngón 3 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 59,
+        "fingerMap": {
+          "1": 59,
+          "2": 60,
+          "3": 62,
+          "4": 64,
+          "5": 65
+        },
+        "instruction": "Chuyển tay phải đến vùng B3–F4, đặt ngón 4 trên E4.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 4→E4"
+      },
+      {
+        "beat": 16,
+        "hand": "RIGHT",
+        "anchorMidi": 55,
+        "fingerMap": {
+          "1": 55,
+          "2": 57,
+          "3": 60,
+          "4": 62,
+          "5": 64
+        },
+        "instruction": "Chuyển tay phải đến vùng G3–E4, đặt ngón 3 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 14,
+        "shiftBadge": "P · 3→C4"
+      },
+      {
+        "beat": 24,
+        "hand": "RIGHT",
+        "anchorMidi": 59,
+        "fingerMap": {
+          "1": 59,
+          "2": 60,
+          "3": 62,
+          "4": 64,
+          "5": 65
+        },
+        "instruction": "Chuyển tay phải đến vùng B3–F4, đặt ngón 4 trên E4.",
+        "prepareBeat": 22,
+        "shiftBadge": "P · 4→E4"
+      }
+    ],
+    "lib_easy_baa_baa": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 6,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng F4–C5, đặt ngón 2 trên G4.",
+        "prepareBeat": 4,
+        "shiftBadge": "P · 2→G4"
+      },
+      {
+        "beat": 16,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 4 trên F4.",
+        "prepareBeat": 14,
+        "shiftBadge": "P · 4→F4"
+      }
+    ],
+    "lib_easy_polly": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Tay phải ở vùng C4–A4. Bắt đầu với ngón 4 trên G4. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 8,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 2 trên D4.",
+        "prepareBeat": 6,
+        "shiftBadge": "P · 2→D4"
+      },
+      {
+        "beat": 12,
+        "hand": "RIGHT",
+        "anchorMidi": 55,
+        "fingerMap": {
+          "1": 55,
+          "2": 57,
+          "3": 59,
+          "4": 60,
+          "5": 62
+        },
+        "instruction": "Chuyển tay phải đến vùng G3–D4, đặt ngón 3 trên B3.",
+        "prepareBeat": 10,
+        "shiftBadge": "P · 3→B3"
+      },
+      {
+        "beat": 16,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–A4, đặt ngón 4 trên G4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 14,
+        "shiftBadge": "P · 4→G4"
+      },
+      {
+        "beat": 23,
+        "hand": "RIGHT",
+        "anchorMidi": 57,
+        "fingerMap": {
+          "1": 57,
+          "2": 59,
+          "3": 60,
+          "4": 62,
+          "5": 64
+        },
+        "instruction": "Chuyển tay phải đến vùng A3–E4, đặt ngón 5 trên E4.",
+        "prepareBeat": 21,
+        "shiftBadge": "P · 5→E4"
+      }
+    ],
+    "lib_easy_yankee_doodle": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 67,
+        "fingerMap": {
+          "1": 67,
+          "2": 71,
+          "3": 72,
+          "4": 74,
+          "5": 76
+        },
+        "instruction": "Tay phải ở vùng G4–E5. Bắt đầu với ngón 3 trên C5. Di chuyển theo từng nốt, không giữ căng cả năm ngón."
+      },
+      {
+        "beat": 16,
+        "hand": "RIGHT",
+        "anchorMidi": 71,
+        "fingerMap": {
+          "1": 71,
+          "2": 72,
+          "3": 74,
+          "4": 76,
+          "5": 77
+        },
+        "instruction": "Chuyển tay phải đến vùng B4–F5, đặt ngón 2 trên C5.",
+        "prepareBeat": 14,
+        "shiftBadge": "P · 2→C5"
+      },
+      {
+        "beat": 25,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Đưa ngón 3 qua ngón cái để chạm G4.",
+        "prepareBeat": 23,
+        "shiftBadge": "P · 3→G4"
+      }
+    ],
+    "lib_easy_lavenders_blue": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Tay phải ở vùng C4–G4. Bắt đầu với ngón 1 trên C4."
+      },
+      {
+        "beat": 6,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 64,
+          "3": 65,
+          "4": 67,
+          "5": 69
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–A4, đặt ngón 1 trên C4. Di chuyển theo từng nốt, không giữ căng cả năm ngón.",
+        "prepareBeat": 4,
+        "shiftBadge": "P · 1→C4"
+      },
+      {
+        "beat": 12,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Chuyển tay phải đến vùng C4–G4, đặt ngón 1 trên C4.",
+        "prepareBeat": 10,
+        "shiftBadge": "P · 1→C4"
+      },
+      {
+        "beat": 18,
+        "hand": "RIGHT",
+        "anchorMidi": 59,
+        "fingerMap": {
+          "1": 59,
+          "2": 60,
+          "3": 62,
+          "4": 64,
+          "5": 65
+        },
+        "instruction": "Chuyển tay phải đến vùng B3–F4, đặt ngón 3 trên D4.",
+        "prepareBeat": 16,
+        "shiftBadge": "P · 3→D4"
+      }
+    ],
+    "lib_easy_hickory": [
+      {
+        "beat": 0,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Tay phải ở vùng E4–B4. Bắt đầu với ngón 1 trên E4."
+      },
+      {
+        "beat": 24,
+        "hand": "RIGHT",
+        "anchorMidi": 65,
+        "fingerMap": {
+          "1": 65,
+          "2": 67,
+          "3": 69,
+          "4": 71,
+          "5": 72
+        },
+        "instruction": "Chuyển tay phải đến vùng F4–C5, đặt ngón 5 trên C5.",
+        "prepareBeat": 22,
+        "shiftBadge": "P · 5→C5"
+      },
+      {
+        "beat": 30,
+        "hand": "RIGHT",
+        "anchorMidi": 64,
+        "fingerMap": {
+          "1": 64,
+          "2": 65,
+          "3": 67,
+          "4": 69,
+          "5": 71
+        },
+        "instruction": "Chuyển tay phải đến vùng E4–B4, đặt ngón 2 trên F4.",
+        "prepareBeat": 28,
+        "shiftBadge": "P · 2→F4"
+      },
+      {
+        "beat": 41,
+        "hand": "RIGHT",
+        "anchorMidi": 60,
+        "fingerMap": {
+          "1": 60,
+          "2": 62,
+          "3": 64,
+          "4": 65,
+          "5": 67
+        },
+        "instruction": "Ngón 2 qua ngón cái để chạm D4 rồi về C4.",
+        "prepareBeat": 39,
+        "shiftBadge": "P · 2→D4"
       }
     ]
   }

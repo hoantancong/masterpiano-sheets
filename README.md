@@ -1,9 +1,15 @@
 # Master Piano — Cloud Sheet Music & Hand Guides (GitHub / jsDelivr / Cloudflare R2)
 
-## 1. Cấu trúc thư mục `cloud_content/v1/` (Sẵn sàng push lên GitHub hoặc upload lên Cloudflare R2)
+## Nội dung v4
+
+Có 76 bài gồm 29 bài theo lộ trình và 47 bài tự chọn. Tất cả có lý thuyết Việt–Anh và sơ đồ theo từng tay. [Xem danh sách bài mới, nguồn bản nhạc và kiểm thử](CONTENT_V4.md).
+
+Giữ nguyên đường dẫn `v1/` cho schema 1. Đọc `manifest.json` để lấy phiên bản nội dung. Dùng `node audit_content.js` từ thư mục gốc trước khi phát hành.
+
+## 1. Cấu trúc thư mục `v1/` (Sẵn sàng push lên GitHub hoặc upload lên Cloudflare R2)
 - `manifest.json` — Quản lý phiên bản (`contentVersion`, `schemaVersion`, version của từng file).
-- `lessons_stage1.json`, `lessons_stages_4_to_7.json` — Các bài học lộ trình 7 Giai đoạn.
-- `songs_library.json`, `songs_library_extended.json` — Thư viện 37 bài hát tự do.
+- `lessons_stage1.json`, `lessons_stages_4_to_7.json` — 29 bài theo lộ trình, gồm ngày 1–5 và chặng 8–16.
+- `songs_library.json`, `songs_library_extended.json` — Thư viện 47 bài tự chọn, gồm 10 bài tay phải mới.
 - `lesson_theory.json`, `lesson_theory_stages_4_to_7.json` — Lý thuyết song ngữ Việt–Anh.
 - `hand_guides.json` — Dữ liệu hướng dẫn vị trí đặt 5 ngón tay & điểm dịch chuyển bàn tay cho từng bài.
 
@@ -41,7 +47,7 @@ Ngay trong object của bất kỳ bài hát nào (hoặc bài hát mới trong 
 - `instruction`: hướng dẫn chi tiết hiện ở thanh **Vị trí đặt bàn tay** bên dưới khuông nhạc.
 
 ### Cách B — Chỉnh tập trung trong `hand_guides.json`
-Mở `cloud_content/v1/hand_guides.json`, sửa hoặc thêm key theo `lessonId` (ví dụ `"day4_song"`, `"lib_fur_elise"`), sau đó tăng `"version"` của `hand_guides.json` trong `manifest.json` lên `+1` rồi push lên GitHub / R2.
+Mở `v1/hand_guides.json`, sửa hoặc thêm key theo `lessonId` (ví dụ `"day4_song"`, `"lib_fur_elise"`), sau đó tăng `"version"` của `hand_guides.json` trong `manifest.json` lên `+1` rồi push lên GitHub / R2.
 
 ## 3. Triển khai URL vào App
 - **GitHub + jsDelivr:** `https://cdn.jsdelivr.net/gh/<user>/<repo>@main/v1`

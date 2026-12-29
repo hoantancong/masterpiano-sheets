@@ -1381,7 +1381,7 @@
           "midi": 72,
           "beat": 14,
           "dur": 2,
-          "finger": 5,
+          "finger": 4,
           "chord": [
             48,
             52,
@@ -1516,19 +1516,19 @@
           "midi": 72,
           "beat": 14,
           "dur": 1,
-          "finger": 3
+          "finger": 1
         },
         {
           "midi": 71,
           "beat": 15,
           "dur": 1,
-          "finger": 2
+          "finger": 3
         },
         {
           "midi": 69,
           "beat": 16,
           "dur": 1,
-          "finger": 1
+          "finger": 2
         },
         {
           "midi": 67,
@@ -1540,6 +1540,1454 @@
             47,
             50
           ]
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_jack_jill",
+      "title": "Jack and Jill",
+      "subtitle": "Tay phải • Ba phím liền kề • 8 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 66,
+      "timeSignatureTop": 3,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        64,
+        65,
+        67
+      ],
+      "notes": [
+        {
+          "midi": 64,
+          "beat": 0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 2.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 3.0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 5.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 6.0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 8.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 9.0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 11.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 65,
+          "beat": 12.0,
+          "dur": 2.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 14.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 15.0,
+          "dur": 2.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 17.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 67,
+          "beat": 18.0,
+          "dur": 3.0,
+          "finger": 5
+        },
+        {
+          "midi": 64,
+          "beat": 21.0,
+          "dur": 3.0,
+          "finger": 3
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_three_blind_mice",
+      "title": "Three Blind Mice",
+      "subtitle": "Tay phải • Đi xuống từng bậc • 12 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 72,
+      "timeSignatureTop": 3,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        60,
+        62,
+        64,
+        65,
+        67
+      ],
+      "notes": [
+        {
+          "midi": 64,
+          "beat": 0,
+          "dur": 3.0,
+          "finger": 3
+        },
+        {
+          "midi": 62,
+          "beat": 3.0,
+          "dur": 3.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 6.0,
+          "dur": 3.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 9.0,
+          "dur": 3.0,
+          "finger": 1
+        },
+        {
+          "midi": 67,
+          "beat": 12.0,
+          "dur": 3.0,
+          "finger": 5
+        },
+        {
+          "midi": 65,
+          "beat": 15.0,
+          "dur": 2.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 17.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 64,
+          "beat": 18.0,
+          "dur": 3.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 21.0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 67,
+          "beat": 23.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 64,
+          "beat": 24.0,
+          "dur": 3.0,
+          "finger": 3
+        },
+        {
+          "midi": 62,
+          "beat": 27.0,
+          "dur": 3.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 30.0,
+          "dur": 3.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 33.0,
+          "dur": 3.0,
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_girls_boys",
+      "title": "Girls and Boys Come Out to Play",
+      "subtitle": "Tay phải • Nhảy quãng ba • 8 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 68,
+      "timeSignatureTop": 3,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        60,
+        62,
+        64,
+        65,
+        67
+      ],
+      "notes": [
+        {
+          "midi": 67,
+          "beat": 0,
+          "dur": 2.0,
+          "finger": 5
+        },
+        {
+          "midi": 64,
+          "beat": 2.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 65,
+          "beat": 3.0,
+          "dur": 2.0,
+          "finger": 4
+        },
+        {
+          "midi": 62,
+          "beat": 5.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 67,
+          "beat": 6.0,
+          "dur": 2.0,
+          "finger": 5
+        },
+        {
+          "midi": 64,
+          "beat": 8.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 60,
+          "beat": 9.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 11.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 62,
+          "beat": 12.0,
+          "dur": 2.0,
+          "finger": 2
+        },
+        {
+          "midi": 64,
+          "beat": 14.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 65,
+          "beat": 15.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 64,
+          "beat": 16.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 62,
+          "beat": 17.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 67,
+          "beat": 18.0,
+          "dur": 2.0,
+          "finger": 5
+        },
+        {
+          "midi": 64,
+          "beat": 20.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 60,
+          "beat": 21.0,
+          "dur": 3.0,
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_pat_a_cake",
+      "title": "Pat-a-Cake",
+      "subtitle": "Tay phải • Hợp âm rải và dịch tay • 8 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 72,
+      "timeSignatureTop": 3,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        59,
+        60,
+        62,
+        64,
+        65,
+        67
+      ],
+      "notes": [
+        {
+          "midi": 60,
+          "beat": 0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 64,
+          "beat": 1.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 67,
+          "beat": 2.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 60,
+          "beat": 3.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 64,
+          "beat": 4.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 67,
+          "beat": 5.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 67,
+          "beat": 6.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 65,
+          "beat": 7.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 8.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 9.0,
+          "dur": 3.0,
+          "finger": 4
+        },
+        {
+          "midi": 59,
+          "beat": 12.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 62,
+          "beat": 13.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 65,
+          "beat": 14.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 59,
+          "beat": 15.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 62,
+          "beat": 16.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 65,
+          "beat": 17.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 65,
+          "beat": 18.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 64,
+          "beat": 19.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 64,
+          "beat": 20.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 64,
+          "beat": 21.0,
+          "dur": 3.0,
+          "finger": 4
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_ding_dong",
+      "title": "Ding Dong Bell",
+      "subtitle": "Tay phải • Đổi thế sau nốt dài • 8 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 76,
+      "timeSignatureTop": 4,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        55,
+        60,
+        62,
+        64,
+        65
+      ],
+      "notes": [
+        {
+          "midi": 60,
+          "beat": 0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 55,
+          "beat": 2.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 4.0,
+          "dur": 4.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 8.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 9.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 62,
+          "beat": 10.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 11.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 60,
+          "beat": 12.0,
+          "dur": 4.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 16.0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 55,
+          "beat": 18.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 55,
+          "beat": 19.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 20.0,
+          "dur": 4.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 24.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 25.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 62,
+          "beat": 26.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 27.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 60,
+          "beat": 28.0,
+          "dur": 4.0,
+          "finger": 2
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_baa_baa",
+      "title": "Baa, Baa, Black Sheep",
+      "subtitle": "Tay phải • Đổi thế giữa câu • 8 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 68,
+      "timeSignatureTop": 4,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        60,
+        62,
+        64,
+        65,
+        67,
+        69,
+        71,
+        72
+      ],
+      "notes": [
+        {
+          "midi": 60,
+          "beat": 0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 2.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 67,
+          "beat": 4.0,
+          "dur": 2.0,
+          "finger": 5
+        },
+        {
+          "midi": 67,
+          "beat": 6.0,
+          "dur": 2.0,
+          "finger": 2
+        },
+        {
+          "midi": 69,
+          "beat": 8.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 71,
+          "beat": 9.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 72,
+          "beat": 10.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 69,
+          "beat": 11.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 67,
+          "beat": 12.0,
+          "dur": 4.0,
+          "finger": 2
+        },
+        {
+          "midi": 65,
+          "beat": 16.0,
+          "dur": 2.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 18.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 19.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 64,
+          "beat": 20.0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 22.0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 62,
+          "beat": 24.0,
+          "dur": 2.0,
+          "finger": 2
+        },
+        {
+          "midi": 62,
+          "beat": 26.0,
+          "dur": 2.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 28.0,
+          "dur": 4.0,
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_polly",
+      "title": "Polly Put the Kettle On",
+      "subtitle": "Tay phải • Quan sát phím trước khi nhảy • 8 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 66,
+      "timeSignatureTop": 4,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        55,
+        57,
+        59,
+        60,
+        62,
+        64,
+        65,
+        67,
+        69
+      ],
+      "notes": [
+        {
+          "midi": 67,
+          "beat": 0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 69,
+          "beat": 1.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 67,
+          "beat": 2.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 3.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 4.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 5.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 6.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 62,
+          "beat": 8.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 64,
+          "beat": 9.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 62,
+          "beat": 10.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 11.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 59,
+          "beat": 12.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 55,
+          "beat": 13.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 55,
+          "beat": 14.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 67,
+          "beat": 16.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 69,
+          "beat": 17.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 67,
+          "beat": 18.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 19.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 64,
+          "beat": 20.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 21.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 22.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 64,
+          "beat": 23.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 57,
+          "beat": 24.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 59,
+          "beat": 26.0,
+          "dur": 2.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 28.0,
+          "dur": 4.0,
+          "finger": 3
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_yankee_doodle",
+      "title": "Yankee Doodle",
+      "subtitle": "Tay phải • Hai cách đặt ngón trên C5 • 8 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 72,
+      "timeSignatureTop": 4,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        64,
+        65,
+        67,
+        71,
+        72,
+        74,
+        76,
+        77
+      ],
+      "notes": [
+        {
+          "midi": 72,
+          "beat": 0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 72,
+          "beat": 1.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 74,
+          "beat": 2.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 76,
+          "beat": 3.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 72,
+          "beat": 4.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 72,
+          "beat": 5.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 71,
+          "beat": 6.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 67,
+          "beat": 7.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 72,
+          "beat": 8.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 72,
+          "beat": 9.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 74,
+          "beat": 10.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 76,
+          "beat": 11.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 72,
+          "beat": 12.0,
+          "dur": 2.0,
+          "finger": 3
+        },
+        {
+          "midi": 71,
+          "beat": 14.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 67,
+          "beat": 15.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 72,
+          "beat": 16.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 72,
+          "beat": 17.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 74,
+          "beat": 18.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 76,
+          "beat": 19.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 77,
+          "beat": 20.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 76,
+          "beat": 21.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 74,
+          "beat": 22.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 72,
+          "beat": 23.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 71,
+          "beat": 24.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 67,
+          "beat": 25.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 65,
+          "beat": 26.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 65,
+          "beat": 27.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 64,
+          "beat": 28.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 64,
+          "beat": 30.0,
+          "dur": 2.0,
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_lavenders_blue",
+      "title": "Lavender’s Blue",
+      "subtitle": "Tay phải • Chia đôi phách • 8 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 60,
+      "timeSignatureTop": 3,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        59,
+        60,
+        62,
+        64,
+        65,
+        67,
+        69
+      ],
+      "notes": [
+        {
+          "midi": 60,
+          "beat": 0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 67,
+          "beat": 1.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 67,
+          "beat": 2.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 67,
+          "beat": 3.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 65,
+          "beat": 4.0,
+          "dur": 0.5,
+          "finger": 4
+        },
+        {
+          "midi": 64,
+          "beat": 4.5,
+          "dur": 0.5,
+          "finger": 3
+        },
+        {
+          "midi": 62,
+          "beat": 5.0,
+          "dur": 0.5,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 5.5,
+          "dur": 0.5,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 6.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 69,
+          "beat": 7.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 69,
+          "beat": 8.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 69,
+          "beat": 9.0,
+          "dur": 3.0,
+          "finger": 5
+        },
+        {
+          "midi": 60,
+          "beat": 12.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 67,
+          "beat": 13.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 67,
+          "beat": 14.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 67,
+          "beat": 15.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 65,
+          "beat": 16.0,
+          "dur": 0.5,
+          "finger": 4
+        },
+        {
+          "midi": 64,
+          "beat": 16.5,
+          "dur": 0.5,
+          "finger": 3
+        },
+        {
+          "midi": 62,
+          "beat": 17.0,
+          "dur": 0.5,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 17.5,
+          "dur": 0.5,
+          "finger": 1
+        },
+        {
+          "midi": 62,
+          "beat": 18.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 60,
+          "beat": 19.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 59,
+          "beat": 20.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 21.0,
+          "dur": 3.0,
+          "finger": 2
+        }
+      ]
+    },
+    {
+      "id": "lib_easy_hickory",
+      "title": "Hickory Dickory Dock",
+      "subtitle": "Tay phải • Giữ nhịp qua nhiều thế tay • 16 ô nhịp",
+      "difficulty": "Cơ bản",
+      "bpm": 72,
+      "timeSignatureTop": 3,
+      "timeSignatureBottom": 4,
+      "focusNotes": [
+        60,
+        62,
+        64,
+        65,
+        67,
+        69,
+        71,
+        72
+      ],
+      "notes": [
+        {
+          "midi": 64,
+          "beat": 0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 65,
+          "beat": 1.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 67,
+          "beat": 2.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 67,
+          "beat": 3.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 69,
+          "beat": 4.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 71,
+          "beat": 5.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 64,
+          "beat": 6.0,
+          "dur": 3.0,
+          "finger": 1
+        },
+        {
+          "midi": 64,
+          "beat": 9.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 64,
+          "beat": 11.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 64,
+          "beat": 12.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 65,
+          "beat": 13.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 67,
+          "beat": 14.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 67,
+          "beat": 15.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 69,
+          "beat": 16.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 71,
+          "beat": 17.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 64,
+          "beat": 18.0,
+          "dur": 3.0,
+          "finger": 1
+        },
+        {
+          "midi": 64,
+          "beat": 21.0,
+          "dur": 2.0,
+          "finger": 1
+        },
+        {
+          "midi": 67,
+          "beat": 23.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 72,
+          "beat": 24.0,
+          "dur": 2.0,
+          "finger": 5
+        },
+        {
+          "midi": 72,
+          "beat": 26.0,
+          "dur": 1.0,
+          "finger": 5
+        },
+        {
+          "midi": 71,
+          "beat": 27.0,
+          "dur": 2.0,
+          "finger": 4
+        },
+        {
+          "midi": 71,
+          "beat": 29.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 65,
+          "beat": 30.0,
+          "dur": 2.0,
+          "finger": 2
+        },
+        {
+          "midi": 65,
+          "beat": 32.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 64,
+          "beat": 33.0,
+          "dur": 3.0,
+          "finger": 1
+        },
+        {
+          "midi": 67,
+          "beat": 36.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 69,
+          "beat": 37.0,
+          "dur": 1.0,
+          "finger": 4
+        },
+        {
+          "midi": 67,
+          "beat": 38.0,
+          "dur": 1.0,
+          "finger": 3
+        },
+        {
+          "midi": 65,
+          "beat": 39.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 64,
+          "beat": 40.0,
+          "dur": 1.0,
+          "finger": 1
+        },
+        {
+          "midi": 62,
+          "beat": 41.0,
+          "dur": 1.0,
+          "finger": 2
+        },
+        {
+          "midi": 60,
+          "beat": 42.0,
+          "dur": 3.0,
+          "finger": 1
+        },
+        {
+          "midi": 60,
+          "beat": 45.0,
+          "dur": 3.0,
+          "finger": 1
         }
       ]
     }

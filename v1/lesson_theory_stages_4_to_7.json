@@ -171,15 +171,24 @@
       }
     },
     "stage5_m10_song": {
-      "badge": { "vi": "GIAI ĐOẠN 5 • CHẶNG 10", "en": "STAGE 5 • MILESTONE 10" },
-      "title": { "vi": "Twinkle Twinkle (Phiên bản 2 Tay)", "en": "Twinkle Twinkle (Two-Hand Edition)" },
+      "badge": {
+        "vi": "GIAI ĐOẠN 5 • CHẶNG 10",
+        "en": "STAGE 5 • MILESTONE 10"
+      },
+      "title": {
+        "vi": "Twinkle Twinkle (Phiên bản 2 Tay)",
+        "en": "Twinkle Twinkle (Two-Hand Edition)"
+      },
       "overview": {
-        "vi": "Nâng cấp bài hát quen thuộc lên 2 tay hoàn chỉnh! Tay trái đệm các nốt trầm C3, F3, G3 nhịp nhàng theo từng thay đổi hòa âm.",
-        "en": "Upgrade this classic to full two-hand playing! Your left hand supports every harmonic shift with C3, F3, and G3."
+        "vi": "Ghép phần mở đầu với ba nốt trầm C3, F3 và G3. Đổi ngón 3 sang 4 trên hai lần bấm F4.",
+        "en": "Pair the opening with C3, F3 and G3 in the bass. Switch from 3 to 4 on the repeated F4."
       },
       "concepts": [
         {
-          "heading": { "vi": "Đổi hợp âm giữa ô nhịp", "en": "Mid-Measure Bass Changes" },
+          "heading": {
+            "vi": "Đổi hợp âm giữa ô nhịp",
+            "en": "Mid-Measure Bass Changes"
+          },
           "body": {
             "vi": "Từ ô nhịp 2 trở đi, tay trái đổi nốt mỗi 2 phách (F → C, F → C, G → C). Hãy chú ý các cặp nốt thẳng hàng trên Khuông nhạc kép.",
             "en": "From Measure 2 onward, the bass shifts every 2 beats (F → C, F → C, G → C). Watch the vertical pairs on the Grand Staff."
@@ -187,11 +196,46 @@
         }
       ],
       "fingerTips": [
-        { "midi": 48, "finger": 5, "tip": { "vi": "C3 — Tay trái ngón 5", "en": "C3 — Left finger 5" } },
-        { "midi": 53, "finger": 2, "tip": { "vi": "F3 — Tay trái ngón 2", "en": "F3 — Left finger 2" } },
-        { "midi": 55, "finger": 1, "tip": { "vi": "G3 — Tay trái ngón 1", "en": "G3 — Left finger 1" } },
-        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Tay phải ngón 1", "en": "C4 — Right finger 1" } },
-        { "midi": 67, "finger": 4, "tip": { "vi": "G4 — Tay phải ngón 4", "en": "G4 — Right finger 4" } }
+        {
+          "midi": 48,
+          "finger": 5,
+          "tip": {
+            "vi": "C3 — Tay trái ngón 5",
+            "en": "C3 — Left finger 5"
+          }
+        },
+        {
+          "midi": 53,
+          "finger": 2,
+          "tip": {
+            "vi": "F3 — Tay trái ngón 2",
+            "en": "F3 — Left finger 2"
+          }
+        },
+        {
+          "midi": 55,
+          "finger": 1,
+          "tip": {
+            "vi": "G3 — Tay trái ngón 1",
+            "en": "G3 — Left finger 1"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải ngón 1",
+            "en": "C4 — Right finger 1"
+          }
+        },
+        {
+          "midi": 67,
+          "finger": 4,
+          "tip": {
+            "vi": "G4 — Tay phải ngón 4",
+            "en": "G4 — Right finger 4"
+          }
+        }
       ],
       "rhythmTip": {
         "vi": "Thử nút 'Tay trái' trước nếu bạn thấy khó ghép, sau đó chuyển sang '2 Tay'.",
@@ -203,53 +247,102 @@
       }
     },
     "stage5_m11_drill": {
-      "badge": { "vi": "GIAI ĐOẠN 5 • CHẶNG 11", "en": "STAGE 5 • MILESTONE 11" },
-      "title": { "vi": "Hợp âm 3 nốt (Triads: C – F – G)", "en": "3-Note Chords (C – F – G Triads)" },
+      "badge": {
+        "vi": "GIAI ĐOẠN 5 • CHẶNG 11",
+        "en": "STAGE 5 • MILESTONE 11"
+      },
+      "title": {
+        "vi": "Hợp âm ba nốt C, F, G và Am",
+        "en": "C, F, G and Am triads"
+      },
       "overview": {
         "vi": "Học cách bấm đồng thời nhiều phím cùng lúc bằng tay trái để tạo nên Hợp âm (Chord) đầy đặn — vũ khí bí mật của mọi nghệ sĩ đệm hát Piano!",
         "en": "Learn to strike multiple keys simultaneously with your left hand to form rich Triads — the foundation of piano accompaniment!"
       },
       "concepts": [
         {
-          "heading": { "vi": "Cấu tạo Hợp âm 3 nốt (Triad)", "en": "Building a 3-Note Triad" },
+          "heading": {
+            "vi": "Cấu tạo Hợp âm 3 nốt (Triad)",
+            "en": "Building a 3-Note Triad"
+          },
           "body": {
-            "vi": "Hợp âm Đô trưởng (C) gồm 3 nốt cách nhau 1 phím trắng: C3 – E3 – G3 (ngón 5 – 3 – 1 tay trái). Tương tự: F = F–A–C, G = G–B–D.",
-            "en": "A C Major triad skips every other white key: C3 – E3 – G3 (left fingers 5 – 3 – 1). Likewise, F = F–A–C and G = G–B–D."
+            "vi": "Tay trái dùng ngón 5–3–1 cho cả bốn hợp âm. C gồm C–E–G, F gồm F–A–C, G gồm G–B–D. Am gồm A–C–E. Quãng ba phía dưới của hợp âm trưởng có 4 nửa cung, của hợp âm thứ có 3 nửa cung.",
+            "en": "Use left-hand fingers 5–3–1 for C (C–E–G), F (F–A–C), G (G–B–D) and Am (A–C–E). The lower third spans four semitones in a major triad and three in a minor triad."
           }
         },
         {
-          "heading": { "vi": "Hỗ trợ Đa âm (USB MIDI & Micro FFT)", "en": "Polyphonic Chord Detection" },
+          "heading": {
+            "vi": "Đổi thế hợp âm",
+            "en": "Move between chords"
+          },
           "body": {
-            "vi": "Hệ thống tự động nhận diện đồng thời các nốt trong hợp âm cả qua cáp USB MIDI lẫn bộ phân tích phổ FFT qua Micro.",
-            "en": "Master Piano detects simultaneous chord notes over both USB MIDI and our C++17 FFT microphone engine."
+            "vi": "Tập riêng tay trái. Khi chuyển từ F xuống G ở quãng thấp, nhìn trước G2. Nhả ba phím cùng lúc rồi đặt ngón út lên G2.",
+            "en": "Practice the left hand alone. Look ahead to G2 before leaving F. Release all three keys together and land with finger 5 on G2."
           }
         }
       ],
       "fingerTips": [
-        { "midi": 48, "finger": 5, "tip": { "vi": "C3 — Ngón 5 tay trái (gốc hợp âm C)", "en": "C3 — Left 5 (C chord root)" } },
-        { "midi": 52, "finger": 3, "tip": { "vi": "E3 — Ngón 3 tay trái (quãng 3 hợp âm C)", "en": "E3 — Left 3 (C chord third)" } },
-        { "midi": 55, "finger": 1, "tip": { "vi": "G3 — Ngón 1 tay trái (quãng 5 hợp âm C)", "en": "G3 — Left 1 (C chord fifth)" } },
-        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Tay phải ngón 3", "en": "E4 — Right finger 3" } }
+        {
+          "midi": 48,
+          "finger": 5,
+          "tip": {
+            "vi": "C3 — Ngón 5 tay trái (gốc hợp âm C)",
+            "en": "C3 — Left 5 (C chord root)"
+          }
+        },
+        {
+          "midi": 52,
+          "finger": 3,
+          "tip": {
+            "vi": "E3 — Ngón 3 tay trái (quãng 3 hợp âm C)",
+            "en": "E3 — Left 3 (C chord third)"
+          }
+        },
+        {
+          "midi": 55,
+          "finger": 1,
+          "tip": {
+            "vi": "G3 — Ngón 1 tay trái (quãng 5 hợp âm C)",
+            "en": "G3 — Left 1 (C chord fifth)"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải ngón 3",
+            "en": "E4 — Right finger 3"
+          }
+        }
       ],
       "rhythmTip": {
         "vi": "Thả nhẹ trọng lượng bàn tay xuống cùng lúc cho cả 3 phím của hợp âm vang lên đồng đều.",
         "en": "Drop gentle hand weight evenly so all chord tones ring together."
       },
       "practiceGoal": {
-        "vi": "Bấm chính xác các hợp âm C, F, G tay trái đồng bộ cùng tay phải.",
-        "en": "Strike C, F, and G left-hand chords cleanly alongside the right hand."
+        "vi": "Chơi đủ ba nốt mỗi hợp âm C, F, G, Am đồng thời với nốt đầu ô của tay phải.",
+        "en": "Sound all three notes of C, F, G and Am with the first right-hand note of each bar."
       }
     },
     "stage5_m11_song": {
-      "badge": { "vi": "GIAI ĐOẠN 5 • CHẶNG 11", "en": "STAGE 5 • MILESTONE 11" },
-      "title": { "vi": "Happy Birthday (Hòa âm 2 Tay)", "en": "Happy Birthday (Two-Hand Harmony)" },
+      "badge": {
+        "vi": "GIAI ĐOẠN 5 • CHẶNG 11",
+        "en": "STAGE 5 • MILESTONE 11"
+      },
+      "title": {
+        "vi": "Happy Birthday (Hòa âm 2 Tay)",
+        "en": "Happy Birthday (Two-Hand Harmony)"
+      },
       "overview": {
         "vi": "Kết hợp giai điệu Happy Birthday quen thuộc với hợp âm quãng 5 đệm tay trái (C–G và G) ở nhịp 3/4 để sẵn sàng biểu diễn trong mọi bữa tiệc sinh nhật!",
         "en": "Pair the Happy Birthday melody with resonant left-hand 5th chords in 3/4 time — ready to perform at any celebration!"
       },
       "concepts": [
         {
-          "heading": { "vi": "Vào nhịp lấy đà (Pickup Beat)", "en": "Pickup Notes (Anacrusis)" },
+          "heading": {
+            "vi": "Vào nhịp lấy đà (Pickup Beat)",
+            "en": "Pickup Notes (Anacrusis)"
+          },
           "body": {
             "vi": "Hai nốt C4 đầu tiên đánh riêng bằng tay phải, sau đó tay trái mới vào hợp âm C ngay phách mạnh đầu tiên ở nốt D4!",
             "en": "The first two C4 pickup notes play solo in the right hand; the left hand enters with the C chord right on the downbeat D4!"
@@ -257,14 +350,42 @@
         }
       ],
       "fingerTips": [
-        { "midi": 48, "finger": 5, "tip": { "vi": "C3 — Tay trái ngón 5", "en": "C3 — Left finger 5" } },
-        { "midi": 55, "finger": 1, "tip": { "vi": "G3 — Tay trái ngón 1", "en": "G3 — Left finger 1" } },
-        { "midi": 60, "finger": 1, "tip": { "vi": "C4 — Tay phải ngón 1", "en": "C4 — Right finger 1" } },
-        { "midi": 65, "finger": 4, "tip": { "vi": "F4 — Tay phải ngón 4", "en": "F4 — Right finger 4" } }
+        {
+          "midi": 48,
+          "finger": 5,
+          "tip": {
+            "vi": "C3 — Tay trái ngón 5",
+            "en": "C3 — Left finger 5"
+          }
+        },
+        {
+          "midi": 55,
+          "finger": 1,
+          "tip": {
+            "vi": "G3 — Tay trái ngón 1",
+            "en": "G3 — Left finger 1"
+          }
+        },
+        {
+          "midi": 60,
+          "finger": 1,
+          "tip": {
+            "vi": "C4 — Tay phải ngón 1",
+            "en": "C4 — Right finger 1"
+          }
+        },
+        {
+          "midi": 65,
+          "finger": 4,
+          "tip": {
+            "vi": "F4 — Tay phải ngón 4",
+            "en": "F4 — Right finger 4"
+          }
+        }
       ],
       "rhythmTip": {
-        "vi": "Nhớ đếm 1–2–3 đều đặn và giữ hợp âm tay trái ngân suốt 3 phách.",
-        "en": "Count a buoyant 1–2–3 and let each left-hand chord ring across all 3 beats."
+        "vi": "Đếm “ba và” cho hai nốt đầu, sau đó vào bass ở phách 1. Giữ mỗi tiếng bass đủ 3 phách.",
+        "en": "Count “three and” for the two opening notes. Enter with the bass on beat 1 and sustain each bass for three beats."
       },
       "practiceGoal": {
         "vi": "Hoàn thành Giai đoạn 5 với Happy Birthday 2 tay đạt 3 sao.",
@@ -401,15 +522,24 @@
       }
     },
     "stage6_m13_song": {
-      "badge": { "vi": "GIAI ĐOẠN 6 • CHẶNG 13", "en": "STAGE 6 • MILESTONE 13" },
-      "title": { "vi": "Für Elise (Phiên bản 2 Tay)", "en": "Für Elise (Two-Hand Edition)" },
+      "badge": {
+        "vi": "GIAI ĐOẠN 6 • CHẶNG 13",
+        "en": "STAGE 6 • MILESTONE 13"
+      },
+      "title": {
+        "vi": "Für Elise (Phiên bản 2 Tay)",
+        "en": "Für Elise (Two-Hand Edition)"
+      },
       "overview": {
-        "vi": "Thử thách biểu diễn 2 tay đầu tiên của tuyệt phẩm Für Elise! Kết hợp mô-típ móc đơn phím đen E5–D♯5 tay phải với nền trầm La thứ (A2–E3) và Mi trưởng (E3) tay trái.",
-        "en": "Your first two-hand performance of Für Elise! Combine the sparkling E5–D♯5 eighth-note motif with A-minor and E-major bass support."
+        "vi": "Trích đoạn hai tay được chuyển từ nhịp 3/8 sang 3/4. Phân biệt D♯5 và D5, tập đổi thế tay phải trước khi thêm nốt trầm.",
+        "en": "This two-hand excerpt adapts 3/8 to 3/4. Distinguish D♯5 from D5 and practice the right-hand shifts before adding the bass."
       },
       "concepts": [
         {
-          "heading": { "vi": "Sắc thái nhẹ nhàng (p - Piano)", "en": "Soft Dynamics (p - Piano)" },
+          "heading": {
+            "vi": "Sắc thái nhẹ nhàng (p - Piano)",
+            "en": "Soft Dynamics (p - Piano)"
+          },
           "body": {
             "vi": "Ký hiệu 'p' (Piano) có nghĩa là đánh nhẹ nhàng, mềm mại. Hãy lắng nghe độ ngân dịu dàng của câu nhạc mở đầu.",
             "en": "The marking 'p' (piano) means soft and delicate. Let the opening phrase float gently."
@@ -417,30 +547,67 @@
         }
       ],
       "fingerTips": [
-        { "midi": 45, "finger": 5, "tip": { "vi": "A2 — Tay trái ngón 5", "en": "A2 — Left finger 5" } },
-        { "midi": 52, "finger": 1, "tip": { "vi": "E3 — Tay trái ngón 1", "en": "E3 — Left finger 1" } },
-        { "midi": 76, "finger": 5, "tip": { "vi": "E5 — Tay phải ngón 5", "en": "E5 — Right finger 5" } },
-        { "midi": 75, "finger": 4, "tip": { "vi": "D♯5 — Tay phải ngón 4 (phím đen)", "en": "D♯5 — Right finger 4 (black key)" } }
+        {
+          "midi": 45,
+          "finger": 5,
+          "tip": {
+            "vi": "A2 — Tay trái ngón 5",
+            "en": "A2 — Left finger 5"
+          }
+        },
+        {
+          "midi": 52,
+          "finger": 1,
+          "tip": {
+            "vi": "E3 — Tay trái ngón 1",
+            "en": "E3 — Left finger 1"
+          }
+        },
+        {
+          "midi": 76,
+          "finger": 5,
+          "tip": {
+            "vi": "E5 — Tay phải ngón 5",
+            "en": "E5 — Right finger 5"
+          }
+        },
+        {
+          "midi": 75,
+          "finger": 4,
+          "tip": {
+            "vi": "D♯5 — Tay phải ngón 4 (phím đen)",
+            "en": "D♯5 — Right finger 4 (black key)"
+          }
+        }
       ],
       "rhythmTip": {
         "vi": "Tập riêng Tay phải ở Bước 1 trước khi ghép tay trái vào các điểm nghỉ câu (A4, B4, C5).",
         "en": "Run Right Hand first, then add the Left Hand on the phrase landings (A4, B4, C5)."
       },
       "practiceGoal": {
-        "vi": "Chơi trọn vẹn chủ đề Für Elise 2 tay mềm mại, không sai phím đen.",
-        "en": "Perform the two-hand Für Elise theme delicately with clean accidentals."
+        "vi": "Ghép được hai tay trong cả đoạn, chuyển phím đen sang phím trắng chính xác.",
+        "en": "Play the excerpt hands together with accurate black-to-white key changes."
       }
     },
     "stage6_m14_drill": {
-      "badge": { "vi": "GIAI ĐOẠN 6 • CHẶNG 14", "en": "STAGE 6 • MILESTONE 14" },
-      "title": { "vi": "Đệm rải Pop (Broken Chord C–G–Am–F)", "en": "Pop Broken Chords (C–G–Am–F)" },
+      "badge": {
+        "vi": "GIAI ĐOẠN 6 • CHẶNG 14",
+        "en": "STAGE 6 • MILESTONE 14"
+      },
+      "title": {
+        "vi": "Đệm rải Pop (Broken Chord C–G–Am–F)",
+        "en": "Pop Broken Chords (C–G–Am–F)"
+      },
       "overview": {
         "vi": "Vòng 4 hợp âm 'thần thánh' C – G – Am – F (I – V – vi – IV) xuất hiện trong hàng nghìn bài hit Pop/Ballad! Bạn sẽ luyện kiểu tay trái chạy rải (Broken Chord) tạo cảm giác chuyển động cực kỳ cuốn hút.",
         "en": "The legendary 4-chord progression C – G – Am – F (I – V – vi – IV) powers thousands of pop hits! Practice rolling left-hand broken chords for flowing motion."
       },
       "concepts": [
         {
-          "heading": { "vi": "Đệm rải (Broken Chord) thay vì bấm khối", "en": "Broken Chords vs. Block Chords" },
+          "heading": {
+            "vi": "Đệm rải (Broken Chord) thay vì bấm khối",
+            "en": "Broken Chords vs. Block Chords"
+          },
           "body": {
             "vi": "Thay vì bấm 3 phím cùng lúc, tay trái tách từng nốt của hợp âm ra đánh lần lượt theo từng phách (1–2–3–4), làm bản nhạc có chiều sâu và nhịp điệu hơn hẳn.",
             "en": "Instead of striking all chord tones at once, the left hand rolls through them beat by beat, giving your playing instant rhythmic flow."
@@ -448,14 +615,42 @@
         }
       ],
       "fingerTips": [
-        { "midi": 48, "finger": 5, "tip": { "vi": "C3 — Gốc C", "en": "C3 — C root" } },
-        { "midi": 55, "finger": 5, "tip": { "vi": "G3 — Gốc G", "en": "G3 — G root" } },
-        { "midi": 45, "finger": 5, "tip": { "vi": "A2 — Gốc Am", "en": "A2 — Am root" } },
-        { "midi": 53, "finger": 5, "tip": { "vi": "F3 — Gốc F", "en": "F3 — F root" } }
+        {
+          "midi": 48,
+          "finger": 5,
+          "tip": {
+            "vi": "C3 — Gốc C",
+            "en": "C3 — C root"
+          }
+        },
+        {
+          "midi": 55,
+          "finger": 5,
+          "tip": {
+            "vi": "G3 — Gốc G",
+            "en": "G3 — G root"
+          }
+        },
+        {
+          "midi": 45,
+          "finger": 5,
+          "tip": {
+            "vi": "A2 — Gốc Am",
+            "en": "A2 — Am root"
+          }
+        },
+        {
+          "midi": 53,
+          "finger": 2,
+          "tip": {
+            "vi": "F3 — Tay trái, ngón 2",
+            "en": "F3 — Left hand, finger 2"
+          }
+        }
       ],
       "rhythmTip": {
-        "vi": "Giữ tay trái chạy đều như đồng hồ (đếm 1–2–3–4) trong khi tay phải ngân nốt Trắng 2 phách.",
-        "en": "Keep the left hand ticking steadily 1–2–3–4 while the right hand floats in half notes."
+        "vi": "Ba ô đầu nhấn tay trái mỗi phách. Ở ô cuối, giữ F3 hai phách rồi chuyển sang C3 trong hai phách còn lại.",
+        "en": "Play the left hand on each beat for three bars. In the last bar hold F3 for two beats, then C3 for two beats."
       },
       "practiceGoal": {
         "vi": "Làm chủ vòng đệm rải Pop C–G–Am–F đều nhịp ở 84 BPM.",
@@ -463,15 +658,24 @@
       }
     },
     "stage6_m14_song": {
-      "badge": { "vi": "GIAI ĐOẠN 6 • CHẶNG 14", "en": "STAGE 6 • MILESTONE 14" },
-      "title": { "vi": "Pop Ballad 4 Hợp âm (C–G–Am–F)", "en": "4-Chord Pop Ballad (C–G–Am–F)" },
+      "badge": {
+        "vi": "GIAI ĐOẠN 6 • CHẶNG 14",
+        "en": "STAGE 6 • MILESTONE 14"
+      },
+      "title": {
+        "vi": "Pop Ballad 4 Hợp âm (C–G–Am–F)",
+        "en": "4-Chord Pop Ballad (C–G–Am–F)"
+      },
       "overview": {
-        "vi": "Áp dụng ngay vòng hợp âm Pop C–G–Am–F vào một bản Ballad giàu cảm xúc với giai điệu vươn cao lên C5 và quãng 5 trầm ấm ở tay trái.",
-        "en": "Bring the C–G–Am–F progression to life in an emotional modern ballad with soaring C5 melody lines and warm left-hand 5ths."
+        "vi": "Đổi hợp âm C–G–Am–F. Giữ phần đệm tay trái nhẹ để nghe rõ giai điệu lên tới C5.",
+        "en": "Change between C, G, Am and F. Keep the left hand quiet so the melody to C5 stays clear."
       },
       "concepts": [
         {
-          "heading": { "vi": "Cân bằng âm lượng giữa 2 tay", "en": "Balancing Melody & Accompaniment" },
+          "heading": {
+            "vi": "Cân bằng âm lượng giữa 2 tay",
+            "en": "Balancing Melody & Accompaniment"
+          },
           "body": {
             "vi": "Trong nhạc Pop/Ballad, tay phải (giai điệu) luôn cần vang rõ hơn tay trái (đệm hòa âm) một bậc để giai điệu nổi bật.",
             "en": "In ballads, voice the right-hand melody slightly stronger than the left-hand accompaniment so the tune sings clearly."
@@ -479,9 +683,30 @@
         }
       ],
       "fingerTips": [
-        { "midi": 48, "finger": 5, "tip": { "vi": "C3–G3 — Hợp âm C tay trái", "en": "C3–G3 — Left C chord" } },
-        { "midi": 45, "finger": 5, "tip": { "vi": "A2–E3 — Hợp âm Am tay trái", "en": "A2–E3 — Left Am chord" } },
-        { "midi": 72, "finger": 5, "tip": { "vi": "C5 — Đỉnh giai điệu tay phải", "en": "C5 — Right-hand melody peak" } }
+        {
+          "midi": 48,
+          "finger": 5,
+          "tip": {
+            "vi": "C3–G3 — Hợp âm C tay trái",
+            "en": "C3–G3 — Left C chord"
+          }
+        },
+        {
+          "midi": 45,
+          "finger": 5,
+          "tip": {
+            "vi": "A2–E3 — Hợp âm Am tay trái",
+            "en": "A2–E3 — Left Am chord"
+          }
+        },
+        {
+          "midi": 72,
+          "finger": 5,
+          "tip": {
+            "vi": "C5 — Đỉnh giai điệu tay phải",
+            "en": "C5 — Right-hand melody peak"
+          }
+        }
       ],
       "rhythmTip": {
         "vi": "Giữ nhịp 82 BPM trầm ấm, thả lỏng ở nốt chấm dôi B4 → G4.",
@@ -561,22 +786,34 @@
       }
     },
     "stage7_m16_drill": {
-      "badge": { "vi": "GIAI ĐOẠN 7 • CHẶNG 16", "en": "STAGE 7 • MILESTONE 16" },
-      "title": { "vi": "Hợp âm Đảo (Inversions), Sắc thái & Pedal", "en": "Chord Inversions, Dynamics & Pedal" },
+      "badge": {
+        "vi": "GIAI ĐOẠN 7 • CHẶNG 16",
+        "en": "STAGE 7 • MILESTONE 16"
+      },
+      "title": {
+        "vi": "Hợp âm Đảo (Inversions), Sắc thái & Pedal",
+        "en": "Chord Inversions, Dynamics & Pedal"
+      },
       "overview": {
         "vi": "Kỹ thuật của nghệ sĩ chuyên nghiệp: dùng Hợp âm Đảo (F/C, G/B) để chuyển hợp âm ngay tại chỗ không cần nhảy tay xa, kết hợp sắc thái mạnh–nhẹ (p, mf, f) và Sustain Pedal!",
         "en": "Pro pianist technique: use Chord Inversions (F/C, G/B) to switch harmonies with minimal hand movement, enhanced by p–mf–f dynamics and Sustain Pedal!"
       },
       "concepts": [
         {
-          "heading": { "vi": "Hợp âm Đảo (Voice Leading)", "en": "Smooth Chord Inversions" },
+          "heading": {
+            "vi": "Hợp âm Đảo (Voice Leading)",
+            "en": "Smooth Chord Inversions"
+          },
           "body": {
-            "vi": "Từ C (C–E–G) sang F/C (C–F–A): giữ nguyên ngón út trên C3, chỉ dịch nhẹ 2 ngón trên sang F3–A3! Khi chuyển sang G/B (B2–D3–G3): cả 3 ngón tay trái dịch gọn xuống nửa cung/bậc kế cận thay vì nhảy cả quãng xa.",
-            "en": "From C (C–E–G) to F/C (C–F–A): keep pinky on C3 and shift the upper two fingers to F3–A3! Moving to G/B (B2–D3–G3), all three voices step smoothly into adjacent keys with minimal leap."
+            "vi": "Giữ ngón út ở C3 khi chuyển từ C sang F/C. Khi chuyển sang G/B, tay trái đi từ C3–F3–A3 xuống B2–D3–G3. Đặt đủ ba ngón trước khi nhấn.",
+            "en": "Keep the little finger on C3 when moving from C to F/C. For G/B, move from C3–F3–A3 to B2–D3–G3. Prepare all three fingers before pressing."
           }
         },
         {
-          "heading": { "vi": "Sắc thái (p / mf / f) & Pedal ngân (Ped.)", "en": "Dynamics (p / mf / f) & Sustain Pedal (Ped.)" },
+          "heading": {
+            "vi": "Sắc thái (p / mf / f) & Pedal ngân (Ped.)",
+            "en": "Dynamics (p / mf / f) & Sustain Pedal (Ped.)"
+          },
           "body": {
             "vi": "Khi cắm cáp USB MIDI, ứng dụng đo lực đánh thật (Velocity) và nhận tín hiệu Sustain Pedal (CC64). Hãy nhả rồi đạp lại Pedal ngay khi đổi hợp âm để âm thanh trong trẻo!",
             "en": "Over USB MIDI, Master Piano tracks your live Velocity dynamics and Sustain Pedal (CC64). Lift and re-depress the pedal on each chord change for crystal-clear resonance!"
@@ -584,9 +821,30 @@
         }
       ],
       "fingerTips": [
-        { "midi": 48, "finger": 5, "tip": { "vi": "C3 — Giữ cố định làm trục giữa C và F/C", "en": "C3 — Pivot anchor shared by C and F/C" } },
-        { "midi": 47, "finger": 5, "tip": { "vi": "B2 — Hạ nhẹ ngón 5 cho hợp âm đảo G/B", "en": "B2 — Step pinky down for G/B inversion" } },
-        { "midi": 64, "finger": 3, "tip": { "vi": "E4 — Tay phải ngón 3", "en": "E4 — Right finger 3" } }
+        {
+          "midi": 48,
+          "finger": 5,
+          "tip": {
+            "vi": "C3 — Giữ cố định làm trục giữa C và F/C",
+            "en": "C3 — Pivot anchor shared by C and F/C"
+          }
+        },
+        {
+          "midi": 47,
+          "finger": 5,
+          "tip": {
+            "vi": "B2 — Hạ nhẹ ngón 5 cho hợp âm đảo G/B",
+            "en": "B2 — Step pinky down for G/B inversion"
+          }
+        },
+        {
+          "midi": 64,
+          "finger": 3,
+          "tip": {
+            "vi": "E4 — Tay phải ngón 3",
+            "en": "E4 — Right finger 3"
+          }
+        }
       ],
       "rhythmTip": {
         "vi": "Chú ý thay đổi lực tay theo ký hiệu p (nhẹ) → mf (vừa) → f (mạnh) → p (lắng dịu).",

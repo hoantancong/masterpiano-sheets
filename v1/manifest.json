@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 3,
+  "contentVersion": 4,
   "minAppVersionCode": 1,
   "updatedAt": "2026-12-29",
   "files": [
     {
       "key": "lessons_stage1.json",
-      "version": 3,
+      "version": 4,
       "path": "lessons_stage1.json"
     },
     {
       "key": "lessons_stages_4_to_7.json",
-      "version": 3,
+      "version": 4,
       "path": "lessons_stages_4_to_7.json"
     },
     {
       "key": "songs_library.json",
-      "version": 3,
+      "version": 4,
       "path": "songs_library.json"
     },
     {
       "key": "songs_library_extended.json",
-      "version": 3,
+      "version": 4,
       "path": "songs_library_extended.json"
     },
     {
       "key": "lesson_theory.json",
-      "version": 3,
+      "version": 4,
       "path": "lesson_theory.json"
     },
     {
       "key": "lesson_theory_stages_4_to_7.json",
-      "version": 3,
+      "version": 4,
       "path": "lesson_theory_stages_4_to_7.json"
     },
     {
       "key": "hand_guides.json",
-      "version": 3,
+      "version": 4,
       "path": "hand_guides.json"
     }
   ],

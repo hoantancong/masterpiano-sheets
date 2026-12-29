@@ -1164,7 +1164,7 @@
           "midi": 64,
           "beat": 12,
           "dur": 2,
-          "finger": 2,
+          "finger": 1,
           "hand": "RIGHT"
         },
         {
@@ -1289,7 +1289,7 @@
           "midi": 65,
           "beat": 9,
           "dur": 1,
-          "finger": 3,
+          "finger": 4,
           "hand": "RIGHT"
         },
         {
@@ -1304,14 +1304,14 @@
           "midi": 64,
           "beat": 10,
           "dur": 1,
-          "finger": 2,
+          "finger": 3,
           "hand": "RIGHT"
         },
         {
           "midi": 64,
           "beat": 11,
           "dur": 1,
-          "finger": 2,
+          "finger": 3,
           "hand": "RIGHT"
         },
         {
@@ -1778,7 +1778,8 @@
           "finger": 4,
           "hand": "RIGHT"
         }
-      ]
+      ],
+      "pickupBeats": 1
     },
     {
       "id": "lib_east_of_eden",
@@ -1886,7 +1887,7 @@
           "midi": 64,
           "beat": 9,
           "dur": 3,
-          "finger": 2,
+          "finger": 3,
           "hand": "RIGHT"
         }
       ]
@@ -2383,7 +2384,7 @@
           "midi": 50,
           "beat": 4,
           "dur": 4,
-          "finger": 4,
+          "finger": 2,
           "hand": "LEFT",
           "chordSymbol": "Dm"
         },
@@ -2405,7 +2406,7 @@
           "midi": 52,
           "beat": 8,
           "dur": 4,
-          "finger": 3,
+          "finger": 1,
           "hand": "LEFT",
           "chordSymbol": "Em"
         },
@@ -2594,7 +2595,7 @@
     {
       "id": "lib_mountain_king",
       "title": "In the Hall of the Mountain King",
-      "subtitle": "Edvard Grieg • Chủ đề Peer Gynt kịch tính tăng dần",
+      "subtitle": "Edvard Grieg • Luyện phím đen và đổi vị trí ở tốc độ đều",
       "difficulty": "Trung bình",
       "clefMode": "GRAND_STAFF",
       "bpm": 104,
@@ -2801,14 +2802,14 @@
           "midi": 72,
           "beat": 1,
           "dur": 2,
-          "finger": 3,
+          "finger": 2,
           "hand": "RIGHT"
         },
         {
           "midi": 74,
           "beat": 3,
           "dur": 1,
-          "finger": 4,
+          "finger": 3,
           "hand": "RIGHT"
         },
         {
@@ -2898,7 +2899,8 @@
           "finger": 2,
           "hand": "RIGHT"
         }
-      ]
+      ],
+      "pickupBeats": 1
     },
     {
       "id": "lib_romance_amor",
@@ -2983,7 +2985,7 @@
           "midi": 50,
           "beat": 6,
           "dur": 3,
-          "finger": 4,
+          "finger": 2,
           "hand": "LEFT",
           "chordSymbol": "Dm"
         },
@@ -3012,7 +3014,7 @@
           "midi": 52,
           "beat": 9,
           "dur": 3,
-          "finger": 3,
+          "finger": 1,
           "hand": "LEFT",
           "chordSymbol": "E"
         },
@@ -3798,7 +3800,7 @@
           "midi": 50,
           "beat": 4,
           "dur": 4,
-          "finger": 4,
+          "finger": 2,
           "hand": "LEFT",
           "chordSymbol": "Dm",
           "requirePedal": true
@@ -3828,7 +3830,7 @@
           "midi": 52,
           "beat": 8,
           "dur": 4,
-          "finger": 3,
+          "finger": 1,
           "hand": "LEFT",
           "chordSymbol": "E",
           "requirePedal": true
